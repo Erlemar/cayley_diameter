@@ -1,0 +1,12 @@
+BMOD=0 KMOV=3 LEFT=1 LMAX=9 OMAX=8 MCAP=1 RSTR=2 SMAX=1 CMAX=5 CINIT=3 DUMP=1: configurations 6141428, internal moves 12135151
+safe states: 475284 (of 36848568), 11 rounds
+prefixes of length 1: 6 words, with a safe state 0, largest set 1
+prefixes of length 2: 27 words, with a safe state 1, largest set 3
+prefixes of length 3: 123 words, with a safe state 10, largest set 23
+prefixes of length 4: 378 words, with a safe state 85, largest set 103
+prefixes of length 5: 1431 words, with a safe state 595, largest set 312
+automaton on safe subsets: states 6144604, largest subset 143, subset entries 94151913
+endings of length 1: 6 words, seams found 127
+endings of length 2: 27 words, seams found 1033
+endings of length 3: 123 words, seams found 7532
+universal seams found 8692, written (containing no shorter one) 4011

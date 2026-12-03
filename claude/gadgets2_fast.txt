@@ -1,0 +1,71 @@
+// classification of an arrangement: is it a state (no right-mover beyond its place, at most DIRT same-type pairs out of
+// order, of the shapes above)?  If so: its pattern progress pp (r characters) and its code.
+static bool classify(const Zone &z, const int *b, int m, const int *tyr, const int *rowofrank, const int *lidx, char *pp, u64 &dc) {
+    int r = z.r; int ll = -1; int idR[16], idL[32], nR = 0, nL = 0;
+    for (int i = 0; i < m; i++) { int rk = b[i]; if (tyr[rk] == 1) { if (rk > ll) ll = rk; idL[nL++] = lidx[rk]; } else { if (rk < ll) return false; idR[nR++] = rowofrank[rk]; } }      // a left-mover with a larger rank before a right-mover: no state
+    int ent[2], nent = 0; int i1 = ddecode(idR, nR, 0, ent, nent); if (i1 < 0) return false; int i2 = ddecode(idL, nL, 1, ent, nent); if (i2 < 0) return false; if (i1 + i2 > DIRT) return false;
+    int cl = 0, kk = 0; for (int i = 0; i < m; i++) { if (tyr[b[i]] == 1) cl++; else { int v = cl - z.G[kk]; if (v < 0 || v > z.c[kk]) return false; pp[kk] = (char)(48 + v); kk++; } }
+    (void)r;
+    dc = dpack(nent > 0 ? ent[0] : 0, nent > 1 ? ent[1] : 0); return true; }
+// the macro table as arrays: for a window of w tokens with the type mask B (bit j = token j is a right-mover): (mask after, cost)
+static std::vector<std::pair<int, int> > MT[7][64];
+// gadgets from a state (progress p, code dc): sequences of at most GM monotone moves that end in a state and pass
+// through no other state; and the macro edges
+static const std::vector<Edge2> &gadgets2(const Zone &z, const int *p, u64 dc) {
+    std::string key;
+    if (GCAP2 > 0) { key.reserve(3 * z.r + 3); for (int k = 0; k < z.r; k++) { key += (char)(48 + z.c[k]); key += (char)(48 + z.g[k]); key += (char)(48 + p[k]); } key += (char)126; key += (char)(1 + (dc & 255)); key += (char)(1 + ((dc >> 8) & 255));
+        const std::vector<Edge2> *hit = 0;
+#pragma omp critical(g2cache)
+        { auto it = GCACHE2.find(key); if (it != GCACHE2.end()) hit = &it->second; }
+        if (hit) return *hit; }
+    std::vector<Edge2> out; long long mynodes = 0;
+    auto finish = [&]() -> const std::vector<Edge2> & { const std::vector<Edge2> *res = 0;
+        if (GCAP2 > 0) {
+#pragma omp critical(g2cache)
+            { auto it2 = GCACHE2.find(key); if (it2 != GCACHE2.end()) res = &it2->second; else if (GCACHE2.size() < GCAP2) { std::vector<Edge2> &v = GCACHE2[key]; v.swap(out); res = &v; } }
+        }
+#pragma omp atomic
+        gcalls += 1;
+#pragma omp atomic
+        gnodes += mynodes;
+        if (res) return *res;
+        static thread_local std::vector<Edge2> tl; tl.swap(out); return tl; };      // not cached: valid until the next call of this thread
+    int r = z.r;
+    for (int k = 0; k + 1 < r; k++) { if (z.G[k] + p[k] > z.G[k + 1] + p[k + 1] || z.G[k] + z.c[k] > z.G[k + 1] + z.c[k + 1]) return finish(); }
+    for (int k = 0; k < r; k++) { if (p[k] > z.c[k] || z.G[k] + z.c[k] > z.NL) return finish(); }
+    int a0[48], tyr[48], rowofrank[48]; int m = build(z, p, a0, tyr, rowofrank); if (m > 24) { return finish(); }
+    int lidx[48]; { int c = 0; for (int rk = 0; rk < m; rk++) lidx[rk] = tyr[rk] == 1 ? c++ : -1; }
+    { int posR[16], posL[32], nR = 0, nL = 0; for (int i = 0; i < m; i++) { if (tyr[a0[i]] == 0) posR[nR++] = i; else posL[nL++] = i; }
+        for (int t = 0; t < 2; t++) { int e = (int)((dc >> (8 * t)) & 255); if (!e) continue; if (!((e >> 7) ? dapply(a0, posL, nL, e) : dapply(a0, posR, nR, e))) return finish(); } }
+    // results: (pattern, code) -> least cost
+    struct Res { char pp[12]; u64 d; int cost; }; std::vector<Res> res; res.reserve(64);
+    auto add = [&](const char *pp, u64 d, int cost) { for (size_t i = 0; i < res.size(); i++) if (res[i].d == d && memcmp(res[i].pp, pp, r) == 0) { if (cost < res[i].cost) res[i].cost = cost; return; } Res x; memcpy(x.pp, pp, r); x.d = d; x.cost = cost; res.push_back(x); };
+    const int GM = GMAX2 > 0 ? GMAX2 : GMAX;
+    std::unordered_map<A2, int, A2H> seen; if (GM > 1) seen[packarr(a0, m)] = 0;
+    std::vector<std::vector<int> > layer, next; { std::vector<int> st(a0, a0 + m); st.push_back(100); st.push_back(-100); layer.push_back(st); }
+    for (int d = 1; d <= GM && !layer.empty(); d++) { next.clear();
+        for (size_t t = 0; t < layer.size(); t++) { const int *a = layer[t].data(); int slo = layer[t][m], shi = layer[t][m + 1];
+            for (int q = 0; q + 3 < m; q++) for (int dir = 0; dir < 2; dir++) {
+                if (CONN >= 0 && shi >= slo && (q > shi + CONN || q + 3 < slo - CONN)) continue;
+                int dl = 0;
+                if (dir == 0) { for (int i = 1; i <= 3; i++) dl += (a[q + i] < a[q]) ? -1 : 1; } else { for (int i = 0; i <= 2; i++) dl += (a[q + i] > a[q + 3]) ? -1 : 1; }
+                if (dl != -3 && dl != -1) continue;
+                int b[48]; memcpy(b, a, sizeof(int) * m);
+                if (dir == 0) { int x = b[q]; b[q] = b[q + 1]; b[q + 1] = b[q + 2]; b[q + 2] = b[q + 3]; b[q + 3] = x; } else { int x = b[q + 3]; b[q + 3] = b[q + 2]; b[q + 2] = b[q + 1]; b[q + 1] = b[q]; b[q] = x; }
+                if (GM > 1) { A2 kk = packarr(b, m); if (seen.count(kk)) { continue; } seen[kk] = d; }
+                mynodes += 1;
+                char pp[12]; u64 d2;
+                if (classify(z, b, m, tyr, rowofrank, lidx, pp, d2)) add(pp, d2, d);
+                else if (d < GM) { std::vector<int> st(b, b + m); st.push_back(std::min(slo, q)); st.push_back(std::max(shi, q + 3)); next.push_back(st); }
+            } }
+        layer.swap(next); }
+    if (!MACRO.empty()) { int tb[48]; for (int i = 0; i < m; i++) tb[i] = tyr[a0[i]] == 0 ? 1 : 0;
+        for (int w = 2; w <= 6 && w <= m; w++) for (int o = 0; o + w <= m; o++) { int mask = 0; for (int j = 0; j < w; j++) mask |= tb[o + j] << j; const std::vector<std::pair<int, int> > &lst = MT[w][mask]; if (lst.empty()) continue;
+            int rt[8], lt[8], nr = 0, nl = 0; for (int j = 0; j < w; j++) { if (tb[o + j]) rt[nr++] = a0[o + j]; else lt[nl++] = a0[o + j]; }
+            for (const auto &mc : lst) { if (mc.second > MACMAX) continue; int b[48]; memcpy(b, a0, sizeof(int) * m);
+                int ir = 0, il = 0; for (int j = 0; j < w; j++) b[o + j] = ((mc.first >> j) & 1) ? rt[ir++] : lt[il++];
+                char pp[12]; u64 d2; if (!classify(z, b, m, tyr, rowofrank, lidx, pp, d2)) continue;
+                add(pp, d2, mc.second); } } }
+    for (size_t i = 0; i < res.size(); i++) out.push_back(Edge2{ std::string(res[i].pp, r), res[i].d, res[i].cost });
+    return finish();
+}

@@ -1,0 +1,24 @@
+loan: 1650 prefixes with a loan, 8659 outcomes, 40666 leftover strings, 24 classes (thresholds), 52 start states
+K=3 MCAP=2 JMAX=3 LMAX=16 KG=5 DEFER=1: configurations 154254, deterministic states 306514, largest subset 800, subset entries 78251707
+dump written: C:/Users/USER/cayley/research/wrapped4/claude_2026_11_20/xdfa_blk.bin
+a=12 b=12: rings 504457, without an accepted origin 0
+  accepted origins -> rings: 3:5 4:104 5:575 6:2200 7:8240 8:24019 9:59192 10:112627 11:161728 12:135767
+universal seams found 22646988, written (containing no shorter one) 84318
+seams (last 3 | first 3): 1187 universal of 11673
+seams (last 3 | first 4): 11672 universal of 53247
+seams (last 3 | first 5): 88586 universal of 242889
+seams (last 3 | first 6): 529708 universal of 1107951
+seams (last 3 | first 7): 2850586 universal of 5053977
+seams (last 3 | first 8): 14538479 universal of 23053983
+
+real	4m0.389s
+user	0m0.404s
+sys	0m0.373s
+forbidden factors 84318, longest 11
+words of length 10 without a factor: 1143098
+on bi-infinite paths: 908450
+growth rate of the words without a seam: 3.6110   (all tight block-free words: 4.3755)
+    certificate for the largest cycle mean 0/1: 0 violated edges of 3274657  (verified)
+component 1: 908450 nodes, 3274657 edges, cycle mean of (gap - 1) between -1/1 and 0/1   <-- contains balanced closed walks
+    balanced part (largest mean 0): 66 nodes, 73 edges
+components with a cycle: 1;  balanced closed walks exist: YES

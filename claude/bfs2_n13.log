@@ -1,0 +1,18 @@
+n=13 depth 0: 1 states (cum 1) elapsed 0s
+n=13 depth 1: 26 states (cum 27) elapsed 1s
+n=13 depth 2: 481 states (cum 508) elapsed 1s
+n=13 depth 3: 7735 states (cum 8243) elapsed 1s
+n=13 depth 4: 109501 states (cum 117744) elapsed 1s
+n=13 depth 5: 1329627 states (cum 1447371) elapsed 1s
+n=13 depth 6: 13208442 states (cum 14655813) elapsed 1s
+n=13 depth 7: 96725720 states (cum 111381533) elapsed 3s
+n=13 depth 8: 463331195 states (cum 574712728) elapsed 11s
+n=13 depth 9: 1308926684 states (cum 1883639412) elapsed 43s
+n=13 depth 10: 2032436681 states (cum 3916076093) elapsed 112s
+n=13 depth 11: 1630576883 states (cum 5546652976) elapsed 201s
+n=13 depth 12: 603021811 states (cum 6149674787) elapsed 264s
+n=13 depth 13: 75943023 states (cum 6225617810) elapsed 286s
+n=13 depth 14: 1402288 states (cum 6227020098) elapsed 289s
+n=13 depth 15: 702 states (cum 6227020800) elapsed 289s
+n=13 depth 16: 0 states (cum 6227020800) elapsed 289s
+n=13 diameter=15 total=6227020800 complete=1

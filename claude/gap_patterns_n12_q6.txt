@@ -1,0 +1,2 @@
+gaps=(2, 2, 2, 2, 2, 2) classes=(0, 0, 1, 1, 2, 2) d=12 excess=2
+n=12 b=6 q=6 f(L)=10 D=13  patterns by excess: {2: 1}

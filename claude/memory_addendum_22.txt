@@ -1,0 +1,16 @@
+- **2026-11-22 (night): Lemma 22 (lap insertion), proved and checked on real tokens (TILING_MODEL.md section 22).**
+  A lap = every left-typed token jumps once over the three tokens on its left, in order round the ring; it works
+  from ANY arrangement with one `RRR L` (pure geometry), costs `b` moves, rotates the pattern by -3 and shifts the
+  right-typed tokens 3 places in their own order. If a word for `y` has a moment with the right-typed tokens in
+  starting order and an `RRR L`, then `p` laps inserted there give a word for `x` (`x(q) = y(q) - 3p` on left-typed
+  positions, `x(r_m) = y(r_(m+3p)) - 3p` on right-typed ones), length `|v| + pb`. Pending right-right inversions
+  break it; left-left ones do not. `lap_insert_test.py`: 228 words, 0 failures (use the types of the ring
+  pattern, NOT the minimal-lift types of `y`: that bug gave false failures).
+- Consequence: for a ring `x` of type `(a, b)` the bound follows from its **thin remainder** `y_s` (`s = a mod 3`,
+  every left-mover passes its `s - h'` nearest right-movers): `d*(y_s) <= floor((s b + 4)/3)`. Data: `W(y_s) >= W(x)`
+  always, decreasing in `s`. **Conjecture T4** (`a = 1 mod 3`, `s = 4`, "one lap with bumps"): holds for all tight
+  rings with `a = 7`, `b = 6, 7, 8` (margin >= 0) and on 450 random rings with `a = 10` (margin >= 1 move); the
+  margin grows with size. For `a = 2 mod 3` width 5 fails (`(1;1)^11`: 16 > 13), width 8 is the candidate.
+  Aligned case = width 3, as hard as Theorem 20. Next step: a small game or automaton for T4 (codes <= 3, no
+  store, no loan); then width 8. Tools: `thin_remainder.py`, `thin_one.py`, `thin_all.py`, `thin_sample.py`.
+- `tight2.exe` is slow on thin remainders with 26+ tokens (minutes each); use samples of 10.

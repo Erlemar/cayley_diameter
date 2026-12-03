@@ -1,0 +1,7 @@
+functions with at least one letter: 24211, seams 1062, threads 10
+  200 of 1062 seams
+  400 of 1062 seams
+  600 of 1062 seams
+  800 of 1062 seams
+  1000 of 1062 seams
+seams 1062, universal (every function with the right tag passes) 11, without any function to test 0

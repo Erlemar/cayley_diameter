@@ -1,0 +1,10 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 14 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 3, alphabet 63, deferring from at most 3 rows
+  expanded 2018, kept 4995, waiting 2971, dropped while waiting 23, pruned 3836, least best credit 6, gadget searches 1996012 (arrangements 349387751)
+  expanded 4066, kept 9851, waiting 5776, dropped while waiting 481, pruned 7919, least best credit 6, gadget searches 2797423 (arrangements 553148819)
+  expanded 6114, kept 15281, waiting 9156, dropped while waiting 2507, pruned 11426, least best credit 6, gadget searches 3144242 (arrangements 665226308)
+  expanded 8162, kept 21255, waiting 12987, dropped while waiting 4814, pruned 14378, least best credit 6, gadget searches 3293981 (arrangements 703805409)
+  expanded 10210, kept 27950, waiting 17605, dropped while waiting 8652, pruned 16630, least best credit 6, gadget searches 3392044 (arrangements 751859145)
+  expanded 12258, kept 35259, waiting 22866, dropped while waiting 13235, pruned 18265, least best credit 6, gadget searches 3438204 (arrangements 784553816)
+  expanded 14306, kept 42833, waiting 28336, dropped while waiting 19105, pruned 19638, least best credit 6, gadget searches 3438774 (arrangements 784624942)
+exit

@@ -1,0 +1,16 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 16 tokens and 7 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 3, alphabet 23, deferring from at most 3 rows
+  expanded 2041, kept 4083, waiting 1995, dropped while waiting 216, pruned 1604, least best credit 6, gadget searches 2130537 (arrangements 258629083)
+  expanded 4089, kept 8404, waiting 4240, dropped while waiting 2187, pruned 2897, least best credit 6, gadget searches 2168392 (arrangements 261352431)
+  expanded 6137, kept 12580, waiting 6255, dropped while waiting 4670, pruned 4286, least best credit 6, gadget searches 2216937 (arrangements 266711424)
+  expanded 8185, kept 17229, waiting 8493, dropped while waiting 6740, pruned 5226, least best credit 6, gadget searches 2257677 (arrangements 271915167)
+  expanded 10233, kept 21744, waiting 10505, dropped while waiting 9844, pruned 6310, least best credit 6, gadget searches 2282161 (arrangements 275624740)
+  expanded 12281, kept 26431, waiting 12782, dropped while waiting 12226, pruned 7274, least best credit 6, gadget searches 2297785 (arrangements 278385752)
+  expanded 14329, kept 31073, waiting 15036, dropped while waiting 15171, pruned 8274, least best credit 6, gadget searches 2304336 (arrangements 279693366)
+  expanded 16377, kept 35596, waiting 17066, dropped while waiting 17527, pruned 9418, least best credit 6, gadget searches 2315592 (arrangements 282366085)
+EMPTY after the word (145 letters): 2;1 1;2 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;1 1;0 1;1 1;0 2;1 1;2 1;1 2;1 1;2 1;1 2;1 1;1 2;1 1;2 1;1 1;0 2;1 1;2 1;0 1;1 1;0 1;1 1;0 1;1 1;0 
+expanded 18297, dropped while waiting 20232, still waiting 19365
+thread-seconds: closure 377, rolling 179, deferring 1712, domination 0
+functions kept 39941, steps 50384, pruned 10287, least best credit -16, largest depth 145, gadget searches 2324140 (arrangements 286730289)
+RESULT: some word cannot be read
+exit

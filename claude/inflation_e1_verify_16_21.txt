@@ -1,0 +1,68 @@
+n=16 rot8*(0        T=21 D=22 runs=[1, 1, 14] checked
+n=16 rot8*(0        T=21 D=22 runs=[1, 1, 1, 13] checked
+n=16 rot8*(0        T=21 D=22 runs=[1, 2, 1, 12] checked
+n=16 rot8*(0        T=21 D=22 runs=[1, 3, 1, 11] checked
+n=16 rot8*(0        T=21 D=22 runs=[1, 4, 1, 10] checked
+n=16 rot8*(0        T=21 D=22 runs=[1, 5, 1, 9] checked
+n=16 rot8*(0        T=21 D=22 runs=[1, 6, 1, 8] checked
+n=16 rot8*(0        T=21 D=22 runs=[1, 7, 1, 7] checked
+n=16 rot7           T=21 D=22 runs=[16] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 1, 15] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 1, 1, 14] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 2, 1, 13] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 3, 1, 12] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 4, 1, 11] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 5, 1, 10] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 6, 1, 9] checked
+n=17 rot8*(0        T=25 D=25 runs=[1, 7, 1, 8] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 1, 16] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 1, 1, 15] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 2, 1, 14] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 3, 1, 13] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 4, 1, 12] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 5, 1, 11] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 6, 1, 10] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 7, 1, 9] checked
+n=18 rot9*(0        T=28 D=28 runs=[1, 8, 1, 8] checked
+n=18 rot8           T=28 D=28 runs=[18] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 1, 17] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 1, 1, 16] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 2, 1, 15] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 3, 1, 14] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 4, 1, 13] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 5, 1, 12] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 6, 1, 11] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 7, 1, 10] checked
+n=19 rot9*(0        T=31 D=31 runs=[1, 8, 1, 9] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 1, 18] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 1, 1, 17] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 2, 1, 16] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 3, 1, 15] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 4, 1, 14] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 5, 1, 13] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 6, 1, 12] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 7, 1, 11] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 8, 1, 10] checked
+n=20 rot10*(0       T=33 D=34 runs=[1, 9, 1, 9] checked
+n=20 rot9           T=33 D=34 runs=[20] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 1, 19] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 1, 1, 18] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 2, 1, 17] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 3, 1, 16] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 4, 1, 15] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 5, 1, 14] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 6, 1, 13] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 7, 1, 12] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 8, 1, 11] checked
+n=21 rot10*(0       T=37 D=38 runs=[1, 9, 1, 10] checked
+n=16 rot8           T=22 D=22 runs=[16] checked
+n=17 rot8           T=24 D=25 runs=[17] checked
+n=17 rot9           T=24 D=25 runs=[17] checked
+n=18 rot9           T=27 D=28 runs=[18] checked
+n=19 rot9           T=30 D=31 runs=[19] checked
+n=19 rot10          T=30 D=31 runs=[19] checked
+n=20 rot10          T=34 D=34 runs=[20] checked
+n=21 rot10          T=38 D=38 runs=[21] checked
+n=21 rot11          T=38 D=38 runs=[21] checked
+runs with at least four tokens checked: 96, failures: 0
+persistence checks of the other runs: 96, failures: 0

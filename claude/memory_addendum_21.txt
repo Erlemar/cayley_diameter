@@ -1,0 +1,28 @@
+- **2026-11-22 (late): Theorem 21, computer-assisted (TILING_MODEL.md section 21). Diameter bound still NOT proved.**
+  Tight rings (blocks allowed), `3 | b`, `b >= 6`, `a = b + 1` or `b + 2`, even `Psi`: sorted by `ab/3` right jumps.
+  Lemma 19 never used `b >= a`; only the cover argument did. New cover: rings without a universal seam are closed
+  walks of weight `-K`; with the Howard potentials they are "one or two negative edges plus zero paths", and
+  `avoidneg2.exe` runs the product of those paths with the Theorem 20 automaton from origins 0..16 after the
+  closing edge (finite product, all lengths). Exceptions: 2 rings at (13,12), 79 at (14,12)/(17,15)/(20,18), all
+  with direct right-jump words (`jonly.exe`). Cross-check by enumeration: exactly 2 of 1,390,952 and 69 of
+  4,395,202 rings without an accepted origin, as predicted. With mirrors this gives tight rings of both balanced
+  types for `n = 0, 1, 5 mod 6`. Reuse the pattern "potentials turn a weight condition into a count of negative
+  edges" for other near-balanced classes.
+- Open residues, facts measured the same day (section 21.5), use before modelling:
+  (1) tight rings with `b = 1, 2 mod 3` have exact `W <= 10` in samples up to `a = 11` while `e >= a`; the only
+  on-budget family found is `((1;0)(2;1)(1;2))^m` with `3 | b` (class flow gives `W >= e`).
+  (2) optimal words often use a lift 4 longer (one R and one L retyped; cost = 2 x bump cells touched), e.g.
+  `(1;1)^8` is PERFECT there (`W = 4`); inside the minimal lift flat rings cost 10 (5 moves of type -1, any size,
+  `mono_lift.exe`) with returns deferred across the whole word.
+  (3) every lap model with a bounded list fails for residues 1, 2 because of those deferred returns, not because
+  of the budget: the next model must carry one inverted pair of each kind (or one retyped pair) through the lap.
+  (4) the pure phase model with immediate pair hops (`phasemin.cpp`) matches exact `W` for most random tight rings
+  but is wrong by a factor on flat rings; do not use it as a bound.
+  (5) dead ends of this round: learned configuration sets (`laplearn`, `lapydfa`, `lapyanti`) and antichains on
+  the exact-code lap (`lapanti`, `lapanti2`) all diverge; hub decomposition into two Young diagrams costs a
+  linear number of defects.
+- Tools added: `tight_exact.py` / `tight_exact_one.py` (exact `W` of rings given as letters, via `tight2.exe`, which
+  breaks above 32 tokens), `show_word.py`, `word_roles.py`, `lift_stats.py`, `minlift_flat.py`, `ring_lb.py`,
+  `classflow_ring.py`, `jonly_batch.py`, `xscan_ab.py`.
+- Harness: a Python patch with a backslash-n inside a C string must be written with the Write tool (heredocs
+  break it, again); `seamcheck.exe` with the dummy seam file `dummy_seam.txt` lists all rings of a size.

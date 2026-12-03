@@ -1,0 +1,39 @@
+macro table: 498 entries
+periodic words up to period 4: 146; zone 16, 4 for a letter, cap 60, start 3
+zero 0  period 1, credit after 30 letters 33, after 60 letters 33
+zero 5  period 1, credit after 30 letters 60, after 60 letters 60
+zero 45  period 2, credit after 30 letters 60, after 60 letters 60
+zero 132  period 3, credit after 30 letters 33, after 60 letters 33
+zero 042  period 3, credit after 30 letters 30, after 60 letters 30
+zero 114  period 3, credit after 30 letters 33, after 60 letters 33
+zero 334  period 3, credit after 30 letters 60, after 60 letters 60
+zero 244  period 3, credit after 30 letters 60, after 60 letters 60
+zero 344  period 3, credit after 30 letters 60, after 60 letters 60
+zero 235  period 3, credit after 30 letters 60, after 60 letters 60
+zero 335  period 3, credit after 30 letters 60, after 60 letters 60
+zero 145  period 3, credit after 30 letters 60, after 60 letters 60
+zero 245  period 3, credit after 30 letters 60, after 60 letters 60
+zero 445  period 3, credit after 30 letters 60, after 60 letters 60
+zero 355  period 3, credit after 30 letters 60, after 60 letters 60
+zero 455  period 3, credit after 30 letters 60, after 60 letters 60
+zero 0411  period 4, credit after 32 letters 30, after 64 letters 30
+zero 0132  period 4, credit after 32 letters 30, after 64 letters 30
+zero 0042  period 4, credit after 32 letters 30, after 64 letters 30
+zero 1452  period 4, credit after 32 letters 60, after 64 letters 60
+zero 1113  period 4, credit after 32 letters 33, after 64 letters 33
+zero 2333  period 4, credit after 32 letters 60, after 64 letters 60
+zero 1433  period 4, credit after 32 letters 60, after 64 letters 60
+zero 2433  period 4, credit after 32 letters 60, after 64 letters 60
+zero 1353  period 4, credit after 32 letters 33, after 64 letters 33
+zero 1344  period 4, credit after 32 letters 60, after 64 letters 60
+zero 3554  period 4, credit after 32 letters 60, after 64 letters 60
+zero 1335  period 4, credit after 32 letters 33, after 64 letters 33
+zero 3335  period 4, credit after 32 letters 60, after 64 letters 60
+zero 1145  period 4, credit after 32 letters 60, after 64 letters 60
+zero 4445  period 4, credit after 32 letters 60, after 64 letters 60
+zero 3545  period 4, credit after 32 letters 60, after 64 letters 60
+zero 3455  period 4, credit after 32 letters 60, after 64 letters 60
+zero 4455  period 4, credit after 32 letters 60, after 64 letters 60
+zero 3555  period 4, credit after 32 letters 60, after 64 letters 60
+zero 4555  period 4, credit after 32 letters 60, after 64 letters 60
+words that lose credit: 0, words with no gain: 36, of 146

@@ -1,0 +1,105 @@
+    size_t pruned = 0, tested = 0; int minbest = CMAX; long long emptyAt = -1; size_t lastrep = 0, expanded = 0, killed = 0;
+    size_t BATCH = getenv("PROF_BATCH") ? (size_t)atoll(getenv("PROF_BATCH")) : 64;
+    std::vector<char> dead(1, 0), done(1, 0); compact(nodes[0]); sig_of(nodes[0]);
+    std::unordered_map<std::string, std::vector<int> > bypre;
+    typedef std::pair<std::pair<int, int>, int> QI; std::priority_queue<QI, std::vector<QI>, std::greater<QI> > pq; pq.push(QI(std::make_pair(C0, 0), 0));
+    auto leq = [&](const Node &o, const Node &nn) -> bool {
+        if (o.nst > nn.nst || o.bestc > nn.bestc || (o.bloom & ~nn.bloom)) return false;      // o needs all its states in nn, with at least its credits
+        { size_t j = 0, nj = nn.fv.size(); for (const ST &x : o.fv) { while (j < nj && (nn.fv[j].lo < x.lo || (nn.fv[j].lo == x.lo && nn.fv[j].hi < x.hi))) j++; if (j == nj || nn.fv[j].lo != x.lo || nn.fv[j].hi != x.hi || nn.fv[j].cr < x.cr) return false; } }
+        for (int i = 0; i < NV; i++) if (o.V[i] > nn.V[i]) return false;
+        for (int i = 0; i < NV1; i++) if (o.V1[i] > nn.V1[i]) return false;
+        return true; };
+    auto dominated = [&](const Node &nn, int dep, int from) -> bool {
+        for (int d = std::min(MINDEP, (int)nn.ctx.size()); d <= dep; d++) { auto it = byctx.find(ctxkey(nn.ctx, d, nn.tag)); if (it == byctx.end()) continue;
+            const std::vector<int> &v = it->second; for (size_t k = v.size(); k-- > 0; ) { int id = v[k]; if (id < from) break; if (leq(nodes[id], nn)) return true; } }
+        return false; };
+    auto depof = [&](const Node &nn) { int dep = MINDEP; for (auto &x : nn.fv) { int r = (int)(x.lo & 15); if (r > dep) dep = r; } if (dep > (int)nn.ctx.size()) dep = (int)nn.ctx.size(); return dep; };
+    auto bestof = [&](const Node &nn) { int best = NOV; for (auto &x : nn.fv) if (x.cr > best) best = x.cr; for (int i = 0; i < NV; i++) if (nn.V[i] > best) best = nn.V[i]; for (int i = 0; i < NV1; i++) if (nn.V1[i] > best) best = nn.V1[i]; return best; };
+    const int BACKSUB = getenv("PROF_BACKSUB") ? atoi(getenv("PROF_BACKSUB")) : 1; size_t killedx = 0, skippedsub = 0;
+    auto deadanc = [&](int id) -> bool { int p = nodes[id].parent; int steps = 0; while (p >= 0) { if (dead[p]) return true; p = nodes[p].parent; if (++steps > 100000) break; } return false; };
+    int ORDER = getenv("PROF_ORDER") ? atoi(getenv("PROF_ORDER")) : 1;      // 1 = least best credit first, 0 = breadth first
+    while (!pq.empty()) {
+        if (nodes.size() > maxF) { printf("stopped: more than %zu functions%c", maxF, 10); break; }
+        if (emptyAt >= 0) break;
+        std::vector<int> batch; while (!pq.empty() && batch.size() < BATCH) { int id = pq.top().second; pq.pop(); if (dead[id] || done[id]) continue; if (BACKSUB && deadanc(id)) { dead[id] = 1; skippedsub++; continue; } done[id] = 1; batch.push_back(id); }
+        if (batch.empty()) break;
+        std::vector<std::vector<Node> > outv(batch.size()); std::vector<int> empl(batch.size(), -1);
+        size_t s_pruned = 0, s_tested = 0; int s_min = 1000;
+        #pragma omp parallel for schedule(dynamic, 1) reduction(+:s_pruned,s_tested) reduction(min:s_min)
+        for (long long bi = 0; bi < (long long)batch.size(); bi++) { int hh = batch[bi];
+            for (int l = 0; l < NL; l++) {
+                if (!tight(nodes[hh].ctx.data(), (int)nodes[hh].ctx.size(), l)) continue;
+                Node nn; step(nodes[hh], l, nn); compact(nn); sig_of(nn); s_tested++; nn.tag = (nodes[hh].tag + LG(l)) % 3;
+                int best = bestof(nn);
+                if (best == NOV) { if (empl[bi] < 0) empl[bi] = l; continue; }
+                if (best < s_min) s_min = best;
+                double td = nowsec(); bool dm = dominated(nn, depof(nn), 0); tadd(3, td);
+                if (dm) { s_pruned++; continue; }
+                nn.parent = hh; nn.letter = l; nn.depth = nodes[hh].depth + 1;
+                outv[bi].push_back(nn);
+            }
+        }
+        expanded += batch.size(); pruned += s_pruned; tested += s_tested; if (s_min < minbest) minbest = s_min;
+        for (size_t i = 0; i < batch.size(); i++) if (empl[i] >= 0 && emptyAt < 0) { emptyAt = (long long)batch[i]; std::vector<int> w = word_of(batch[i]); w.push_back(empl[i]); if (getenv("PROF_OUT")) { FILE *fo = fopen(getenv("PROF_OUT"), "w"); for (int x : w) fputc(48 + x, fo); fputc(10, fo); fclose(fo); } printf("EMPTY after the word (%zu letters): %s%c", w.size(), wordstr(w).c_str(), 10); fflush(stdout); }
+        int firstnew = (int)nodes.size();
+        for (size_t i = 0; i < batch.size(); i++) for (Node &nn : outv[i]) { int dep = depof(nn); if (dominated(nn, dep, firstnew)) { pruned++; continue; }
+            int best = bestof(nn); nn.ctx.resize(dep); int id = (int)nodes.size(); nodes.push_back(nn); dead.push_back(0); done.push_back(0);
+            std::string key = ctxkey(nodes[id].ctx, dep, nodes[id].tag);
+            // pending functions with the same or a longer context that are at least as good are not needed any more
+            { auto it = byctx.find(key); if (it != byctx.end()) for (int o : it->second) if (!dead[o] && (BACKSUB || !done[o]) && leq(nodes[id], nodes[o])) { dead[o] = 1; if (done[o]) killedx++; else killed++; } }
+            { auto it = bypre.find(key); if (it != bypre.end()) for (int o : it->second) if (!dead[o] && (BACKSUB || !done[o]) && leq(nodes[id], nodes[o])) { dead[o] = 1; if (done[o]) killedx++; else killed++; } }
+            byctx[key].push_back(id);
+            for (int d = std::min(MINDEP, dep); d < dep; d++) bypre[ctxkey(nodes[id].ctx, d, nodes[id].tag)].push_back(id);
+            pq.push(QI(std::make_pair(ORDER ? best : nodes[id].depth, ORDER ? nodes[id].depth : id), id)); }
+        if (verbose && expanded - lastrep >= 2000) { lastrep = expanded; { size_t alive = 0; for (size_t q = 0; q < nodes.size(); q++) if (!dead[q]) alive++; printf("  expanded %zu, kept %zu (not removed %zu), waiting %zu, dropped while waiting %zu, removed after expansion %zu, skipped below a removed one %zu, pruned %zu, least best credit %d, gadget searches %lld%c", expanded, nodes.size(), alive, pq.size(), killed, killedx, skippedsub, pruned, minbest, gcalls, 10); } fflush(stdout); }
+    }
+    if (getenv("PROF_VERIFY") && pq.empty() && emptyAt < 0) { long long vbad = 0, vtot = 0, vempty = 0; double tv = nowsec();
+        std::vector<int> al; for (size_t f = 0; f < nodes.size(); f++) if (!dead[f]) al.push_back((int)f);
+        #pragma omp parallel for schedule(dynamic, 8) reduction(+:vbad,vtot,vempty)
+        for (long long i = 0; i < (long long)al.size(); i++) { const Node &c = nodes[al[i]];
+            for (int l = 0; l < NL; l++) { if (!tight(c.ctx.data(), (int)c.ctx.size(), l)) continue; Node nn; step(c, l, nn); compact(nn); sig_of(nn); nn.tag = (c.tag + LG(l)) % 3; vtot++;
+                if (bestof(nn) == NOV) { vempty++; continue; }
+                int dep = depof(nn); bool dm = false;
+                for (int d = std::min(MINDEP, (int)nn.ctx.size()); d <= dep && !dm; d++) { auto it = byctx.find(ctxkey(nn.ctx, d, nn.tag)); if (it == byctx.end()) continue; for (int id : it->second) if (!dead[id] && leq(nodes[id], nn)) { dm = true; break; } }
+                if (!dm) vbad++; } }
+        printf("verification: %zu functions not removed (start function kept: %s), %lld children, empty %lld, not above a function that was not removed: %lld, %.0f s%c", al.size(), dead[0] ? "NO" : "yes", vtot, vempty, vbad, nowsec() - tv, 10); fflush(stdout); }
+    if (getenv("PROF_UNFOLD") && pq.empty() && emptyAt < 0) { int D = atoi(getenv("PROF_UNFOLD")); double tu = nowsec();
+        std::vector<Node> cur; for (size_t f = 0; f < nodes.size(); f++) if (!dead[f]) cur.push_back(nodes[f]);
+        printf("unfolding %d letters from %zu functions%c", D, cur.size(), 10); fflush(stdout); bool bad = false;
+        for (int lev = 1; lev <= D && !bad; lev++) {
+            std::vector<std::vector<Node> > outs(cur.size()); int nbad = 0;
+            #pragma omp parallel for schedule(dynamic, 4) reduction(+:nbad)
+            for (long long i = 0; i < (long long)cur.size(); i++) { const Node &c = cur[i];
+                for (int l = 0; l < NL; l++) { if (!tight(c.ctx.data(), (int)c.ctx.size(), l)) continue; Node nn; step(c, l, nn); compact(nn); sig_of(nn); nn.tag = (c.tag + LG(l)) % 3; nn.depth = c.depth + 1; nn.parent = -1; nn.letter = l;
+                    if (bestof(nn) == NOV) { nbad++; continue; }
+                    int dep = depof(nn); int want = std::min(lev, (int)nn.ctx.size()); if (dep < want) dep = want; nn.ctx.resize(dep); outs[i].push_back(nn); } }
+            if (nbad) { printf("unfolding: %d functions became empty at level %d%c", nbad, lev, 10); bad = true; break; }
+            std::vector<Node *> all; for (auto &v : outs) for (Node &nn : v) all.push_back(&nn);
+            std::sort(all.begin(), all.end(), [](const Node *x, const Node *y) { if (x->ctx.size() != y->ctx.size()) return x->ctx.size() < y->ctx.size(); if (x->nst != y->nst) return x->nst < y->nst; return x->bestc < y->bestc; });
+            std::vector<Node> nxt; std::unordered_map<std::string, std::vector<int> > idx;
+            for (Node *pn : all) { Node &nn = *pn; bool red = false; int n = (int)nn.ctx.size();
+                for (int d = std::min(lev, n); d <= n && !red; d++) { auto it = idx.find(ctxkey(nn.ctx, d, nn.tag)); if (it == idx.end()) continue; for (int g : it->second) if (leq(nxt[g], nn)) { red = true; break; } }
+                if (red) continue; idx[ctxkey(nn.ctx, n, nn.tag)].push_back((int)nxt.size()); nxt.push_back(nn); }
+            int mn = 1000; for (auto &nn : nxt) mn = std::min(mn, bestof(nn));
+            printf("  level %d: children %zu, minimal %zu, least best credit %d, %.0f s%c", lev, all.size(), nxt.size(), mn, nowsec() - tu, 10); fflush(stdout);
+            cur.swap(nxt); }
+        if (!bad) { nodes.swap(cur); dead.assign(nodes.size(), 0); done.assign(nodes.size(), 1); } }
+    if (getenv("PROF_FLATRESET") && pq.empty() && emptyAt < 0) {      // does a long run of the letter (1;1) reset every kept function?
+        int K = atoi(getenv("PROF_FLATRESET")); const int FL = 1;
+        std::vector<Node> per; { Node cur = nodes[0]; for (int t = 0; t < K + 6; t++) { Node nx; step(cur, FL, nx); compact(nx); sig_of(nx); cur = nx; if (t >= K) per.push_back(cur); } }
+        size_t okc = 0, badc = 0, deadc = 0, total = 0; std::vector<int> badlist;
+        #pragma omp parallel for schedule(dynamic, 4) reduction(+:okc,badc,deadc,total)
+        for (long long id = 0; id < (long long)nodes.size(); id++) { if (dead[id]) continue; total++;
+            Node cur = nodes[id]; bool alive = true;
+            for (int t = 0; t < K && alive; t++) { if (!tight(cur.ctx.data(), (int)cur.ctx.size(), FL)) { alive = false; break; } Node nx; step(cur, FL, nx); compact(nx); sig_of(nx); if (bestof(nx) == NOV) { alive = false; break; } cur = nx; }
+            if (!alive) { deadc++; continue; }
+            bool ok = false; for (size_t j = 0; j < per.size() && !ok; j++) if (leq(per[j], cur)) ok = true;
+            if (ok) okc++; else { badc++;
+                #pragma omp critical(badlist)
+                { if (badlist.size() < 10) badlist.push_back((int)id); } } }
+        printf("flat reset after %d letters (1;1): kept functions %zu, at least one of the six periodic functions %zu, not %zu, no tight continuation or dead %zu%c", K, total, okc, badc, deadc, 10);
+        for (int id : badlist) { std::vector<int> w = word_of(id); printf("   not reset: word "); for (int x : w) printf("%d", x); printf("%c", 10); }
+    }
+    printf("expanded %zu, dropped while waiting %zu, still waiting %zu%c", expanded, killed, pq.size(), 10);
+    printf("thread-seconds: closure %.0f, rolling %.0f, deferring %.0f, domination %.0f%c", TM[0], TM[1], TM[2], TM[3], 10);
+    bool notclosed = !pq.empty() && emptyAt < 0; if (notclosed && nodes.size() <= maxF) { printf("internal: queue not empty%c", 10); }

@@ -1,0 +1,13 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 12 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 3, alphabet 63, deferring from at most 3 rows
+  expanded 2018, kept 4556, waiting 2494, dropped while waiting 243, pruned 4267, least best credit 6, gadget searches 807570 (arrangements 49409126)
+  expanded 4066, kept 8951, waiting 4837, dropped while waiting 1239, pruned 8802, least best credit 6, gadget searches 899301 (arrangements 69073762)
+  expanded 6114, kept 15316, waiting 9119, dropped while waiting 4146, pruned 11376, least best credit 6, gadget searches 932057 (arrangements 79894338)
+  expanded 8162, kept 21817, waiting 13498, dropped while waiting 8328, pruned 13823, least best credit 6, gadget searches 938377 (arrangements 82460826)
+  expanded 10210, kept 29261, waiting 18885, dropped while waiting 14880, pruned 15305, least best credit -10, gadget searches 939955 (arrangements 82793377)
+EMPTY after the word (60 letters): 2;0 1;2 1;1 1;0 2;0 2;2 1;2 2;0 1;2 1;0 2;1 1;1 2;1 1;2 1;0 2;1 1;2 2;0 1;2 1;0 2;1 1;1 2;1 1;2 1;0 2;1 1;2 2;0 1;2 1;0 2;1 1;1 2;1 1;2 1;0 2;1 1;2 1;1 2;1 1;2 2;0 2;2 1;2 1;1 2;0 1;1 2;1 1;2 1;0 2;1 1;2 2;0 2;2 1;2 1;0 1;1 1;1 1;1 1;1 1;0 
+expanded 10274, dropped while waiting 16680, still waiting 18926
+thread-seconds: closure 54, rolling 470, deferring 5943, domination 0
+functions kept 29376, steps 44848, pruned 15466, least best credit -14, largest depth 58, gadget searches 939955 (arrangements 82793377)
+RESULT: some word cannot be read
+exit

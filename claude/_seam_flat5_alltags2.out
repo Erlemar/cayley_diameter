@@ -1,0 +1,3 @@
+functions with at least one letter: 18, seams 3, threads 3
+seams 3, universal (every function with the right tag passes) 1, without any function to test 0
+exit

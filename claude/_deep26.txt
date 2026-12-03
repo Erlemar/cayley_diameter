@@ -1,0 +1,23 @@
+profauto7: T=4 zone of at most 16 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 4, alphabet 26, deferring from at most 3 rows
+  explored 2126, kept 2703, pruned 3323, least best credit 8, depth 16, gadget searches 622017 (arrangements 210846130)
+  explored 4174, kept 4652, pruned 7129, least best credit 8, depth 21, gadget searches 772942 (arrangements 281457200)
+  explored 6222, kept 7447, pruned 10106, least best credit 8, depth 23, gadget searches 986155 (arrangements 345700442)
+  explored 8270, kept 9952, pruned 13377, least best credit 8, depth 25, gadget searches 1409257 (arrangements 458128964)
+  explored 10318, kept 11505, pruned 17538, least best credit 8, depth 26, gadget searches 1695321 (arrangements 556213130)
+stopped: more than 12000 functions
+functions kept 12221, steps 31179, pruned 18959, least best credit 8, largest depth 28, gadget searches 1714158 (arrangements 564017516)
+RESULT: not closed within the limit
+deep 0 depth 0 states 1 word 
+deep 997 depth 13 states 752 word 3131141141431
+deep 1994 depth 16 states 702 word 3131131131131314
+deep 2991 depth 18 states 550 word 313113113113113344
+deep 3988 depth 20 states 334 word 31311311413114111434
+deep 4985 depth 22 states 1872 word 3131131141311411311113
+deep 5982 depth 23 states 382 word 31311311413114113114144
+deep 6979 depth 24 states 817 word 313113114131141113114344
+deep 7976 depth 25 states 923 word 3131131141311311411414313
+deep 8973 depth 26 states 802 word 31311311413113113113131141
+deep 9970 depth 26 states 1765 word 31311311413114111411313113
+deep 10967 depth 27 states 584 word 313113114131131141311131114
+deep 11964 depth 28 states 1118 word 3131131141311311413111311443
+exit

@@ -1,0 +1,2 @@
+macro table: 498 entries
+periodic words up to period 3: 43; zone 18, 6 for a letter, cap 60, start 4

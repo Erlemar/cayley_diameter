@@ -1,0 +1,20 @@
+gaps=(2, 2, 14) classes=(0, 1, 2) d=28 excess=2
+gaps=(2, 3, 13) classes=(0, 2, 2) d=28 excess=2
+gaps=(2, 4, 12) classes=(0, 0, 2) d=28 excess=2
+gaps=(2, 5, 11) classes=(0, 1, 2) d=28 excess=2
+gaps=(2, 6, 10) classes=(0, 2, 2) d=28 excess=2
+gaps=(2, 7, 9) classes=(0, 0, 2) d=28 excess=2
+gaps=(2, 8, 8) classes=(0, 1, 2) d=28 excess=2
+gaps=(3, 3, 12) classes=(0, 0, 0) d=28 excess=2
+gaps=(3, 4, 11) classes=(0, 0, 1) d=28 excess=2
+gaps=(3, 5, 10) classes=(0, 0, 2) d=28 excess=2
+gaps=(3, 6, 9) classes=(0, 0, 0) d=28 excess=2
+gaps=(3, 7, 8) classes=(0, 0, 1) d=28 excess=2
+gaps=(4, 4, 10) classes=(0, 1, 2) d=26 excess=0
+gaps=(4, 5, 9) classes=(0, 0, 1) d=28 excess=2
+gaps=(4, 6, 8) classes=(0, 1, 1) d=28 excess=2
+gaps=(4, 7, 7) classes=(0, 1, 2) d=26 excess=0
+gaps=(5, 5, 8) classes=(0, 1, 2) d=26 excess=0
+gaps=(5, 6, 7) classes=(0, 2, 2) d=28 excess=2
+gaps=(6, 6, 6) classes=(0, 0, 0) d=28 excess=2
+n=18 b=9 q=3 f(L)=26 D=28  patterns by excess: {2: 16, 0: 3}

@@ -1,0 +1,2 @@
+   LLRLLRLRLRRLLRRRLR h=[1, 2, 2, 1, 0, 1, 0, 0, 1] e=8 W(lift)=8 game=2
+   LLRRLRRLLRRLLRLLRR h=[1, 0, 1, 0, 0, 0, 0, 0, 0] e=2 W(lift)=2 game=8

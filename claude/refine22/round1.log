@@ -1,0 +1,9 @@
+expanded 1612, dropped while waiting 36, still waiting 0
+functions kept 1648, steps 2271, pruned 624, least best credit 8, largest depth 16, gadget searches 158245 (arrangements 9565550)
+RESULT: closed. Every word can be read
+seams 263, universal (every function with the right tag passes) 126, without any function to test 0
+seams in the table 263, universal 126, without a function to test 0
+tight words of 10 letters: 8119, bad at their second letter: 50
+bad words on a closed walk: 0
+0 C:/Users/USER/cayley/research/wrapped
+exit

@@ -1,0 +1,14 @@
+  states 8191 / 26517, configurations 813224, subset entries 3576877
+  states 16383 / 55098, configurations 1440113, subset entries 11715787
+  states 24575 / 81816, configurations 1859792, subset entries 19035965
+  states 32767 / 111427, configurations 2150411, subset entries 27119110
+  states 40959 / 143212, configurations 2625426, subset entries 44590895
+  states 49151 / 169861, configurations 2880113, subset entries 61449377
+  states 57343 / 200116, configurations 3005506, subset entries 74366842
+  states 65535 / 229914, configurations 3631748, subset entries 90852008
+  states 73727 / 258283, configurations 3659554, subset entries 101932243
+  states 81919 / 284931, configurations 3664617, subset entries 115301805
+  states 90111 / 315055, configurations 3704562, subset entries 129034227
+  states 98303 / 346851, configurations 3846243, subset entries 143752196
+  states 106495 / 376773, configurations 4010367, subset entries 159363732
+  states 114687 / 406035, configurations 4057556, subset entries 169907459

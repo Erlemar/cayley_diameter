@@ -1,0 +1,2 @@
+a = 14 (width 5): necklaces 1182, budget of the line 24; with a seam within the budget: 1182
+exit

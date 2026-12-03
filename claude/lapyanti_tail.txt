@@ -1,0 +1,90 @@
+    // ---- antichain exploration.  A node is (set of configurations of Y, h_prev, sum of g mod 3, depth class).
+    // Y is not closed under domination, so inside Y the sets are compared by plain inclusion (sorted by id)
+    auto below = [&](const std::vector<int> &A, const std::vector<int> &B) { return A.size() <= B.size() && std::includes(B.begin(), B.end(), A.begin(), A.end()); };
+    struct Node { std::vector<int> set; int lh, gr, depth, parent, letter; std::string pw; };
+    std::vector<Node> nodes; std::deque<int> q;
+    std::vector<std::vector<int> > cls(2 * 3 * (MINW + 1) + 8);
+    auto clsid = [&](int lh, int gr, int depth) { return ((lh - 1) * 3 + gr) * (MINW + 1) + std::min(depth, MINW); };
+    long long made = 0, dropped = 0; size_t maxset = 0; std::vector<int> deadnodes;
+    auto offer = [&](std::vector<int> &set, int lh, int gr, int depth, int parent, int letter, const std::string &pw) {
+        made++;
+        if (set.empty()) { Node n; n.lh = lh; n.gr = gr; n.depth = depth; n.parent = parent; n.letter = letter; n.pw = pw; nodes.push_back(n); deadnodes.push_back((int)nodes.size() - 1); return; }
+        int ci = clsid(lh, gr, depth);
+        for (int v : cls[ci]) if (below(nodes[v].set, set)) { dropped++; return; }
+        Node n; n.set = set; n.lh = lh; n.gr = gr; n.depth = depth; n.parent = parent; n.letter = letter; n.pw = pw;
+        nodes.push_back(std::move(n)); int id = (int)nodes.size() - 1; cls[ci].push_back(id); q.push_back(id);
+        if (set.size() > maxset) maxset = set.size();
+    };
+    // start sets
+    size_t nstart = 0, nostart = 0, skipped = 0;
+    {
+        struct PNode { std::vector<int> w; std::vector<int> set; };
+        std::vector<PNode> cur; { PNode n; n.set.push_back(c0); cur.push_back(n); }
+        for (int len = 1; len <= LU; len++) {
+            std::vector<PNode> nxt;
+            for (auto &nd : cur) for (int letter = 0; letter < 6; letter++) {
+                if (!nd.w.empty() && !tightL(nd.w.back(), letter)) continue;
+                PNode n2; n2.w = nd.w; n2.w.push_back(letter); step(nd.set, letter, n2.set);
+                if (n2.set.empty()) continue;
+                nxt.push_back(std::move(n2));
+            }
+            cur.swap(nxt);
+        }
+        for (auto &nd : cur) {
+            int sg = 0; std::string ws; for (int l : nd.w) { ws.push_back((char)(48 + l)); sg += l % 3; }
+            if (sg < GMIN) { skipped++; continue; }
+            if (!ONLY.empty() && ws != ONLY) { skipped++; continue; }
+            std::vector<int> t; for (int x : nd.set) if (yid[x] >= 0) t.push_back(x);
+            if (t.empty()) { nostart++; continue; }
+            nstart++; offer(t, nd.w.back() / 3 + 1, sg % 3, 0, -1, -1, ws);
+        }
+        printf("prefixes of %d letters with total gap at least %d: %zu with a start set in Y, %zu without (others skipped: %zu)\n", LU, GMIN, nstart, nostart, skipped); fflush(stdout);
+    }
+    size_t done = 0; bool capped = false;
+    while (!q.empty()) {
+        int v = q.front(); q.pop_front(); done++;
+        if (nodes.size() > maxstates) { capped = true; break; }
+        std::vector<int> st = nodes[v].set; int lh0 = nodes[v].lh, gr0 = nodes[v].gr, d0 = nodes[v].depth;
+        for (int letter = 0; letter < 6; letter++) {
+            int h = letter / 3 + 1, g = letter % 3; if (!(g <= lh0 && lh0 <= g + h)) continue;
+            std::vector<int> ns;
+            for (int x : st) { const std::vector<int> &sc = ysucc[(size_t)yid[x] * 6 + letter]; ns.insert(ns.end(), sc.begin(), sc.end()); }
+            std::sort(ns.begin(), ns.end()); ns.erase(std::unique(ns.begin(), ns.end()), ns.end());
+            offer(ns, h, (gr0 + g) % 3, d0 + 1, v, letter, "");
+        }
+    }
+    size_t kept = 0; for (auto &c : cls) kept += c.size();
+    printf("antichain: sets made %lld, kept %zu%s, dropped %lld, expanded %zu, largest set %zu; words with no run within Y: %zu\n", made, kept, capped ? " (CAPPED)" : "", dropped, done, maxset, deadnodes.size()); fflush(stdout);
+    auto word_of = [&](int v) { std::string w; int x = v; while (nodes[x].parent >= 0) { w.push_back((char)(48 + nodes[x].letter)); x = nodes[x].parent; } std::reverse(w.begin(), w.end()); return nodes[x].pw + w; };
+    { FILE *fd = fopen(deadfile, "w"); size_t nw = 0; for (int v : deadnodes) { if (nw >= 3000) break; fprintf(fd, "%s\n", word_of(v).c_str()); nw++; } fclose(fd);
+      if (!deadnodes.empty()) printf("shortest word with no run within Y: %s\n", word_of(deadnodes[0]).c_str()); }
+    if (capped) return 2;
+    // ---- endings: which of them can be finished from every kept set (after MINW letters)?
+    FILE *fo = fopen(outfile, "w"); long long good = 0, words = 0;
+    for (int KL = 1; KL <= LS; KL++) {
+        std::vector<int> word(KL, 0); long long goodlen = 0, wordslen = 0;
+        while (true) {
+            bool okw = true; for (int i = 0; i + 1 < KL && okw; i++) if (!tightL(word[i], word[i + 1])) okw = false;
+            if (okw) {
+                std::vector<char> fin(NY, 0);
+                { std::vector<int> cur, nx;
+                  for (size_t i = 0; i < NY; i++) { cur.assign(1, Y[i]); for (int k = 0; k < KL && !cur.empty(); k++) { step(cur, word[k], nx); cur.swap(nx); }
+                      for (int x : cur) if (completable(x)) { fin[i] = 1; break; } } }
+                int sg = 0; for (int i = 0; i < KL; i++) sg += word[i] % 3;
+                int h1 = word[0] / 3 + 1, g1 = word[0] % 3; int grneed = (((BMOD - sg) % 3) + 3) % 3; long long nbad = 0;
+                for (int lh = 1; lh <= 2; lh++) { if (!(g1 <= lh && lh <= g1 + h1)) continue;
+                    for (int v : cls[clsid(lh, grneed, MINW)]) { bool f = false; for (int x : nodes[v].set) if (fin[yid[x]]) { f = true; break; } if (!f) nbad++; } }
+                std::string us; for (int l : word) us.push_back((char)(48 + l));
+                wordslen++; if (!nbad && deadnodes.empty()) { goodlen++; fprintf(fo, "%s\n", us.c_str()); }
+            }
+            int i = KL - 1; while (i >= 0 && word[i] == 5) { word[i] = 0; i--; }
+            if (i < 0) break;
+            word[i]++;
+        }
+        printf("endings of length %d: %lld words, finished from every kept set: %lld\n", KL, wordslen, goodlen); fflush(stdout);
+        good += goodlen; words += wordslen;
+    }
+    fclose(fo);
+    printf("good endings written: %lld\n", good);
+    return 0;
+}

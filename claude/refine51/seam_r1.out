@@ -1,0 +1,2 @@
+functions with at least one letter: 3096, seams 128, threads 6
+seams 128, universal (every function with the right tag passes) 93, without any function to test 0

@@ -1,0 +1,8 @@
+# SEAM_FAILLIST=file (use with stopfirst = 0): for every seam the contexts of all functions that do not pass
+# (failed or undecided), for the covering check that looks at the context behind the seam (cover_ctx.py).
+rep("            if (res >= 0) passed++; else { if (undecided) und++; else failed++; if (firstfail.empty()) firstfail = f.ctx; if (STOP) break; }",
+    "            if (res >= 0) passed++; else { if (undecided) und++; else failed++; if (firstfail.empty()) firstfail = f.ctx; if (FAILL) { if (!faillist.empty()) faillist += ' '; faillist += f.ctx.empty() ? std::string(\"-\") : f.ctx; faillist += undecided ? '?' : '!'; } if (STOP) break; }")
+rep("        int tested = 0, passed = 0, failed = 0, und = 0; std::string firstfail; Solver S;", "        int tested = 0, passed = 0, failed = 0, und = 0; std::string firstfail, faillist; Solver S;")
+rep("    std::vector<std::string> outline(seams.size()); long long done = 0;", "    std::vector<std::string> outline(seams.size()), failline(seams.size()); long long done = 0; const bool FAILL = getenv(\"SEAM_FAILLIST\") != 0;")
+rep("        outline[si] = head;\n", "        outline[si] = head; if (FAILL) { char hk[128]; snprintf(hk, sizeof hk, \"%d %d %d %s %d %d %d %d :\", s.ga, s.hq, s.gq, ls.c_str(), s.off, s.K, s.tag, s.wide); failline[si] = std::string(hk) + \" \" + faillist; }\n")
+rep("    for (size_t si = 0; si < seams.size(); si++) { fprintf(fo, \"%s%c\", outline[si].c_str(), 10);", "    if (FAILL) { FILE *ff2 = fopen(getenv(\"SEAM_FAILLIST\"), \"w\"); for (size_t si = 0; si < seams.size(); si++) fprintf(ff2, \"%s%c\", failline[si].c_str(), 10); fclose(ff2); }\n    for (size_t si = 0; si < seams.size(); si++) { fprintf(fo, \"%s%c\", outline[si].c_str(), 10);")

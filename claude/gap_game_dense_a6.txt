@@ -1,0 +1,2 @@
+a = b = 6: fully forced crossing-free rings with even e: 2372
+   within budget in JK : 2372

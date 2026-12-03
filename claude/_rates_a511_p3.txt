@@ -1,0 +1,21 @@
+macro table: 498 entries
+periodic words up to period 3: 57; zone 16, 4 for a letter, cap 60, start 4
+zero 3  period 1, credit after 24 letters 60, after 48 letters 60
+zero 6  period 1, credit after 24 letters 43, after 48 letters 43
+LOSES 07  period 2, credit after 24 letters 28, after 48 letters 16
+zero 031  period 3, credit after 24 letters 60, after 48 letters 60
+zero 132  period 3, credit after 24 letters 34, after 48 letters 34
+zero 042  period 3, credit after 24 letters 31, after 48 letters 31
+zero 142  period 3, credit after 24 letters 28, after 48 letters 28
+zero 133  period 3, credit after 24 letters 60, after 48 letters 60
+zero 273  period 3, credit after 24 letters 28, after 48 letters 28
+zero 114  period 3, credit after 24 letters 34, after 48 letters 34
+zero 334  period 3, credit after 24 letters 60, after 48 letters 60
+zero 344  period 3, credit after 24 letters 60, after 48 letters 60
+zero 335  period 3, credit after 24 letters 60, after 48 letters 60
+zero 017  period 3, credit after 24 letters 37, after 48 letters 37
+zero 048  period 3, credit after 24 letters 31, after 48 letters 31
+zero 348  period 3, credit after 24 letters 28, after 48 letters 28
+zero 358  period 3, credit after 24 letters 28, after 48 letters 28
+words that lose credit: 1, words with no gain: 16, of 57
+exit

@@ -1,0 +1,10 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 16 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 4, alphabet 59, deferring from at most 3 rows
+verification 1: 196 functions left (start function left: yes), 745 children, empty 0, not above a function that is left: 34, 221 s
+verification 2: 347 functions left (start function left: yes), 1320 children, empty 0, not above a function that is left: 15, 184 s
+verification 3: 378 functions left (start function left: yes), 1439 children, empty 0, not above a function that is left: 0, 296 s
+expanded 602, dropped while waiting 7, still waiting 0
+thread-seconds: closure 17252, rolling 239, deferring 679, domination 1
+functions kept 666, steps 2279, pruned 1663, least best credit 8, largest depth 40, gadget searches 8467483 (arrangements 12621429552)
+RESULT: closed. Every word can be read
+exit

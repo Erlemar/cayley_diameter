@@ -1,0 +1,4 @@
+a = 14, necklaces 1182, budget of the line 24
+   necklaces by case: [('flat ring', 1), ('round 0', 1174), ('round 1', 7)]
+   predicted lines solved exactly: [(('round 0', 'ok'), 1153), (('round 0', 'timeout'), 21), (('round 1', 'ok'), 4), (('round 1', 'timeout'), 3)]
+exit

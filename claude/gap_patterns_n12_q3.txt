@@ -1,0 +1,8 @@
+gaps=(2, 2, 8) classes=(0, 1, 2) d=13 excess=2
+gaps=(2, 3, 7) classes=(0, 2, 2) d=13 excess=2
+gaps=(2, 4, 6) classes=(0, 0, 2) d=13 excess=2
+gaps=(2, 5, 5) classes=(0, 1, 2) d=13 excess=2
+gaps=(3, 3, 6) classes=(0, 0, 0) d=13 excess=2
+gaps=(3, 4, 5) classes=(0, 0, 1) d=13 excess=2
+gaps=(4, 4, 4) classes=(0, 1, 2) d=13 excess=2
+n=12 b=6 q=3 f(L)=11 D=13  patterns by excess: {2: 7}

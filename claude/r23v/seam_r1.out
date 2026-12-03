@@ -1,0 +1,13 @@
+functions: 16418, seams 2329, threads 30
+  200 of 2329 seams
+  400 of 2329 seams
+  600 of 2329 seams
+  800 of 2329 seams
+  1000 of 2329 seams
+  1200 of 2329 seams
+  1400 of 2329 seams
+  1600 of 2329 seams
+  1800 of 2329 seams
+  2000 of 2329 seams
+  2200 of 2329 seams
+seams 2329, universal (every function with the right tag passes) 18, without any function to test 0

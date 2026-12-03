@@ -1,0 +1,8 @@
+N=24 r=1 swaps: L=143 f(L)=49 PhiStar=48 LB'=49 D=49 -> FOUND at LB' (d = LB') (nodes 112)
+N=24 r=2 swaps: L=142 f(L)=48 PhiStar=48 LB'=48 D=49 -> FOUND at LB' (d = LB') (nodes 103)
+N=24 r=3 swaps: L=141 f(L)=47 PhiStar=48 LB'=49 D=49 -> FOUND at LB' (d = LB') (nodes 42380)
+N=24 r=4 swaps: L=140 f(L)=48 PhiStar=48 LB'=48 D=49 -> FOUND at LB' (d = LB') (nodes 153459)
+N=24 r=5 swaps: L=139 f(L)=47 PhiStar=48 LB'=49 D=49 -> FOUND at LB' (d = LB') (nodes 5945)
+N=24 r=6 swaps: L=138 f(L)=46 PhiStar=48 LB'=48 D=49 -> FOUND at LB' (d = LB') (nodes 20965)
+N=24 r=7 swaps: L=137 f(L)=47 PhiStar=48 LB'=49 D=49 -> FOUND at LB' (d = LB') (nodes 255564)
+N=24 r=8 swaps: L=136 f(L)=46 PhiStar=48 LB'=48 D=49 -> FOUND at LB' (d = LB') (nodes 76592)

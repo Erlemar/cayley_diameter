@@ -1,0 +1,27 @@
+N=18 X=81 D=28  band Delta<=4  heuristic=class-flow
+Delta=0 L=81 f(L)=27: elements=1 orbits=1  d=f(L): 1  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 244; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 1, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 0:1
+Delta=1 L=80 f(L)=28: elements=155 orbits=10  d=f(L): 10  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 8512; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 10, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 2:10
+Delta=2 L=79 f(L)=27: elements=8058 orbits=240  d=f(L): 240  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 63714; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 240, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 1:240
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,15,14,17,16,2,1,0,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,14,15,16,17,0,2,1,4,3,6,5,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[8,10,11,12,13,14,15,17,16,2,1,0,3,4,5,6,7,9]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,12,11,13,14,15,17,16,2,1,0,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,13,12,15,14,16,17,0,2,1,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[10,9,12,11,13,14,15,16,17,0,2,1,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,14,15,17,16,2,1,0,3,4,6,5,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,14,15,16,17,0,2,1,6,5,4,3,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,15,14,13,17,16,2,1,0,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,14,15,17,16,3,1,0,2,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,14,15,16,1,17,2,0,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[12,11,10,9,13,14,15,16,17,0,2,1,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,15,14,13,12,16,17,0,2,1,3,4,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,14,15,16,17,3,1,0,4,2,5,6,7,8]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=28 h=26 x=[9,10,11,12,13,14,15,16,17,3,2,0,1,4,5,6,7,8]
+Delta=3 L=78 f(L)=26: elements=212364 orbits=4469  d=f(L): 4398  d=f(L)+2: 71  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 5666174; class-flow-forced excess: 56)
+   monotone at T=d: minimal lift 4469, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 0:4398 3:71
+Delta=4 L=77 f(L)=27: elements=3425570 orbits=57116  d=f(L): 57116  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 3440177; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 57116, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 2:57116
+TOTAL counterexample candidates: 0, node-limit cases: 0

@@ -1,0 +1,10 @@
+thread-seconds: closure 249, rolling 246, deferring 7983, domination 2
+functions kept 25362, steps 47313, pruned 21952, least best credit 8, largest depth 24, gadget searches 364419 (arrangements 9238808)
+RESULT: closed. Every word can be read
+seams 1062, universal (every function with the right tag passes) 11, without any function to test 0
+seams in the table 1062, universal 11, without a function to test 0
+tight words of 10 letters: 78732, bad at their second letter: 3722
+bad words on a closed walk: 3576
+closed walks of bad words: mean number of left-movers per row between 1.3333 and 2.0000
+3576 C:/Users/USER/cayley/research/wrap
+exit

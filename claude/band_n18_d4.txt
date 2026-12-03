@@ -1,0 +1,15 @@
+Delta=0: 1 orbits; Delta=1: 10 orbits so far
+Delta=1: 10 orbits; Delta=2: 240 orbits so far
+Delta=2: 240 orbits; Delta=3: 4469 orbits so far
+Delta=3: 4469 orbits; Delta=4: 57116 orbits so far
+N=18 X=81 D=28  band Delta<=4  heuristic=class-flow
+Delta=0 L=81 f(L)=27: orbits=1  d=f(L): 1  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 244; class-flow-forced excess: 0)
+Delta=1 L=80 f(L)=28: orbits=10  d=f(L): 10  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 8512; class-flow-forced excess: 0)
+Delta=2 L=79 f(L)=27: orbits=240  d=f(L): 240  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 63714; class-flow-forced excess: 0)
+Delta=3 L=78 f(L)=26: orbits=4469  d=f(L): 4398  d=f(L)+2: 71  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 5666174; class-flow-forced excess: 56)
+Delta=4 L=77 f(L)=27: orbits=57116  d=f(L): 57116  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 3440177; class-flow-forced excess: 0)
+TOTAL counterexample candidates: 0, node-limit cases: 0
+
+real	11m2.384s
+user	0m0.015s
+sys	0m0.015s

@@ -1,0 +1,6 @@
+N=18 r=1 swaps: L=80 f(L)=28 PhiStar=27 LB'=28 D=28 -> FOUND at LB' (d = LB') (nodes 49)
+N=18 r=2 swaps: L=79 f(L)=27 PhiStar=27 LB'=27 D=28 -> FOUND at LB' (d = LB') (nodes 1722)
+N=18 r=3 swaps: L=78 f(L)=26 PhiStar=27 LB'=28 D=28 -> FOUND at LB' (d = LB') (nodes 121)
+N=18 r=4 swaps: L=77 f(L)=27 PhiStar=27 LB'=27 D=28 -> FOUND at LB' (d = LB') (nodes 2543)
+N=18 r=5 swaps: L=76 f(L)=26 PhiStar=27 LB'=28 D=28 -> FOUND at LB' (d = LB') (nodes 119)
+N=18 r=6 swaps: L=75 f(L)=25 PhiStar=27 LB'=27 D=28 -> FOUND at LB' (d = LB') (nodes 24347)

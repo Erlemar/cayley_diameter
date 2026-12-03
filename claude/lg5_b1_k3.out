@@ -1,0 +1,27 @@
+BMOD=1 KMOV=3 LEFT=1 LMAX=9 MCAP=1 RSTR=1 SMAX=1 CMAX=5 CINIT=3 K=3 letters=63: configurations 9634549, internal moves 22836785, lookahead words 123
+iteration 1: removed 2694316743, winning states 2710665246
+iteration 2: removed 951595362, winning states 1759069884
+iteration 3: removed 367151292, winning states 1391918592
+iteration 4: removed 196699851, winning states 1195218741
+iteration 5: removed 124944603, winning states 1070274138
+iteration 6: removed 88738896, winning states 981535242
+iteration 7: removed 70259052, winning states 911276190
+iteration 8: removed 27496518, winning states 883779672
+iteration 9: removed 30420018, winning states 853359654
+iteration 10: removed 28265067, winning states 825094587
+iteration 11: removed 31789815, winning states 793304772
+iteration 12: removed 23796459, winning states 769508313
+iteration 13: removed 40297902, winning states 729210411
+iteration 14: removed 24168345, winning states 705042066
+iteration 15: removed 21059268, winning states 683982798
+iteration 16: removed 28741239, winning states 655241559
+iteration 17: removed 34411572, winning states 620829987
+iteration 18: removed 28291164, winning states 592538823
+iteration 19: removed 26918205, winning states 565620618
+iteration 20: removed 38517399, winning states 527103219
+iteration 21: removed 91605546, winning states 435497673
+iteration 22: removed 230633331, winning states 204864342
+iteration 23: removed 144481659, winning states 60382683
+iteration 24: removed 60050643, winning states 332040
+iteration 25: removed 332040, winning states 0
+winning states 0 (of at most 7110297162)

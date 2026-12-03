@@ -1,0 +1,10 @@
+macro table: 498 entries
+profauto7: T=5 zone of at most 16 tokens and 10 rows, gadget length 10, credit 5 for a letter, 3 for a move, cap 30, start 4, alphabet 54, deferring from at most 3 rows
+  expanded 2009, kept 3677, waiting 1668, dropped while waiting 812, pruned 2352, least best credit 9, gadget searches 1566203 (arrangements 1404093764)
+  expanded 4057, kept 8283, waiting 4184, dropped while waiting 3418, pruned 3890, least best credit 9, gadget searches 1566203 (arrangements 1404093764)
+EMPTY after the word (82 letters): 1;1 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 1;1 2;1 2;2 1;2 2;1 2;2 1;2 2;1 2;2 1;1 2;1 2;2 2;2 1;2 2;1 1;2 2;1 2;2 1;2 1;1 2;1 1;1 
+expanded 5657, dropped while waiting 6115, still waiting 6126
+thread-seconds: closure 1297, rolling 164, deferring 3291, domination 0
+functions kept 11959, steps 16976, pruned 5010, least best credit -18, largest depth 82, gadget searches 1577657 (arrangements 1434716425)
+RESULT: some word cannot be read
+exit

@@ -1,0 +1,122 @@
+  n=13 b=6 q=3 P=[1, 3, 8] pred=15 below=FOUND at=FOUND nodes=19,68
+  n=13 b=6 q=3 P=[1, 3, 10] pred=15 below=FOUND at=FOUND nodes=13,183
+  n=13 b=6 q=5 P=[2, 4, 7, 9, 11] pred=15 below=FOUND at=FOUND nodes=436,890
+  n=13 b=6 q=5 P=[1, 5, 7, 9, 12] pred=15 below=FOUND at=FOUND nodes=229,279
+  n=13 b=6 q=5 P=[0, 2, 4, 6, 9] pred=15 below=FOUND at=FOUND nodes=473,782
+n=13 b=6 ab=42 q=1 pred=15 : {('EXHAUSTED', 'FOUND'): 6}
+n=13 b=6 ab=42 q=2 pred=14 : {('EXHAUSTED', 'FOUND'): 5}
+n=13 b=6 ab=42 q=3 pred=15 : {('FOUND', 'FOUND'): 2, ('EXHAUSTED', 'FOUND'): 4}
+n=13 b=6 ab=42 q=4 pred=14 : {('EXHAUSTED', 'FOUND'): 6}
+n=13 b=6 ab=42 q=5 pred=15 : {('FOUND', 'FOUND'): 3, ('EXHAUSTED', 'FOUND'): 3}
+n=13 b=6 ab=42 q=6 pred=14 : {('EXHAUSTED', 'FOUND'): 5}
+  n=13 b=4 q=3 P=[2, 6, 10] pred=13 below=FOUND at=FOUND nodes=62,286
+  n=13 b=4 q=5 P=[1, 3, 5, 7, 11] pred=13 below=FOUND at=FOUND nodes=106,583
+  n=13 b=4 q=5 P=[2, 4, 6, 8, 12] pred=13 below=FOUND at=FOUND nodes=107,1190
+n=13 b=4 ab=36 q=1 pred=13 : {('EXHAUSTED', 'FOUND'): 4}
+n=13 b=4 ab=36 q=2 pred=12 : {('EXHAUSTED', 'FOUND'): 6}
+n=13 b=4 ab=36 q=3 pred=13 : {('FOUND', 'FOUND'): 1, ('EXHAUSTED', 'FOUND'): 5}
+n=13 b=4 ab=36 q=4 pred=12 : {('EXHAUSTED', 'FOUND'): 6}
+n=13 b=4 ab=36 q=5 pred=13 : {('EXHAUSTED', 'FOUND'): 4, ('FOUND', 'FOUND'): 2}
+n=13 b=4 ab=36 q=6 pred=12 : {('EXHAUSTED', 'FOUND'): 5}
+  n=14 b=6 q=3 P=[4, 8, 12] pred=17 below=FOUND at=FOUND nodes=1628,356
+  n=14 b=6 q=3 P=[3, 7, 11] pred=17 below=FOUND at=FOUND nodes=26,151
+  n=14 b=6 q=3 P=[2, 9, 13] pred=17 below=FOUND at=FOUND nodes=15,39
+  n=14 b=6 q=5 P=[0, 2, 5, 7, 9] pred=17 below=FOUND at=FOUND nodes=3621,83
+  n=14 b=6 q=5 P=[2, 6, 8, 10, 12] pred=17 below=FOUND at=FOUND nodes=367,2866
+  n=14 b=6 q=5 P=[2, 4, 6, 8, 13] pred=17 below=FOUND at=FOUND nodes=2742,1804
+  n=14 b=6 q=5 P=[2, 6, 8, 10, 13] pred=17 below=FOUND at=FOUND nodes=281,4029
+  n=14 b=6 q=5 P=[0, 4, 6, 8, 12] pred=17 below=FOUND at=FOUND nodes=1083,928
+n=14 b=6 ab=48 q=1 pred=17 : {('EXHAUSTED', 'FOUND'): 4}
+n=14 b=6 ab=48 q=2 pred=16 : {('EXHAUSTED', 'FOUND'): 6}
+n=14 b=6 ab=48 q=3 pred=17 : {('EXHAUSTED', 'FOUND'): 3, ('FOUND', 'FOUND'): 3}
+n=14 b=6 ab=48 q=4 pred=16 : {('EXHAUSTED', 'FOUND'): 6}
+n=14 b=6 ab=48 q=5 pred=17 : {('EXHAUSTED', 'FOUND'): 1, ('FOUND', 'FOUND'): 5}
+n=14 b=6 ab=48 q=6 pred=16 : {('EXHAUSTED', 'FOUND'): 6}
+  n=14 b=5 q=5 P=[0, 2, 4, 8, 11] pred=16 below=FOUND at=FOUND nodes=833,1023
+n=14 b=5 ab=45 q=1 pred=16 : {('EXHAUSTED', 'FOUND'): 5}
+n=14 b=5 ab=45 q=2 pred=15 : {('EXHAUSTED', 'FOUND'): 5}
+n=14 b=5 ab=45 q=3 pred=16 : {('EXHAUSTED', 'FOUND'): 6}
+n=14 b=5 ab=45 q=4 pred=15 : {('EXHAUSTED', 'FOUND'): 6}
+n=14 b=5 ab=45 q=5 pred=16 : {('EXHAUSTED', 'FOUND'): 5, ('FOUND', 'FOUND'): 1}
+n=14 b=5 ab=45 q=6 pred=15 : {('EXHAUSTED', 'FOUND'): 6}
+  n=15 b=6 q=3 P=[2, 6, 10] pred=19 below=FOUND at=FOUND nodes=3071,300
+  n=15 b=6 q=5 P=[2, 4, 6, 11, 13] pred=19 below=FOUND at=FOUND nodes=8503,674
+  n=15 b=6 q=5 P=[0, 3, 8, 11, 13] pred=19 below=FOUND at=FOUND nodes=738,43
+  n=15 b=6 q=5 P=[1, 3, 6, 8, 11] pred=19 below=FOUND at=FOUND nodes=22,767
+  n=15 b=6 q=5 P=[2, 4, 7, 9, 12] pred=19 below=FOUND at=FOUND nodes=20,1009
+n=15 b=6 ab=54 q=1 pred=19 : {('EXHAUSTED', 'FOUND'): 5}
+n=15 b=6 ab=54 q=2 pred=18 : {('EXHAUSTED', 'FOUND'): 6}
+n=15 b=6 ab=54 q=3 pred=19 : {('EXHAUSTED', 'FOUND'): 5, ('FOUND', 'FOUND'): 1}
+n=15 b=6 ab=54 q=4 pred=18 : {('EXHAUSTED', 'FOUND'): 5}
+n=15 b=6 ab=54 q=5 pred=19 : {('EXHAUSTED', 'FOUND'): 2, ('FOUND', 'FOUND'): 4}
+n=15 b=6 ab=54 q=6 pred=18 : {('EXHAUSTED', 'FOUND'): 6}
+  n=16 b=7 q=3 P=[1, 6, 11] pred=22 below=FOUND at=FOUND nodes=330,5627
+  n=16 b=7 q=3 P=[2, 10, 14] pred=22 below=FOUND at=FOUND nodes=347,20
+  n=16 b=7 q=3 P=[0, 8, 10] pred=22 below=FOUND at=FOUND nodes=928,163
+  n=16 b=7 q=3 P=[6, 8, 12] pred=22 below=FOUND at=FOUND nodes=4736,27
+  n=16 b=7 q=3 P=[2, 4, 9] pred=22 below=FOUND at=FOUND nodes=51,81
+  n=16 b=7 q=3 P=[0, 4, 14] pred=22 below=FOUND at=FOUND nodes=1811,2460
+  n=16 b=7 q=5 P=[0, 2, 9, 11, 14] pred=22 below=FOUND at=FOUND nodes=9764,4403
+  n=16 b=7 q=5 P=[2, 4, 10, 12, 15] pred=22 below=FOUND at=FOUND nodes=15461,362
+  n=16 b=7 q=5 P=[2, 7, 11, 13, 15] pred=22 below=FOUND at=FOUND nodes=888,1851
+  n=16 b=7 q=5 P=[0, 2, 4, 7, 12] pred=22 below=FOUND at=FOUND nodes=12731,931
+  n=16 b=7 q=5 P=[1, 3, 7, 10, 13] pred=22 below=FOUND at=FOUND nodes=1301,2613
+  n=16 b=7 q=5 P=[0, 2, 8, 12, 14] pred=22 below=FOUND at=FOUND nodes=930,257
+n=16 b=7 ab=63 q=1 pred=22 : {('EXHAUSTED', 'FOUND'): 5}
+n=16 b=7 ab=63 q=2 pred=21 : {('EXHAUSTED', 'FOUND'): 5}
+n=16 b=7 ab=63 q=3 pred=22 : {('FOUND', 'FOUND'): 6}
+n=16 b=7 ab=63 q=4 pred=21 : {('EXHAUSTED', 'FOUND'): 5}
+n=16 b=7 ab=63 q=5 pred=22 : {('FOUND', 'FOUND'): 6}
+n=16 b=7 ab=63 q=6 pred=21 : {('EXHAUSTED', 'FOUND'): 6}
+  n=16 b=6 q=5 P=[3, 9, 11, 13, 15] pred=21 below=FOUND at=FOUND nodes=147,455
+  n=16 b=6 q=5 P=[0, 3, 5, 7, 10] pred=21 below=FOUND at=FOUND nodes=40,2166
+  n=16 b=6 q=5 P=[5, 7, 9, 13, 15] pred=21 below=FOUND at=FOUND nodes=321,5406
+  n=16 b=6 q=5 P=[2, 5, 7, 10, 15] pred=21 below=FOUND at=FOUND nodes=897,80
+  n=16 b=6 q=5 P=[2, 4, 8, 13, 15] pred=21 below=FOUND at=FOUND nodes=354,77
+  n=16 b=6 q=5 P=[6, 8, 10, 12, 14] pred=21 below=FOUND at=FOUND nodes=289,71
+n=16 b=6 ab=60 q=1 pred=21 : {('EXHAUSTED', 'FOUND'): 5}
+n=16 b=6 ab=60 q=2 pred=20 : {('EXHAUSTED', 'FOUND'): 6}
+n=16 b=6 ab=60 q=3 pred=21 : {('EXHAUSTED', 'FOUND'): 6}
+n=16 b=6 ab=60 q=4 pred=20 : {('EXHAUSTED', 'FOUND'): 6}
+n=16 b=6 ab=60 q=5 pred=21 : {('FOUND', 'FOUND'): 6}
+n=16 b=6 ab=60 q=6 pred=20 : {('EXHAUSTED', 'FOUND'): 6}
+  n=17 b=8 q=3 P=[1, 8, 16] pred=25 below=FOUND at=FOUND nodes=109048,11727
+  n=17 b=8 q=3 P=[3, 6, 10] pred=25 below=FOUND at=FOUND nodes=18233,23
+  n=17 b=8 q=5 P=[0, 4, 6, 11, 13] pred=25 below=FOUND at=FOUND nodes=24126,1494
+  n=17 b=8 q=5 P=[4, 7, 9, 13, 15] pred=25 below=FOUND at=FOUND nodes=32986,6038
+  n=17 b=8 q=5 P=[1, 3, 5, 13, 16] pred=25 below=FOUND at=FOUND nodes=34949,209
+  n=17 b=8 q=5 P=[4, 8, 11, 13, 16] pred=25 below=FOUND at=FOUND nodes=8142,3021
+  n=17 b=8 q=5 P=[2, 4, 7, 11, 15] pred=25 below=FOUND at=FOUND nodes=60,2377
+n=17 b=8 ab=72 q=1 pred=25 : {('EXHAUSTED', 'FOUND'): 4}
+n=17 b=8 ab=72 q=2 pred=24 : {('EXHAUSTED', 'FOUND'): 6}
+n=17 b=8 ab=72 q=3 pred=25 : {('EXHAUSTED', 'FOUND'): 3, ('FOUND', 'FOUND'): 2}
+n=17 b=8 ab=72 q=4 pred=24 : {('EXHAUSTED', 'FOUND'): 6}
+n=17 b=8 ab=72 q=5 pred=25 : {('FOUND', 'FOUND'): 5, ('EXHAUSTED', 'FOUND'): 1}
+n=17 b=8 ab=72 q=6 pred=24 : {('EXHAUSTED', 'FOUND'): 6}
+  n=18 b=9 q=3 P=[5, 12, 16] pred=28 below=FOUND at=FOUND nodes=8414,3784
+  n=18 b=9 q=5 P=[1, 4, 7, 9, 11] pred=28 below=FOUND at=FOUND nodes=25686,473
+  n=18 b=9 q=5 P=[3, 5, 9, 11, 16] pred=28 below=FOUND at=FOUND nodes=539,2490
+  n=18 b=9 q=5 P=[0, 4, 7, 11, 14] pred=28 below=FOUND at=FOUND nodes=602,46
+  n=18 b=9 q=5 P=[0, 2, 4, 7, 12] pred=28 below=FOUND at=FOUND nodes=12681,1071
+n=18 b=9 ab=81 q=1 pred=28 : {('EXHAUSTED', 'FOUND'): 5}
+n=18 b=9 ab=81 q=2 pred=27 : {('EXHAUSTED', 'FOUND'): 6}
+n=18 b=9 ab=81 q=3 pred=28 : {('EXHAUSTED', 'FOUND'): 5, ('FOUND', 'FOUND'): 1}
+n=18 b=9 ab=81 q=4 pred=27 : {('EXHAUSTED', 'FOUND'): 6}
+n=18 b=9 ab=81 q=5 pred=28 : {('EXHAUSTED', 'FOUND'): 2, ('FOUND', 'FOUND'): 4}
+n=18 b=9 ab=81 q=6 pred=27 : {('EXHAUSTED', 'FOUND'): 6}
+  n=18 b=6 q=3 P=[7, 12, 17] pred=25 below=FOUND at=FOUND nodes=1381,2373
+  n=18 b=6 q=5 P=[1, 4, 6, 13, 17] pred=25 below=FOUND at=FOUND nodes=17285,1982
+  n=18 b=6 q=5 P=[3, 7, 11, 13, 16] pred=25 below=FOUND at=FOUND nodes=12541,1071
+  n=18 b=6 q=5 P=[1, 4, 6, 9, 14] pred=25 below=FOUND at=FOUND nodes=3690,296
+  n=18 b=6 q=5 P=[7, 10, 12, 14, 17] pred=25 below=FOUND at=FOUND nodes=468,59
+  n=18 b=6 q=5 P=[5, 7, 9, 12, 15] pred=25 below=FOUND at=FOUND nodes=5420,1243
+n=18 b=6 ab=72 q=1 pred=25 : {('EXHAUSTED', 'FOUND'): 5}
+n=18 b=6 ab=72 q=2 pred=24 : {('EXHAUSTED', 'FOUND'): 6}
+n=18 b=6 ab=72 q=3 pred=25 : {('EXHAUSTED', 'FOUND'): 5, ('FOUND', 'FOUND'): 1}
+n=18 b=6 ab=72 q=4 pred=24 : {('EXHAUSTED', 'FOUND'): 6}
+n=18 b=6 ab=72 q=5 pred=25 : {('FOUND', 'FOUND'): 5, ('EXHAUSTED', 'FOUND'): 1}
+n=18 b=6 ab=72 q=6 pred=24 : {('EXHAUSTED', 'FOUND'): 6}
+
+real	0m34.072s
+user	0m0.000s
+sys	0m0.015s

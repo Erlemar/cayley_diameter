@@ -1,0 +1,3 @@
+n=22: least lift length 110, X=121, deficit E=11, budget for the waste E + delta = 13
+lifts tried 2091 (up to 2 pairs retyped each way), 68 s
+best waste found: 10  (pairs typed LL [0, 1], RR [3, 4], left jumps True, origin 3, moves 40);  d <= 40, bound D(n) = 41

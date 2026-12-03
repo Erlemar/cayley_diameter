@@ -1,0 +1,104 @@
+    // the antichain construction, in parallel batches (thin10)
+    int NT = omp_get_max_threads(); size_t BATCH = getenv("THIN10_BATCH") ? (size_t)atoll(getenv("THIN10_BATCH")) : 1024; int STOPEMPTY = getenv("THIN10_STOPEMPTY") ? atoi(getenv("THIN10_STOPEMPTY")) : 0;
+    printf("threads %d, batch %zu%c", NT, BATCH, 10); fflush(stdout);
+    struct Work { std::vector<signed char> val; std::vector<char> der; std::vector<uint32_t> touched; std::vector<std::vector<uint32_t> > bucket; std::vector<std::pair<uint32_t, signed char> > fullset, gens; };
+    std::vector<Work> works(NT);
+    for (int t = 0; t < NT; t++) { works[t].val.assign(N, -1); works[t].der.assign(N, 0); works[t].bucket.resize(17 * 128 + 2); }
+    // functions: generators in flat arrays
+    std::vector<uint32_t> g_id; std::vector<signed char> g_v; std::vector<size_t> f_off; std::vector<int32_t> parent; std::vector<signed char> pletter; std::vector<int32_t> depth;
+    std::vector<int32_t> anchor_head(N, -1), anchor_next;
+    auto word_of = [&](int k) { std::string w; while (parent[k] >= 0) { char tmp[8]; snprintf(tmp, sizeof tmp, "%d;%d ", pletter[k] / 3 + 1, pletter[k] % 3); w = std::string(tmp) + w; k = parent[k]; } return w; };
+    f_off.push_back(0); g_id.push_back(start); g_v.push_back((signed char)C0); f_off.push_back(1); parent.push_back(-1); pletter.push_back(-1); depth.push_back(0);
+    anchor_next.push_back(anchor_head[start]); anchor_head[start] = 0;
+    long long emptyAt = -1; size_t maxgens = 1, maxfull = 1, pruned = 0, tested = 0, dupes = 0; int mincredit = C0;
+    struct Cand { int32_t par; signed char letter; std::vector<std::pair<uint32_t, signed char> > gens; };
+    size_t lastreport = 0;
+    for (size_t head = 0; head + 1 < f_off.size(); ) {
+        size_t nF = f_off.size() - 1;
+        if (nF > maxF) { printf("stopped: more than %zu functions%c", maxF, 10); break; }
+        if (STOPEMPTY && emptyAt >= 0) break;
+        size_t hi = std::min(head + BATCH, nF);
+        std::vector<std::vector<Cand> > out(hi - head); std::vector<long long> emp(hi - head, -1); std::vector<int> empl(hi - head, -1);
+        size_t s_pruned = 0, s_tested = 0, s_maxfull = 0; int s_min = 1000;
+        #pragma omp parallel for schedule(dynamic, 1) reduction(+:s_pruned,s_tested) reduction(max:s_maxfull) reduction(min:s_min)
+        for (long long hh = (long long)head; hh < (long long)hi; hh++) {
+            Work &wk = works[omp_get_thread_num()]; std::vector<signed char> &val = wk.val; std::vector<char> &der = wk.der; std::vector<uint32_t> &touched = wk.touched; std::vector<std::vector<uint32_t> > &bucket = wk.bucket;
+            auto touch = [&](uint32_t c, int &maxw) { touched.push_back(c); bucket[wt[c]].push_back(c); if ((int)wt[c] > maxw) maxw = wt[c]; };
+            auto closure = [&](int maxw) {
+                for (int w = maxw; w >= 0; w--) {
+                    std::vector<uint32_t> &bk = bucket[w]; if (bk.empty()) continue;
+                    for (size_t t2 = 0; t2 < bk.size(); t2++) { uint32_t c = bk[t2]; int v = val[c]; char from = (stop[c] || der[c]) ? 1 : 0; int dummy = 0;
+                        if (dr[c] >= 0) { uint32_t sx = (uint32_t)dr[c]; if (val[sx] < 0) touch(sx, dummy);
+                            if (v > val[sx]) { val[sx] = (signed char)v; der[sx] = from; } else if (v == val[sx] && from) der[sx] = 1; }
+                        if (v >= MC) for (uint32_t e = mv_off[c]; e < mv_off[c + 1]; e++) { uint32_t sx = mv_dst[e]; if (val[sx] < 0) touch(sx, dummy);
+                            if (v - MC > val[sx]) { val[sx] = (signed char)(v - MC); der[sx] = from; } else if (v - MC == val[sx] && from) der[sx] = 1; } }
+                    bk.clear();
+                }
+            };
+            touched.clear(); int maxw = -1;
+            for (size_t e = f_off[hh]; e < f_off[hh + 1]; e++) { uint32_t c1 = g_id[e]; if (val[c1] < 0) touch(c1, maxw); if (g_v[e] > val[c1]) val[c1] = g_v[e]; }
+            closure(maxw);
+            wk.fullset.clear(); for (uint32_t c : touched) { if (stop[c]) wk.fullset.push_back(std::make_pair(c, val[c])); val[c] = -1; der[c] = 0; }
+            int hpall = hpof[g_id[f_off[hh]]]; int hp = hpall & 3, flag = hpall & 4;
+            for (int l = 0; l < 6; l++) {
+                int h = l / 3 + 1, g = l % 3;
+                if (hp && !(g <= hp && hp <= g + h)) continue;
+                if (BLOCKFREE && flag && g == 0 && hp == h) continue;
+                if (!((ALPHA >> l) & 1)) continue;
+                touched.clear(); maxw = -1; int cr = CR + LAM * (1 - g);
+                for (auto &e : wk.fullset) { int32_t c1 = let[(size_t)e.first * 6 + l]; if (c1 < 0) continue; int v = std::min((int)e.second + cr, CMAX);
+                    if (val[c1] < 0) touch((uint32_t)c1, maxw); if (v > val[c1]) val[c1] = (signed char)v; }
+                closure(maxw); s_tested++;
+                if (touched.size() > s_maxfull) s_maxfull = touched.size();
+                int best = -1; wk.gens.clear();
+                for (uint32_t c : touched) if (stop[c]) { if (val[c] > best) best = val[c]; if (!der[c]) wk.gens.push_back(std::make_pair(c, val[c])); }
+                if (best < 0) { for (uint32_t c : touched) { val[c] = -1; der[c] = 0; } if (emp[hh - head] < 0) { emp[hh - head] = hh; empl[hh - head] = l; } continue; }
+                if (best < s_min) s_min = best;
+                bool dom = false;
+                for (uint32_t c : touched) { if (!stop[c]) continue;
+                    for (int32_t f = anchor_head[c]; f >= 0 && !dom; f = anchor_next[f]) { bool ok = true;
+                        for (size_t e = f_off[f]; e < f_off[f + 1]; e++) if (val[g_id[e]] < g_v[e]) { ok = false; break; }
+                        if (ok) dom = true; }
+                    if (dom) break; }
+                for (uint32_t c : touched) { val[c] = -1; der[c] = 0; }
+                if (dom) { s_pruned++; continue; }
+                std::sort(wk.gens.begin(), wk.gens.end());
+                Cand cd; cd.par = (int32_t)hh; cd.letter = (signed char)l; cd.gens = wk.gens; out[hh - head].push_back(cd);
+            }
+        }
+        pruned += s_pruned; tested += s_tested; if (s_maxfull > maxfull) maxfull = s_maxfull; if (s_min < mincredit) mincredit = s_min;
+        for (size_t i = 0; i < hi - head; i++) if (emp[i] >= 0 && emptyAt < 0) { emptyAt = emp[i]; printf("EMPTY after the word: %s%d;%d%c", word_of((int)emp[i]).c_str(), empl[i] / 3 + 1, empl[i] % 3, 10); fflush(stdout); }
+        // sequential merge; exact duplicates inside the batch are dropped
+        size_t batch_first = f_off.size() - 1;
+        std::unordered_multimap<unsigned long long, int> seen;
+        for (size_t i = 0; i < hi - head; i++) for (Cand &cd : out[i]) {
+            unsigned long long hsh = 1469598103934665603ULL; for (auto &e : cd.gens) { hsh ^= (unsigned long long)e.first * 131 + (unsigned char)e.second; hsh *= 1099511628211ULL; hsh ^= hsh >> 29; }
+            bool dup = false; auto rg = seen.equal_range(hsh);
+            for (auto it = rg.first; it != rg.second && !dup; ++it) { int f = it->second; size_t len = f_off[f + 1] - f_off[f]; if (len != cd.gens.size()) continue; bool same = true;
+                for (size_t e = 0; e < len; e++) if (g_id[f_off[f] + e] != cd.gens[e].first || g_v[f_off[f] + e] != cd.gens[e].second) { same = false; break; }
+                if (same) dup = true; }
+            if (dup) { dupes++; continue; }
+            if (cd.gens.size() > maxgens) maxgens = cd.gens.size();
+            int bi = 0; for (size_t k = 1; k < cd.gens.size(); k++) if (cd.gens[k].second > cd.gens[bi].second) bi = (int)k;
+            for (auto &e : cd.gens) { g_id.push_back(e.first); g_v.push_back(e.second); }
+            int fid = (int)f_off.size() - 1; f_off.push_back(g_id.size()); parent.push_back(cd.par); pletter.push_back(cd.letter); depth.push_back(depth[cd.par] + 1);
+            anchor_next.push_back(anchor_head[cd.gens[bi].first]); anchor_head[cd.gens[bi].first] = fid;
+            seen.insert(std::make_pair(hsh, fid));
+        }
+        (void)batch_first;
+        head = hi;
+        if (verbose && head - lastreport >= 20000) { lastreport = head; printf("  explored %zu, kept %zu, pruned %zu, duplicates %zu, generators at most %zu (mean %.1f), closure at most %zu, least best credit %d, depth %d%c", head, f_off.size() - 1, pruned, dupes, maxgens, (double)g_id.size() / (f_off.size() - 1), maxfull, mincredit, depth[head - 1], 10); fflush(stdout); }
+    }
+    size_t nF = f_off.size() - 1;
+    printf("functions kept %zu, steps %zu, pruned %zu, duplicates %zu, generators at most %zu (mean %.1f), closure at most %zu, least best credit %d, largest depth %d%c", nF, tested, pruned, dupes, maxgens, (double)g_id.size() / nF, maxfull, mincredit, depth.back(), 10);
+    if (emptyAt < 0 && nF <= maxF) printf("RESULT: closed. Every word can be read with %d units for each letter and %d for each move (start credit %d, cap %d, window %d)%c", CR, MC, C0, CMAX, WMAX, 10);
+    else if (emptyAt >= 0) printf("RESULT: some word cannot be read%c", 10);
+    else printf("RESULT: not closed within the limit%c", 10);
+    if (getenv("THIN10_DUMP") && emptyAt < 0 && nF <= maxF) {
+        // certificate: the kept functions (generators as packed keys are not kept here; ids refer to the breadth first order of the table)
+        FILE *fo = fopen(getenv("THIN10_DUMP"), "wb"); unsigned long long hdr[4] = { (unsigned long long)nF, (unsigned long long)g_id.size(), (unsigned long long)N, 0 }; fwrite(hdr, 8, 4, fo);
+        fwrite(f_off.data(), sizeof(size_t), f_off.size(), fo); fwrite(g_id.data(), 4, g_id.size(), fo); fwrite(g_v.data(), 1, g_v.size(), fo); fclose(fo);
+        printf("certificate written%c", 10);
+    }
+    return 0;
+}

@@ -1,0 +1,6 @@
+11,11,11,11,11,11,11,11,11,11  a=10 b=10 e=10 exact d=32 budget 34:   p=1: best 32, within budget 80 of 80   p=2: best 32, within budget 80 of 80
+11,11,21,11,11,21,11,11,21,11  a=10 b=10 e=13 exact d=31 budget 34:   p=1: best 31, within budget 80 of 80   p=2: best 33, within budget 80 of 69
+20,11,21,21,12,11,21,12,11,10  a=10 b=10 e=14 exact d=30 budget 34:   p=1: best 32, within budget 60 of 60   p=2: best 32, within budget 60 of 60
+20,12,11,21,20,21,12,20,12,21  a=10 b=10 e=16 exact d=30 budget 34:   p=1: best 30, within budget 59 of 59   p=2: best 30, within budget 59 of 59
+11,11,21,12,10,20,12,21,21,21  a=10 b=10 e=15 exact d=31 budget 34:   p=1: best 31, within budget 74 of 74   p=2: best 31, within budget 74 of 71
+rings 3, rings where no retyped lap route is within the budget: 0

@@ -1,0 +1,6 @@
+  no seam: 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1
+a=18 b=18: rings 1426087086, without a universal seam 1
+
+real	10m14.509s
+user	0m0.000s
+sys	0m0.015s

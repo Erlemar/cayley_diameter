@@ -1,0 +1,45 @@
+struct KeyHash2 { size_t operator()(const Key &k) const { u64 x = k.a * 0x9E3779B97F4A7C15ULL ^ (k.b + 0x7F4A7C159E3779B9ULL) * 0xC2B2AE3D27D4EB4FULL; x ^= x >> 29; return (size_t)x; } };
+struct KeyEq2 { bool operator()(const Key &x, const Key &y) const { return x.a == y.a && x.b == y.b; } };
+// linewin: least number of moves for one line of the retyped route, read as a stream with a bounded window.
+// usage: linewin WMIN WMAX word      word = digits of the standard letters (h-1)*3+g read after R_(q-1); the root and the
+// four closing letters of the flat context are added.  For each window: least number of moves, or "none".
+int main(int argc, char **argv) {
+    if (argc < 4) { fprintf(stderr, "usage: linewin WMIN WMAX word%c", 10); return 1; }
+    int W0 = atoi(argv[1]), W1 = atoi(argv[2]); std::vector<int> word; for (const char *p = argv[3]; *p; p++) word.push_back(*p - '0');
+    int nlet = 1 + (int)word.size() + NCL; int budget = (4 * nlet + 4) / 3;
+    printf("letters %d, budget floor((4a+4)/3) = %d%c", nlet, budget, 10);
+    for (WMAX = W0; WMAX <= W1; WMAX++) {
+        int CAPC = std::min(15, WMAX + 4);      // at most 15 tokens can be packed
+        typedef std::unordered_map<Key, int, KeyHash2, KeyEq2> Map;
+        Map cur;
+        Cfg b0; memset(&b0, 0, sizeof b0); b0.n = 3; b0.hp = 0; b0.rl = 31; b0.ph = 0; for (int i = 0; i < 3; i++) { b0.rk[i] = (unsigned char)i; b0.ty[i] = 1; }
+        Cfg c0; add_any(b0, 0, 1, 0, 0, 0, WMAX, c0); cur[pack(c0)] = 0;
+        int total = (int)word.size() + NCL; bool dead = false; size_t maxstates = 0;
+        for (int step = 0; step <= total && !dead; step++) {
+            // closure under moves (cost 1) and forced drops, by layers of cost
+            int maxm = budget + 2;
+            std::vector<std::vector<Key> > layer(maxm + 2);
+            for (auto &kv : cur) if (kv.second <= maxm) layer[kv.second].push_back(kv.first);
+            Cfg sc[48];
+            for (int m = 0; m <= maxm; m++) for (size_t t = 0; t < layer[m].size(); t++) { Key kk = layer[m][t]; auto it = cur.find(kk); if (it == cur.end() || it->second != m) continue;
+                Cfg c; unpack(kk, c);
+                auto push = [&](const Cfg &d, int mm) { if (mm > maxm) return; Key kd = pack(d); auto it2 = cur.find(kd); if (it2 == cur.end() || it2->second > mm) { cur[kd] = mm; layer[mm].push_back(kd); } };
+                if (droppable(c)) { Cfg d; do_drop(c, d); push(d, m); continue; }
+                int cnt = move_succ(c, sc); for (int j = 0; j < cnt; j++) push(sc[j], m + 1); }
+            if (cur.size() > maxstates) maxstates = cur.size();
+            if (step == total) break;
+            Map nx;
+            for (auto &kv : cur) { Cfg c; unpack(kv.first, c); if (droppable(c)) continue; Cfg d; int r;
+                if (step < (int)word.size()) r = add_any(c, 0, word[step] / 3 + 1, word[step] % 3, 0, 0, WMAX, d);
+                else { const CL &cl = CLOSING[step - (int)word.size()]; r = add_any(c, cl.kind, cl.h, cl.g, cl.ov, 0, CAPC, d); if (r == 0) d.ph = step - (int)word.size() + 1; }
+                if (r != 0) continue; Key kd = pack(d); auto it2 = nx.find(kd); if (it2 == nx.end() || it2->second > kv.second) nx[kd] = kv.second; }
+            cur.swap(nx); if (cur.empty()) dead = true;
+        }
+        int best = -1;
+        if (!dead) for (auto &kv : cur) { Cfg c; unpack(kv.first, c); bool so = true; for (int x = 0; x + 1 < c.n; x++) if (c.rk[x] > c.rk[x + 1]) { so = false; break; } if (so && (best < 0 || kv.second < best)) best = kv.second; }
+        if (best >= 0) printf("window %d: least number of moves %d (%s), states at most %zu%c", WMAX, best, best <= budget ? "within the budget" : "over", maxstates, 10);
+        else printf("window %d: none within %d moves, states at most %zu%c", WMAX, budget + 2, maxstates, 10);
+        fflush(stdout);
+    }
+    return 0;
+}

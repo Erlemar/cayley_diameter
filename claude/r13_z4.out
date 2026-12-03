@@ -1,0 +1,21 @@
+ring 11,11,21,11,11,21,11,11,21,11,11,21,11  a=13 b=13  thin remainder t=4: L=35 d=17 (a+3=16)
+codes of the right-movers in position order: [3, 2, 3, 3, 2, 3, 3, 2, 3, 3, 2, 3, 3]
+        R0 l0 R1 l1 R2 l2 R3 l3 R4 l4 R5 l5 R6 l6 R7 l7 R8 l8 R9 l9 R10 l10 R11 l11 R12 l12
+14R     R0 l0 R1 l1 R2 l2 R3 l3 R4 l4 R5 l5 R6 l6 l8 R7 l7 R8 R9 l9 R10 l10 R11 l11 R12 l12    l8 left over R7 l7 R8
+8R      R0 l0 R1 l1 R2 l2 R3 l3 l5 R4 l4 R5 R6 l6 l8 R7 l7 R8 R9 l9 R10 l10 R11 l11 R12 l12    l5 left over R4 l4 R5
+20L     R0 l0 R1 l1 R2 l2 R3 l3 l5 R4 l4 R5 R6 l6 l8 R7 l7 R8 R9 l9 l10 R11 l11 R10 R12 l12    R10 right over l10 R11 l11
+16R     R0 l0 R1 l1 R2 l2 R3 l3 l5 R4 l4 R5 R6 l6 l8 R7 l9 l7 R8 R9 l10 R11 l11 R10 R12 l12    l9 left over l7 R8 R9
+14R     R0 l0 R1 l1 R2 l2 R3 l3 l5 R4 l4 R5 R6 l6 l7 l8 R7 l9 R8 R9 l10 R11 l11 R10 R12 l12    l7 left over l8 R7 l9
+12L     R0 l0 R1 l1 R2 l2 R3 l3 l5 R4 l4 R5 l6 l7 l8 R6 R7 l9 R8 R9 l10 R11 l11 R10 R12 l12    R6 right over l6 l7 l8
+19R     R0 l0 R1 l1 R2 l2 R3 l3 l5 R4 l4 R5 l6 l7 l8 R6 R7 l9 R8 l11 R9 l10 R11 R10 R12 l12    l11 left over R9 l10 R11
+18R     R0 l0 R1 l1 R2 l2 R3 l3 l5 R4 l4 R5 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R11 R10 R12 l12    l10 left over R8 l11 R9
+2L      R0 l0 l1 R2 l2 R1 R3 l3 l5 R4 l4 R5 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R11 R10 R12 l12    R1 right over l1 R2 l2
+6L      R0 l0 l1 R2 l2 R1 l3 l5 R4 R3 l4 R5 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R11 R10 R12 l12    R3 right over l3 l5 R4
+3L      R0 l0 l1 l2 R1 l3 R2 l5 R4 R3 l4 R5 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R11 R10 R12 l12    R2 right over l2 R1 l3
+0L      l0 l1 l2 R0 R1 l3 R2 l5 R4 R3 l4 R5 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R11 R10 R12 l12    R0 right over l0 l1 l2
+24L     l1 R12 l2 R0 R1 l3 R2 l5 R4 R3 l4 R5 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R11 R10 l12 l0    R12 right over l12 l0 l1
+22L     l1 R12 l2 R0 R1 l3 R2 l5 R4 R3 l4 R5 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R10 l12 l0 R11    R11 right over R10 l12 l0
+8L      l1 R12 l2 R0 R1 l3 R2 l5 R3 l4 R5 R4 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R10 l12 l0 R11    R4 right over R3 l4 R5
+6R      l1 R12 l2 R0 R1 l3 l4 R2 l5 R3 R5 R4 l6 l7 l8 R6 R7 l9 l10 R8 l11 R9 R10 l12 l0 R11    l4 left over R2 l5 R3
+10L     l1 R12 l2 R0 R1 l3 l4 R2 l5 R3 R4 l6 l7 R5 l8 R6 R7 l9 l10 R8 l11 R9 R10 l12 l0 R11    R5 right over R4 l6 l7
+z4 done

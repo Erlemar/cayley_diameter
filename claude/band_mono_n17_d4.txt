@@ -1,0 +1,23 @@
+N=17 X=72 D=25  band Delta<=4  heuristic=f(L)
+Delta=0 L=72 f(L)=24: elements=2 orbits=1  d=f(L): 1  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 86; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 1, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 0:1
+Delta=1 L=71 f(L)=25: elements=272 orbits=8  d=f(L): 8  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 10438; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 8, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 2:8
+Delta=2 L=70 f(L)=24: elements=12242 orbits=217  d=f(L): 217  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 50146; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 217, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 1:217
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,12,11,14,13,15,16,0,2,1,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,13,12,14,16,15,0,2,1,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,10,9,11,12,13,14,16,15,0,2,1,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,11,10,12,13,14,16,15,0,2,1,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,13,12,14,16,15,2,1,0,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,12,14,13,16,15,0,2,1,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,12,13,14,15,16,0,2,1,4,3,6,5,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,12,14,13,16,15,2,1,0,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,12,13,14,16,15,1,2,0,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,12,13,15,14,16,1,2,0,3,4,5,6,7]
+OBSTRUCTED-UNEXPLAINED Delta=3 d=25 h=23 x=[8,9,10,11,12,13,14,15,1,16,2,0,3,4,5,6,7]
+Delta=3 L=69 f(L)=23: elements=276352 orbits=4236  d=f(L): 4225  d=f(L)+2: 11  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 709563; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 4236, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 0:4225 3:11
+Delta=4 L=68 f(L)=24: elements=3791680 orbits=56552  d=f(L): 56552  d=f(L)+2: 0  d=f(L)+4: 0  none<=D: 0  limit: 0  (max nodes 2300565; class-flow-forced excess: 0)
+   monotone at T=d: minimal lift 56552, excess 1: 0, excess 2-3: 0, NOT monotone: 0, node limit: 0;  m1 histogram: 2:56552
+TOTAL counterexample candidates: 0, node-limit cases: 0

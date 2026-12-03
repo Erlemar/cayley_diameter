@@ -1,0 +1,22 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 14 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 3, alphabet 23, deferring from at most 3 rows
+  expanded 2041, kept 2807, waiting 724, dropped while waiting 122, pruned 2941, least best credit 6, gadget searches 989587 (arrangements 125070593)
+  expanded 4089, kept 5644, waiting 1440, dropped while waiting 475, pruned 5875, least best credit 6, gadget searches 1146444 (arrangements 159267821)
+  expanded 6137, kept 9053, waiting 2776, dropped while waiting 1187, pruned 8234, least best credit 6, gadget searches 1157855 (arrangements 159991926)
+  expanded 8185, kept 11650, waiting 3101, dropped while waiting 1961, pruned 11423, least best credit 6, gadget searches 1180273 (arrangements 165840439)
+  expanded 10233, kept 14499, waiting 3882, dropped while waiting 2576, pruned 14321, least best credit 6, gadget searches 1192145 (arrangements 167521611)
+  expanded 12281, kept 17580, waiting 4911, dropped while waiting 3473, pruned 17004, least best credit 6, gadget searches 1197056 (arrangements 169208922)
+  expanded 14329, kept 20232, waiting 5387, dropped while waiting 4150, pruned 20130, least best credit 6, gadget searches 1232735 (arrangements 179139559)
+  expanded 16377, kept 23459, waiting 6505, dropped while waiting 4741, pruned 22637, least best credit 6, gadget searches 1239039 (arrangements 180105319)
+  expanded 18425, kept 27176, waiting 8110, dropped while waiting 6368, pruned 24681, least best credit 6, gadget searches 1239039 (arrangements 180105319)
+  expanded 20473, kept 30471, waiting 9209, dropped while waiting 8302, pruned 27128, least best credit 6, gadget searches 1239039 (arrangements 180105319)
+  expanded 22521, kept 34140, waiting 10414, dropped while waiting 9780, pruned 29177, least best credit 6, gadget searches 1239039 (arrangements 180105319)
+  expanded 24569, kept 37067, waiting 11102, dropped while waiting 10580, pruned 31996, least best credit 6, gadget searches 1239039 (arrangements 180105319)
+  expanded 26617, kept 40743, waiting 12631, dropped while waiting 11918, pruned 34031, least best credit 6, gadget searches 1239937 (arrangements 180221851)
+  expanded 28665, kept 43972, waiting 13557, dropped while waiting 13415, pruned 36569, least best credit 6, gadget searches 1239983 (arrangements 180257573)
+EMPTY after the word (107 letters): 2;1 1;2 1;1 1;0 1;1 1;1 2;1 1;2 1;0 2;1 1;2 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;2 1;0 2;1 1;1 2;1 1;2 1;0 2;1 1;2 1;0 2;1 1;2 1;0 2;1 1;2 1;0 2;1 1;1 2;1 1;2 1;0 2;1 1;2 1;0 2;1 1;1 2;1 1;1 1;0 1;1 1;0 2;1 1;2 1;0 2;1 1;1 2;1 1;2 1;0 2;1 1;1 1;1 2;1 1;1 2;1 1;2 1;0 2;1 1;1 1;1 2;1 1;2 1;0 2;1 1;1 2;1 1;2 1;0 2;1 1;1 1;1 2;1 1;1 2;1 1;2 1;0 2;1 1;1 2;1 1;1 2;1 1;1 2;1 1;1 2;1 1;1 1;1 2;1 1;1 2;1 1;2 2;1 1;2 1;1 1;1 1;1 1;0 
+expanded 29945, dropped while waiting 16085, still waiting 15038
+thread-seconds: closure 178, rolling 200, deferring 3226, domination 0
+functions kept 46783, steps 84179, pruned 37393, least best credit -14, largest depth 106, gadget searches 1239983 (arrangements 180257573)
+RESULT: some word cannot be read
+exit

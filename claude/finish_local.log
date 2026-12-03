@@ -1,0 +1,8 @@
+mask 30: functions: 6500, seams 12144, threads 14
+Traceback (most recent call last):
+  File "C:\Users\and-l\cayley\research\wrapped4\claude_2026_11_20\cover_ctx.py", line 17, in <module>
+Traceback (most recent call last):
+  File "C:\Users\and-l\cayley\research\wrapped4\claude_2026_11_20\max_mean_g.py", line 8, in <module>
+    wins = [l.strip() for l in open(sys.argv[1], encoding="utf-8") if l.strip()]
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/USER/cayley/research/wrapped4/claude_2026_11_20/r30/_v12.txt'

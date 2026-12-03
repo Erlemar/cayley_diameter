@@ -1,0 +1,7 @@
+n=15 T=19 layer size 177544 tested 2960
+  FOUND excess=0 m1=1          4
+  FOUND excess=0 m1=2          2140
+  FOUND excess=0 m1=3          440
+  FOUND excess=0 m1=4          248
+  FOUND excess=0 m1=5          126
+  FOUND excess=0 m1=6          2

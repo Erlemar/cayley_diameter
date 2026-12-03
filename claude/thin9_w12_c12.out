@@ -1,0 +1,34 @@
+T=4 CR=4 MC=3 CMAX=12 C0=12 WMAX=12 LAM=0 BLOCKFREE=1: configurations 39916336
+move edges 115887045
+  explored 0, kept 3, pruned 4, generators at most 1 (mean 1.0), closure at most 5, least best credit 12, depth 0
+  explored 20000, kept 49272, pruned 37902, generators at most 14496 (mean 468.1), closure at most 133224, least best credit 8, depth 10
+  explored 40000, kept 87599, pruned 86639, generators at most 14496 (mean 524.0), closure at most 143072, least best credit 8, depth 10
+  explored 60000, kept 109102, pruned 151928, generators at most 15399 (mean 582.6), closure at most 154177, least best credit 8, depth 11
+  explored 80000, kept 139957, pruned 207779, generators at most 15399 (mean 546.8), closure at most 154177, least best credit 8, depth 11
+  explored 100000, kept 165305, pruned 269007, generators at most 15399 (mean 546.6), closure at most 154177, least best credit 8, depth 12
+  explored 120000, kept 188449, pruned 332322, generators at most 15399 (mean 577.9), closure at most 154730, least best credit 6, depth 12
+  explored 140000, kept 214619, pruned 392692, generators at most 15399 (mean 564.9), closure at most 154730, least best credit 6, depth 12
+  explored 160000, kept 240690, pruned 453158, generators at most 15399 (mean 549.3), closure at most 154730, least best credit 6, depth 12
+  explored 180000, kept 258743, pruned 521355, generators at most 15399 (mean 553.9), closure at most 154730, least best credit 6, depth 13
+  explored 200000, kept 281888, pruned 584673, generators at most 15399 (mean 549.1), closure at most 154730, least best credit 6, depth 13
+  explored 220000, kept 300540, pruned 652215, generators at most 15399 (mean 556.8), closure at most 154730, least best credit 6, depth 13
+  explored 240000, kept 327102, pruned 712162, generators at most 15399 (mean 551.5), closure at most 154730, least best credit 6, depth 13
+  explored 260000, kept 345057, pruned 780426, generators at most 15399 (mean 546.0), closure at most 154730, least best credit 6, depth 14
+  explored 280000, kept 360634, pruned 851089, generators at most 15399 (mean 541.9), closure at most 154730, least best credit 6, depth 14
+  explored 300000, kept 378610, pruned 919414, generators at most 15399 (mean 537.2), closure at most 154730, least best credit 5, depth 14
+  explored 320000, kept 394912, pruned 989442, generators at most 15399 (mean 537.3), closure at most 154730, least best credit 5, depth 14
+EMPTY after the word: 2;0 1;2 1;1 1;1 2;0 2;2 2;2 1;2 1;1 1;1 2;1 1;2 2;1 2;2 2;2 1;2
+  explored 340000, kept 415548, pruned 1055169, generators at most 15399 (mean 530.9), closure at most 154730, least best credit 4, depth 15
+  explored 360000, kept 426024, pruned 1130309, generators at most 15399 (mean 534.6), closure at most 154730, least best credit 4, depth 15
+  explored 380000, kept 439382, pruned 1202679, generators at most 15399 (mean 528.9), closure at most 154730, least best credit 4, depth 15
+  explored 400000, kept 449238, pruned 1278410, generators at most 15399 (mean 524.4), closure at most 154730, least best credit 4, depth 15
+  explored 420000, kept 462880, pruned 1350731, generators at most 15399 (mean 517.6), closure at most 154730, least best credit 4, depth 16
+  explored 440000, kept 475215, pruned 1424271, generators at most 15399 (mean 511.8), closure at most 154730, least best credit 4, depth 16
+  explored 460000, kept 484476, pruned 1500628, generators at most 15399 (mean 507.3), closure at most 154730, least best credit 4, depth 17
+  explored 480000, kept 497012, pruned 1573552, generators at most 15399 (mean 497.1), closure at most 154730, least best credit 4, depth 18
+  explored 500000, kept 516771, pruned 1637286, generators at most 15399 (mean 480.4), closure at most 154730, least best credit 4, depth 19
+  explored 520000, kept 532071, pruned 1704110, generators at most 15399 (mean 467.8), closure at most 154730, least best credit 4, depth 20
+  explored 540000, kept 547428, pruned 1764682, generators at most 15399 (mean 454.9), closure at most 154730, least best credit 4, depth 22
+  explored 560000, kept 563895, pruned 1817730, generators at most 15399 (mean 441.7), closure at most 154730, least best credit 4, depth 25
+functions kept 574076, steps 2475805, pruned 1848118, generators at most 15399 (mean 433.9), closure at most 154730, least best credit 4, largest depth 46
+RESULT: some word cannot be read

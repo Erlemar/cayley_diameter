@@ -1,0 +1,74 @@
+    // ---- ring mode: rings from a file (tokens h;g in reading order); which cuts have a lap "start phase with a
+    //      leftover, then the strategy, then completion with the leftover"?
+    //      Start phase: the first letters (at most LU) with their own, larger limits (GK right-movers, GL tokens),
+    //      jumps, stores and dumps but no drop.  Then a suffix of the list is frozen (zeros and right-movers whose
+    //      targets are larger than those of the right-movers that stay); the rest must be a safe configuration.
+    if (!ringfile.empty()) {
+        FILE *fr = fopen(ringfile.c_str(), "r"); char line[8192]; long long nr = 0, okr = 0, printed = 0; std::vector<long long> hist(64, 0);
+        std::unordered_map<std::string, std::vector<Opt> > optmemo;      // prefix word -> options
+        size_t maxg = 0;
+        while (fr && fgets(line, sizeof(line), fr)) {
+            std::vector<int> base; for (char *p = line; *p; p++) if (*p == ';' && p > line && p[1]) base.push_back((p[-1] - 48 - 1) * 3 + (p[1] - 48));
+            if (base.empty()) continue;
+            int a = (int)base.size() * REP; std::vector<int> w(a); for (int i = 0; i < a; i++) w[i] = base[i % base.size()];
+            int good = 0;
+            for (int k0 = 0; k0 < a; k0++) {
+                bool acc = false;
+                for (int len = 1; len <= LU && len < a && !acc; len++) {
+                    std::string pw; for (int i = 0; i < len; i++) pw.push_back((char)(48 + w[(k0 + i) % a]));
+                    auto om = optmemo.find(pw);
+                    if (om == optmemo.end()) {
+                        // start phase over the letters of pw
+                        int KM0 = KMOV, LM0 = LMAX; KMOV = GK; LMAX = GL;
+                        std::unordered_set<std::string> level; { Cfg c; c.push_back((char)mklast(0, 0, 0, CINIT)); level.insert(c); }
+                        for (int i = 0; i < len; i++) {
+                            // closure without drops
+                            std::vector<Cfg> stack(level.begin(), level.end()); std::vector<Cfg> out;
+                            while (!stack.empty()) { Cfg c = stack.back(); stack.pop_back(); out.clear(); moves(c, out);
+                                for (auto &d : out) { if (d.size() + 1 == c.size()) continue; if (level.insert(d).second) stack.push_back(d); } }
+                            if (level.size() > maxg) maxg = level.size();
+                            std::unordered_set<std::string> nx; int letter = pw[i] - 48;
+                            for (auto &c : level) for (int j = 0; j <= MCAP; j++) { Cfg dd; if (add_letter(c, letter / 3 + 1, letter % 3, j, dd)) nx.insert(dd); }
+                            level.swap(nx);
+                        }
+                        { std::vector<Cfg> stack(level.begin(), level.end()); std::vector<Cfg> out;
+                          while (!stack.empty()) { Cfg c = stack.back(); stack.pop_back(); out.clear(); moves(c, out);
+                              for (auto &d : out) { if (d.size() + 1 == c.size()) continue; if (level.insert(d).second) stack.push_back(d); } } }
+                        KMOV = KM0; LMAX = LM0;
+                        int lh = (pw.back() - 48) / 3 + 1;
+                        std::vector<Opt> cand; std::unordered_set<std::string> seenopt;
+                        for (auto &c : level) {
+                            int L = (int)c.size() - 1; unsigned char lb = (unsigned char)c[L];
+                            for (int k = 0; k <= XL && k < L; k++) {
+                                std::string Xs = c.substr(L - k, k); bool ok = true; int minx = 99, ka = 0, maxa = -1;
+                                for (unsigned char t : Xs) { if (!isbig(t) && t != 0) ok = false; if (isbig(t)) minx = std::min(minx, brank(t)); }
+                                for (int i = 0; i < L - k; i++) { unsigned char t = (unsigned char)c[i]; if (isbig(t)) { ka++; maxa = std::max(maxa, brank(t)); } }
+                                if (!ok || (minx < 99 && maxa >= minx)) continue;
+                                if (k > 0 && minx == 99) continue;
+                                for (auto &ch : Xs) { unsigned char t = (unsigned char)ch; if (isbig(t)) ch = (char)mkbig(bcm(t), brank(t) - ka); }
+                                Cfg act = c.substr(0, L - k); act.push_back((char)mklast(mof(lb), pkof(lb), 0, crof(lb)));
+                                auto it = id.find(act); if (it == id.end()) continue;
+                                int ca = it->second; if (!(X[ca] & (1 << (lh - 1)))) continue;
+                                Opt o; o.X = Xs; o.z0 = 0; o.c = ca; std::string k2 = Xs + "|" + std::to_string(ca);
+                                if (seenopt.insert(k2).second) cand.push_back(o);
+                            }
+                        }
+                        om = optmemo.emplace(pw, std::move(cand)).first;
+                    }
+                    int lh = (pw.back() - 48) / 3 + 1;
+                    for (auto &o : om->second) {
+                        int s = o.c, hh = lh;
+                        for (int t = len; t < a; t++) { int l2 = w[(k0 + t) % a]; s = answer(s, hh, l2); hh = l2 / 3 + 1; if (s < 0) break; }
+                        if (s >= 0 && complete(o, s)) { acc = true; break; }
+                    }
+                }
+                if (acc) good++;
+            }
+            nr++; if (good) okr++; hist[std::min(good, 63)]++;
+            if (!good && printed < 10) { printed++; printf("  no cut:"); for (int l : w) printf(" %d;%d", l / 3 + 1, l % 3); printf("\n"); }
+        }
+        if (fr) fclose(fr);
+        printf("rings %lld (each line repeated %d times), with a lap (leftover, strategy, completion): %lld   (largest start phase %zu configurations)\n", nr, REP, okr, maxg);
+        printf("  accepted cuts -> rings:"); for (int k = 0; k < 64; k++) if (hist[k]) printf(" %d:%lld", k, hist[k]); printf("\n");
+        return 0;
+    }

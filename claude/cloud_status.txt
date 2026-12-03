@@ -1,0 +1,2 @@
+g5_b1_look4 iteration 28: removed 86643846, winning states 3115284060
+g5_b2_look4 iteration 29: removed 288513798, winning states 83349144

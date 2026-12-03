@@ -1,0 +1,5 @@
+macro table: 498 entries
+profauto7: T=5 zone of at most 16 tokens and 10 rows, gadget length 10, credit 5 for a letter, 3 for a move, cap 30, start 4, alphabet 22, deferring from at most 3 rows
+  expanded 2053, kept 2716, waiting 567, dropped while waiting 96, pruned 2253, least best credit 9, gadget searches 1469279 (arrangements 5040661079)
+  expanded 4101, kept 5222, waiting 963, dropped while waiting 160, pruned 4707, least best credit 9, gadget searches 1504948 (arrangements 5277038746)
+exit

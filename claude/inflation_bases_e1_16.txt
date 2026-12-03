@@ -1,0 +1,9 @@
+n=16 rot8*(0 1)     L=63 E=1 T=21 D=22  clean  bonds*dirs=26  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=1J 4K 5K 13K 0J 15J 14J 1K 2K 12J 11J 8J 7J 4K 5K 15J 14J 1K 2K 11J 10J
+n=16 rot8*(0 2)     L=63 E=1 T=21 D=22  clean  bonds*dirs=24  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=2J 13K 0J 10K 13K 10K 8J 5J 3J 0J 13K 14K 15K 1K 2K 4K 12J 11J 14K 15K 1K
+n=16 rot8*(0 3)     L=63 E=1 T=21 D=22  clean  bonds*dirs=24  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=3J 13K 0J 15J 14J 1K 2K 4K 5K 12J 11J 9K 10K 15J 14J 1K 2K 12J 11J 15J 14J
+n=16 rot8*(0 4)     L=63 E=1 T=21 D=22  clean  bonds*dirs=24  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=4J 13K 0J 3J 10K 15J 2J 5K 12K 9K 15J 2J 14J 1J 11K 12K 10J 13K 0J 15J 14J
+n=16 rot8*(0 5)     L=63 E=1 T=21 D=22  clean  bonds*dirs=24  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=5J 13K 0J 3J 13K 14K 1J 0J 12J 9K 10K 15J 2K 4K 12K 13K 15J 14J 1K 11J 14J
+n=16 rot8*(0 6)     L=63 E=1 T=21 D=22  clean  bonds*dirs=24  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=0J 13K 0J 10K 15J 14J 1K 2K 4K 5K 11K 12K 9J 15J 14J 1K 2K 12K 13K 15J 14J
+n=16 rot8*(0 7)     L=63 E=1 T=21 D=22  clean  bonds*dirs=24  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=0J 13K 0J 3J 10K 13K 14K 15K 2J 5K 12J 11J 9J 15K 2J 1J 12K 14K 15K 13J 0K
+n=16 rot8*(0 8)     L=63 E=1 T=21 D=22  clean  bonds*dirs=24  c(R)=[8] c(L)=[8]  K=7 n-K=9  word=0J 13K 0J 3J 10K 15J 2J 14J 1J 4K 11K 12K 9J 14K 15K 1J 0J 13J 12J 14K 15K
+n=16 rot7           L=63 E=1 T=21 D=22  clean  bonds*dirs=32  c(R)=[7] c(L)=[9]  K=7 n-K=9  word=13K 0J 3J 10K 7K 13K 0J 10K 13K 14K 15K 1K 2K 12J 11J 9J 8J 14K 15K 12J 11J

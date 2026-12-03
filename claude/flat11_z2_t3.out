@@ -1,0 +1,2 @@
+11x11                              a=11 b=11 n=22  z_2: L=11  tight3: d=13   tight2: d=13   a+3=14  budget floor((2a+4)/3)=8  242.2s
+11x8                               a=8 b=8 n=16  z_2: L=8  tight3: d=10   tight2: d=10   a+3=11  budget floor((2a+4)/3)=6  0.9s

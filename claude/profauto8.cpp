@@ -1,0 +1,261 @@
+// profauto8: profauto7.cpp with parallel batches (OpenMP); the caches are protected by locks.  PROF_BATCH = functions
+// in one batch (default 256).
+// profauto7: clean states of the thin line with exact gadgets (profauto6.cpp), with DEFERRED regions.
+//
+// Standard part (as before).  A word of letters (h; g) is read leftwards.  The zone of a state is the newest r rows;
+// every row on its right is complete.  A state gives the progress of every zone row.  Gadgets are sequences of at
+// most GMAX monotone moves between clean arrangements of the zone.  Credit: CR for a letter, 3 for a move, cap CMAX.
+//
+// New: a sweep that runs to the right.  The player may DEFER everything that is not complete: it will be finished
+// later by a front that arrives from the left.  A front state sigma = (x, y, a, b) says: the next two rows to be read
+// have the letters y (read first) and x, they have made a and b steps (x: a, y: b), every row on their left is
+// complete, and every row on their right is as it was when it was deferred.  V(sigma) is the largest credit that the
+// player has once everything from x rightwards is complete (the moves of the front are paid in advance).
+//   * deferring from a standard state P: V(sigma) >= credit(P) - 3 (moves that complete the zone "x, y, rows of P"
+//     from the progress (a, b, P));
+//   * reading a letter l: the row l joins the deferred rows, and V'(x', y', a', b') >= V(y', l, a, b) - 3 (moves from
+//     "x' at a', y' at b', l fresh" to "x' complete, y' at a, l at b", in which nothing on the right of l is touched);
+//   * launching: when the letters y and then x have been read, the player may fix sigma.  The rows x and y then
+//     become ordinary zone rows that only have to make a and b steps (TRUNCATED rows), and the credit is V(sigma).
+//     The moves of the front are made after all rows on the left of x are complete; they touch only x, y and tokens
+//     on their right, so this is a real sequence of moves.
+// The truncated row x must leave room for the row read next: that row v needs c_v - g_v <= a, otherwise the state
+// is dropped.  For this test a truncated row stays in the zone as long as it is the newest row.
+//
+// usage: profauto7 TW GMAX CR CMAX C0 [maxF=2000000] [verbose=1]
+// environment: PROF_ALPHA (bit mask of letters), PROF_ROWS (rows of a zone, at most 10), PROF_CONN, PROF_MINDEP,
+// PROF_DEFER (largest number of zone rows of a state from which the player may defer, default 3; -1 = never),
+// PROF_OUT (file for the word that cannot be read), PROF_WORD (play one word: least moves after each letter)
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <cstdint>
+#include <vector>
+#include <string>
+#include <map>
+#include <unordered_map>
+#include <algorithm>
+#include <omp.h>
+typedef unsigned long long u64;
+static int TT = 4, TW = 16, RMAX = 10, GMAX = 10, CR = 4, MC = 3, CMAX = 30, C0 = 4, ALPHA = 63, CONN = 0, MINDEP = 3, DEFER = 3, TAGS = 0, BAND = -1, TOPN = -1;
+static inline int LH(int d) { return d / 3 + 1; }
+static inline int LG(int d) { return d % 3; }
+static inline int LC(int d) { return TT - LH(d); }
+struct A2 { u64 a, b; bool operator==(const A2 &o) const { return a == o.a && b == o.b; } };
+struct A2H { size_t operator()(const A2 &k) const { u64 x = k.a * 0x9E3779B97F4A7C15ULL ^ (k.b + 0x7F4A7C159E3779B9ULL) * 0xC2B2AE3D27D4EB4FULL; x ^= x >> 29; return (size_t)x; } };
+static inline A2 packarr(const int *a, int m) { A2 k; k.a = 0; k.b = 0; for (int i = 0; i < m; i++) { if (i < 12) k.a |= (u64)a[i] << (5 * i); else k.b |= (u64)a[i] << (5 * (i - 12)); } k.b |= (u64)m << 59; return k; }
+// a zone: rows with codes c (number of left-movers to pass) and g (own left-movers); G = left-movers before the row
+struct Zone { int r; int c[12], g[12], G[12]; int NL; };
+static void set_zone(Zone &z) { int cum = 0; for (int k = 0; k < z.r; k++) { z.G[k] = cum; cum += z.g[k]; } z.NL = z.r ? z.G[z.r - 1] + std::max(z.c[z.r - 1], 0) : 0; }
+static int build(const Zone &z, const int *p, int *a, int *tyr, int *rowofrank) {
+    int r = z.r; int m = 0; int keyf[48], ty[48], row[48];
+    for (int j = 0; j <= z.NL; j++) {
+        if (j > 0) { keyf[m] = 64 * j; ty[m] = 1; row[m] = -1; m++; }
+        for (int k = 0; k < r; k++) if (z.G[k] + p[k] == j) { keyf[m] = 64 * (z.G[k] + z.c[k]) + 1 + k; ty[m] = 0; row[m] = k; m++; }
+    }
+    for (int i = 0; i < m; i++) { int rk = 0; for (int j = 0; j < m; j++) if (keyf[j] < keyf[i]) rk++; a[i] = rk; tyr[rk] = ty[i]; rowofrank[rk] = row[i]; }
+    return m;
+}
+static inline bool is_clean(const int *a, int m, const int *tyr) { int lr = -1, ll = -1; for (int i = 0; i < m; i++) { if (tyr[a[i]] == 0) { if (a[i] < lr || a[i] < ll) return false; lr = a[i]; } else { if (a[i] < ll) return false; ll = a[i]; } } return true; }
+struct Edge { std::string to; int cost; };      // to = progress of every zone row (one byte each)
+static std::unordered_map<std::string, std::vector<Edge> > GCACHE; static long long gnodes = 0, gcalls = 0; static omp_lock_t GLOCK, PLOCK;
+// gadgets of a zone from the clean progress p; a zone that is not consistent has none
+static const std::vector<Edge> &gadgets(const Zone &z, const int *p) {
+    std::string key; key.reserve(3 * z.r); for (int k = 0; k < z.r; k++) { key += (char)(48 + z.c[k]); key += (char)(48 + z.g[k]); key += (char)(48 + p[k]); }
+    { const std::vector<Edge> *hit = 0; omp_set_lock(&GLOCK); auto it = GCACHE.find(key); if (it != GCACHE.end()) hit = &it->second; omp_unset_lock(&GLOCK); if (hit) return *hit; }
+    std::vector<Edge> out; long long mynodes = 0;
+    auto finish = [&]() -> const std::vector<Edge> & { omp_set_lock(&GLOCK); auto it2 = GCACHE.find(key); const std::vector<Edge> *res; if (it2 == GCACHE.end()) { std::vector<Edge> &v = GCACHE[key]; v.swap(out); res = &v; gcalls++; gnodes += mynodes; } else res = &it2->second; omp_unset_lock(&GLOCK); return *res; };
+    int r = z.r;
+    // consistency: the right-movers stand and end in the order of the rows
+    for (int k = 0; k + 1 < r; k++) { if (z.G[k] + p[k] > z.G[k + 1] + p[k + 1]) return finish(); if (z.G[k] + z.c[k] > z.G[k + 1] + z.c[k + 1]) return finish(); }
+    for (int k = 0; k < r; k++) if (p[k] > z.c[k] || z.G[k] + z.c[k] > z.NL) return finish();
+    int a0[48], tyr[48], rowofrank[48]; int m = build(z, p, a0, tyr, rowofrank); if (m > 24) return finish();
+    std::unordered_map<A2, int, A2H> seen; seen[packarr(a0, m)] = 0;
+    std::vector<std::vector<int> > layer, next; { std::vector<int> st(a0, a0 + m); st.push_back(100); st.push_back(-100); layer.push_back(st); }
+    std::map<std::string, int> found;
+    for (int d = 1; d <= GMAX && !layer.empty(); d++) { next.clear();
+        for (size_t t = 0; t < layer.size(); t++) { int a[48]; memcpy(a, layer[t].data(), sizeof(int) * m); int slo = layer[t][m], shi = layer[t][m + 1];
+            for (int q = 0; q + 3 < m; q++) for (int dir = 0; dir < 2; dir++) {
+                if (CONN >= 0 && shi >= slo && (q > shi + CONN || q + 3 < slo - CONN)) continue;
+                int dl = 0;
+                if (dir == 0) { for (int i = 1; i <= 3; i++) dl += (a[q + i] < a[q]) ? -1 : 1; } else { for (int i = 0; i <= 2; i++) dl += (a[q + i] > a[q + 3]) ? -1 : 1; }
+                if (dl != -3 && dl != -1) continue;
+                int b[48]; memcpy(b, a, sizeof(int) * m);
+                if (dir == 0) { int x = b[q]; b[q] = b[q + 1]; b[q + 1] = b[q + 2]; b[q + 2] = b[q + 3]; b[q + 3] = x; } else { int x = b[q + 3]; b[q + 3] = b[q + 2]; b[q + 2] = b[q + 1]; b[q + 1] = b[q]; b[q] = x; }
+                A2 kk = packarr(b, m); if (seen.count(kk)) continue; seen[kk] = d; mynodes++;
+                if (is_clean(b, m, tyr)) { std::string pp(r, '0'); int cl = 0; for (int i = 0; i < m; i++) { if (tyr[b[i]] == 1) cl++; else { int k = rowofrank[b[i]]; pp[k] = (char)(48 + cl - z.G[k]); } }
+                    if (!found.count(pp)) found[pp] = d; }
+                else if (d < GMAX) { std::vector<int> st(b, b + m); st.push_back(std::min(slo, q)); st.push_back(std::max(shi, q + 3)); next.push_back(st); }
+            } }
+        layer.swap(next); }
+    for (auto &e : found) out.push_back(Edge{ e.first, e.second });
+    return finish();
+}
+// states of the standard part: key = r, then for each row progress (2 bits) and truncation (3 bits: 0 none, else code + 1)
+static inline u64 skey(int r, const int *p, const int *tr) { u64 k = (u64)r; for (int i = 0; i < r; i++) k |= ((u64)p[i] | ((u64)(tr[i] + 1) << 2)) << (4 + 5 * i); return k; }
+static inline int sunkey(u64 k, int *p, int *tr) { int r = (int)(k & 15); for (int i = 0; i < r; i++) { int v = (int)((k >> (4 + 5 * i)) & 31); p[i] = v & 3; tr[i] = (v >> 2) - 1; } return r; }
+typedef std::unordered_map<u64, int> Func;
+static void zone_of(const int *ctx, int r, const int *tr, Zone &z) { z.r = r; for (int k = 0; k < r; k++) { z.g[k] = LG(ctx[k]); z.c[k] = tr[k] >= 0 ? tr[k] : LC(ctx[k]); } set_zone(z); }
+// closure of a function under the gadgets of the zones of its states; complete rows at the right end are dropped
+static void closure(Func &f, const int *ctx, int nctx, int cap) {
+    std::vector<std::vector<u64> > bucket(cap + 1);
+    for (auto &e : f) bucket[e.second].push_back(e.first);
+    for (int v = cap; v >= MC; v--) for (size_t t = 0; t < bucket[v].size(); t++) { u64 k = bucket[v][t]; auto it = f.find(k); if (it == f.end() || it->second != v) continue;
+        int p[12], tr[12]; int r = sunkey(k, p, tr); if (r == 0 || r > nctx) continue;
+        Zone z; zone_of(ctx, r, tr, z);
+        const std::vector<Edge> &ed = gadgets(z, p);
+        for (const Edge &e : ed) { int nv = v - MC * e.cost; if (nv < 0) continue; int q[12]; for (int i = 0; i < r; i++) q[i] = e.to[i] - 48;
+            int rr = r; while (rr > 0 && q[rr - 1] == z.c[rr - 1] && !(rr == 1 && tr[0] >= 0)) rr--;
+            u64 nk = skey(rr, q, tr); auto it2 = f.find(nk); if (it2 == f.end() || it2->second < nv) { f[nk] = nv; bucket[nv].push_back(nk); } } }
+}
+// least number of moves between two progress vectors of one zone (by gadgets), -1 if none within LIMIT moves
+static std::unordered_map<std::string, std::vector<std::pair<std::string, int> > > PCACHE;
+static const std::vector<std::pair<std::string, int> > &paths_from(const Zone &z, const int *p0) {
+    std::string key; for (int k = 0; k < z.r; k++) { key += (char)(48 + z.c[k]); key += (char)(48 + z.g[k]); key += (char)(48 + p0[k]); }
+    { const std::vector<std::pair<std::string, int> > *hit = 0; omp_set_lock(&PLOCK); auto it = PCACHE.find(key); if (it != PCACHE.end()) hit = &it->second; omp_unset_lock(&PLOCK); if (hit) return *hit; }
+    std::vector<std::pair<std::string, int> > out;
+    const int LIMIT = 16; std::map<std::string, int> dist; std::string s0(z.r, '0'); for (int k = 0; k < z.r; k++) s0[k] = (char)(48 + p0[k]);
+    std::vector<std::vector<std::string> > bucket(LIMIT + 1); dist[s0] = 0; bucket[0].push_back(s0);
+    for (int d = 0; d <= LIMIT; d++) for (size_t t = 0; t < bucket[d].size(); t++) { std::string s = bucket[d][t]; if (dist[s] != d) continue;
+        int p[12]; for (int k = 0; k < z.r; k++) p[k] = s[k] - 48;
+        const std::vector<Edge> &ed = gadgets(z, p);
+        for (const Edge &e : ed) { int nd = d + e.cost; if (nd > LIMIT) continue; auto it2 = dist.find(e.to); if (it2 == dist.end() || it2->second > nd) { dist[e.to] = nd; bucket[nd].push_back(e.to); } } }
+    for (auto &e : dist) out.push_back(e);
+    { omp_set_lock(&PLOCK); auto it2 = PCACHE.find(key); const std::vector<std::pair<std::string, int> > *res; if (it2 == PCACHE.end()) { std::vector<std::pair<std::string, int> > &v = PCACHE[key]; v.swap(out); res = &v; } else res = &it2->second; omp_unset_lock(&PLOCK); return *res; }
+}
+static bool tight(const int *ctx, int nctx, int l) {
+    int h = LH(l), g = LG(l); if (!((ALPHA >> l) & 1)) return false; if (nctx == 0) return true;
+    int hp = LH(ctx[0]); if (!(g <= hp && hp <= g + h)) return false;
+    if (nctx >= 2) { int g0 = LG(ctx[0]), h0 = LH(ctx[0]), h1 = LH(ctx[1]); if (g0 == 0 && h0 == h1 && g == 0 && h == h0) return false; }
+    return true;
+}
+// front states: index of (x, y, a, b)
+static inline int vidx(int x, int y, int a, int b) { return ((x * 6 + y) * 4 + a) * 4 + b; }
+struct Node { Func f; signed char V[576]; signed char V1[96]; std::vector<int> ctx; int parent, letter, depth, tag; };
+// one letter: from (f, V, V1, ctx) to the new node
+static void step(const Node &nd, int l, Node &out) {
+    const std::vector<int> &ctx0 = nd.ctx; int n0 = (int)ctx0.size();
+    std::vector<int> ctx; ctx.push_back(l); for (int i = 0; i < n0 && (int)ctx.size() < RMAX + 1; i++) ctx.push_back(ctx0[i]);
+    int n = (int)ctx.size(); out.ctx = ctx; out.f.clear();
+    // standard states
+    for (auto &e : nd.f) { int p[12], tr[12]; int r = sunkey(e.first, p, tr); if (r + 1 > RMAX || r + 1 > n) continue;
+        if (r >= 1 && tr[0] >= 0 && LC(l) - LG(l) > tr[0]) continue;      // a truncated row leaves too little room
+        int q[12], t2[12]; q[0] = 0; t2[0] = -1; for (int i = 0; i < r; i++) { q[i + 1] = p[i]; t2[i + 1] = tr[i]; }
+        Zone z; zone_of(ctx.data(), r + 1, t2, z); if (z.NL + r + 1 > TW || z.NL + r + 1 > 24) continue;
+        u64 k = skey(r + 1, q, t2); int v = std::min(e.second + CR, CMAX); auto it = out.f.find(k); if (it == out.f.end() || it->second < v) out.f[k] = v; }
+    // launches: the letters y = ctx0[0] and x = l have been read
+    if (n0 >= 1) for (int a = 0; a < 4; a++) for (int b = 0; b < 4; b++) { int v1 = nd.V1[(l * 4 + a) * 4 + b]; if (v1 < 0) continue;
+        if (a > LC(l) || b > LC(ctx0[0])) continue;
+        int q[2] = { 0, 0 }, t2[2] = { a, b }; if (a == LC(l)) t2[0] = -1; if (b == LC(ctx0[0])) t2[1] = -1;
+        u64 k = skey(2, q, t2); int v = std::min(v1 + CR, CMAX); auto it = out.f.find(k); if (it == out.f.end() || it->second < v) out.f[k] = v; }
+    closure(out.f, ctx.data(), n, CMAX);
+    // optional pruning of the strategy (sound: it only removes options): states far below the best, or all but the best TOPN
+    // (the score of a state is its credit minus the steps that its rows still have to make)
+    if (BAND >= 0 || TOPN >= 0) { auto score = [&](u64 k, int c) { int p[12], tr[12]; int r = sunkey(k, p, tr); int sc = c; for (int i = 0; i < r; i++) sc -= (tr[i] >= 0 ? tr[i] : LC(ctx[i])) - p[i]; return sc; };
+        int best = -1; for (auto &e : out.f) best = std::max(best, score(e.first, e.second));
+        if (BAND >= 0) for (auto it = out.f.begin(); it != out.f.end(); ) { if (score(it->first, it->second) < best - BAND) it = out.f.erase(it); else ++it; }
+        if (TOPN >= 0 && (int)out.f.size() > TOPN) { std::vector<std::pair<int, u64> > v; for (auto &e : out.f) v.push_back(std::make_pair(-score(e.first, e.second), e.first)); std::sort(v.begin(), v.end()); for (size_t i = TOPN; i < v.size(); i++) out.f.erase(v[i].second); } }
+    // V1: sigma with y = l confirmed
+    for (int i = 0; i < 96; i++) out.V1[i] = -1;
+    for (int x = 0; x < 6; x++) for (int a = 0; a < 4; a++) for (int b = 0; b < 4; b++) { int v = nd.V[vidx(x, l, a, b)]; if (v >= 0) out.V1[(x * 4 + a) * 4 + b] = (signed char)std::min(v + CR, CMAX); }
+    // V: the front one row further left
+    for (int i = 0; i < 576; i++) out.V[i] = -1;
+    if (DEFER < 0) return;
+    for (int y = 0; y < 6; y++) { if (!((ALPHA >> y) & 1)) continue; if (!(LG(y) <= LH(l) && LH(l) <= LG(y) + LH(y))) continue;      // y stands on the left of l
+        for (int x = 0; x < 6; x++) { if (!((ALPHA >> x) & 1)) continue; if (!(LG(x) <= LH(y) && LH(y) <= LG(x) + LH(x))) continue;
+            // (1) rolling: rows x, y, l and up to two rows on the right of l (fresh, never touched)
+            bool any = false; for (int a = 0; a < 4 && !any; a++) for (int b = 0; b < 4; b++) if (nd.V[vidx(y, l, a, b)] >= 0) { any = true; break; }
+            if (any) { Zone z; z.r = 3 + std::min(2, n0); z.c[0] = LC(x); z.g[0] = LG(x); z.c[1] = LC(y); z.g[1] = LG(y); z.c[2] = LC(l); z.g[2] = LG(l); for (int i = 0; i < std::min(2, n0); i++) { z.c[3 + i] = LC(ctx0[i]); z.g[3 + i] = LG(ctx0[i]); } set_zone(z);
+                for (int a1 = 0; a1 <= std::min(3, LG(x) + LG(y)); a1++) for (int b1 = 0; b1 <= LG(y) && b1 <= a1 + 0 + 3; b1++) { if (a1 > LG(x) + b1) continue; int p0[12] = { a1, b1, 0, 0, 0 };
+                    const std::vector<std::pair<std::string, int> > &ps = paths_from(z, p0); int best = -1;
+                    for (auto &pr : ps) { const std::string &s = pr.first; if (s[0] - 48 != z.c[0]) continue; bool rest0 = true; for (int i = 3; i < z.r; i++) if (s[i] != '0') rest0 = false; if (!rest0) continue;
+                        int a = s[1] - 48, b = s[2] - 48; if (a > 3 || b > 3) continue; int v = nd.V[vidx(y, l, a, b)]; if (v < 0) continue; int nv = v - MC * pr.second; if (nv > best) best = nv; }
+                    if (best >= 0) { int id = vidx(x, y, a1, b1); int v = std::min(best + CR, CMAX); if (v > out.V[id]) out.V[id] = (signed char)v; } } }
+            // (2) deferring from the standard states of the new function with at most DEFER rows
+            for (auto &e : out.f) { int p[12], tr[12]; int r = sunkey(e.first, p, tr); if (r > DEFER) continue;
+                Zone z; z.r = r + 2; z.c[0] = LC(x); z.g[0] = LG(x); z.c[1] = LC(y); z.g[1] = LG(y); for (int i = 0; i < r; i++) { z.g[2 + i] = LG(ctx[i]); z.c[2 + i] = tr[i] >= 0 ? tr[i] : LC(ctx[i]); } set_zone(z); if (z.NL + z.r > 24) continue;
+                for (int a1 = 0; a1 <= 3; a1++) for (int b1 = 0; b1 <= LG(y); b1++) { if (a1 > LG(x) + b1 || a1 > z.c[0] || b1 > z.c[1]) continue; if (a1 == 0 && b1 == 0) continue;
+                    int p0[12]; p0[0] = a1; p0[1] = b1; for (int i = 0; i < r; i++) p0[2 + i] = p[i];
+                    const std::vector<std::pair<std::string, int> > &ps = paths_from(z, p0);
+                    for (auto &pr : ps) { bool done = true; for (int i = 0; i < z.r; i++) if (pr.first[i] - 48 != z.c[i]) { done = false; break; } if (!done) continue;
+                        int nv = e.second - MC * pr.second; if (nv < 0) continue; int id = vidx(x, y, a1, b1); if (nv > out.V[id]) out.V[id] = (signed char)std::min(nv, CMAX); } } }
+        } }
+}
+static std::string wordstr(const std::vector<int> &w) { std::string s; for (int l : w) { char b[8]; snprintf(b, sizeof b, "%d;%d ", l / 3 + 1, l % 3); s += b; } return s; }
+int main(int argc, char **argv) {
+    omp_init_lock(&GLOCK); omp_init_lock(&PLOCK);
+    if (getenv("SEG_T")) TT = atoi(getenv("SEG_T"));
+    if (getenv("PROF_ALPHA")) ALPHA = atoi(getenv("PROF_ALPHA"));
+    if (getenv("PROF_ROWS")) RMAX = std::min(10, atoi(getenv("PROF_ROWS")));
+    if (getenv("PROF_CONN")) CONN = atoi(getenv("PROF_CONN"));
+    if (getenv("PROF_MINDEP")) MINDEP = atoi(getenv("PROF_MINDEP"));
+    if (getenv("PROF_DEFER")) DEFER = atoi(getenv("PROF_DEFER"));
+    if (getenv("PROF_TAGS")) TAGS = atoi(getenv("PROF_TAGS"));
+    if (getenv("PROF_BAND")) BAND = atoi(getenv("PROF_BAND"));
+    if (getenv("PROF_TOPN")) TOPN = atoi(getenv("PROF_TOPN"));
+    if (getenv("PROF_WORD")) {
+        if (argc < 3) { fprintf(stderr, "usage: PROF_WORD=digits profauto7 TW GMAX%c", 10); return 1; }
+        TW = atoi(argv[1]); GMAX = atoi(argv[2]); std::vector<int> word; for (const char *c = getenv("PROF_WORD"); *c; c++) word.push_back(*c - 48);
+        CR = 0; MC = 1; CMAX = 120; int c0 = CMAX; Node cur; cur.f[0] = c0; for (int i = 0; i < 576; i++) cur.V[i] = -1; for (int i = 0; i < 96; i++) cur.V1[i] = -1;
+        printf("word of %zu letters, zone of at most %d tokens, gadgets of at most %d moves, deferring from at most %d rows; least moves to a clean state after each letter:", word.size(), TW, GMAX, DEFER);
+        for (size_t s = 0; s < word.size(); s++) { Node nx; step(cur, word[s], nx); auto it = nx.f.find(0); if (it == nx.f.end()) printf(" -"); else printf(" %d", c0 - it->second); cur = nx; }
+        printf("  (gadget searches %lld, arrangements %lld)%c", gcalls, gnodes, 10); return 0;
+    }
+    if (argc < 6) { fprintf(stderr, "usage: profauto7 TW GMAX CR CMAX C0 [maxF] [verbose]%c", 10); return 1; }
+    TW = atoi(argv[1]); GMAX = atoi(argv[2]); CR = atoi(argv[3]); CMAX = atoi(argv[4]); C0 = atoi(argv[5]);
+    size_t maxF = argc > 6 ? (size_t)atoll(argv[6]) : 2000000; int verbose = argc > 7 ? atoi(argv[7]) : 1;
+    printf("profauto7: T=%d zone of at most %d tokens and %d rows, gadget length %d, credit %d for a letter, %d for a move, cap %d, start %d, alphabet %d, deferring from at most %d rows%c", TT, TW, RMAX, GMAX, CR, MC, CMAX, C0, ALPHA, DEFER, 10); fflush(stdout);
+    std::vector<Node> nodes; std::unordered_map<std::string, std::vector<int> > byctx;
+    auto ctxkey = [&](const std::vector<int> &c, int d, int tag) { std::string s; if (TAGS) s += (char)(65 + tag); for (int i = 0; i < d && i < (int)c.size(); i++) s += (char)(48 + c[i]); return s; };
+    auto word_of = [&](int k) { std::vector<int> w; while (nodes[k].parent >= 0) { w.push_back(nodes[k].letter); k = nodes[k].parent; } std::reverse(w.begin(), w.end()); return w; };
+    { Node n0; n0.f[0] = C0; for (int i = 0; i < 576; i++) n0.V[i] = -1; for (int i = 0; i < 96; i++) n0.V1[i] = -1; n0.parent = -1; n0.letter = -1; n0.depth = 0; n0.tag = 0; nodes.push_back(n0); byctx[ctxkey(n0.ctx, 0, 0)].push_back(0); }
+    size_t pruned = 0, tested = 0; int minbest = CMAX; long long emptyAt = -1; size_t lastrep = 0;
+    size_t BATCH = getenv("PROF_BATCH") ? (size_t)atoll(getenv("PROF_BATCH")) : 256;
+    for (size_t head = 0; head < nodes.size(); ) {
+        if (nodes.size() > maxF) { printf("stopped: more than %zu functions%c", maxF, 10); break; }
+        if (emptyAt >= 0) break;
+        size_t hi = std::min(head + BATCH, nodes.size());
+        std::vector<std::vector<Node> > outv(hi - head); std::vector<int> empl(hi - head, -1);
+        size_t s_pruned = 0, s_tested = 0; int s_min = 1000;
+        #pragma omp parallel for schedule(dynamic, 1) reduction(+:s_pruned,s_tested) reduction(min:s_min)
+        for (long long hh = (long long)head; hh < (long long)hi; hh++) {
+            for (int l = 0; l < 6; l++) {
+                if (!tight(nodes[hh].ctx.data(), (int)nodes[hh].ctx.size(), l)) continue;
+                Node nn; step(nodes[hh], l, nn); s_tested++; nn.tag = (nodes[hh].tag + LG(l)) % 3;
+                int best = -1; for (auto &e : nn.f) if (e.second > best) best = e.second; for (int i = 0; i < 576; i++) if (nn.V[i] > best) best = nn.V[i]; for (int i = 0; i < 96; i++) if (nn.V1[i] > best) best = nn.V1[i];
+                if (best < 0) { if (empl[hh - head] < 0) empl[hh - head] = l; continue; }
+                if (best < s_min) s_min = best;
+                int dep = MINDEP; for (auto &e : nn.f) { int r = (int)(e.first & 15); if (r > dep) dep = r; } if (dep > (int)nn.ctx.size()) dep = (int)nn.ctx.size();
+                bool dom = false;
+                for (int d = std::min(MINDEP, (int)nn.ctx.size()); d <= dep && !dom; d++) { auto it = byctx.find(ctxkey(nn.ctx, d, nn.tag)); if (it == byctx.end()) continue;
+                    for (int id : it->second) { const Node &o = nodes[id]; bool ok = true;
+                        for (auto &e : o.f) { auto it2 = nn.f.find(e.first); if (it2 == nn.f.end() || it2->second < e.second) { ok = false; break; } }
+                        if (ok) for (int i = 0; i < 576; i++) if (o.V[i] > nn.V[i]) { ok = false; break; }
+                        if (ok) for (int i = 0; i < 96; i++) if (o.V1[i] > nn.V1[i]) { ok = false; break; }
+                        if (ok) { dom = true; break; } } }
+                if (dom) { s_pruned++; continue; }
+                nn.parent = (int)hh; nn.letter = l; nn.depth = nodes[hh].depth + 1; nn.ctx.resize(dep);
+                outv[hh - head].push_back(nn);
+            }
+        }
+        pruned += s_pruned; tested += s_tested; if (s_min < minbest) minbest = s_min;
+        for (size_t i = 0; i < hi - head; i++) if (empl[i] >= 0 && emptyAt < 0) { emptyAt = (long long)(head + i); std::vector<int> w = word_of((int)(head + i)); w.push_back(empl[i]); if (getenv("PROF_OUT")) { FILE *fo = fopen(getenv("PROF_OUT"), "w"); for (int x : w) fputc(48 + x, fo); fputc(10, fo); fclose(fo); } printf("EMPTY after the word (%zu letters): %s%c", w.size(), wordstr(w).c_str(), 10); fflush(stdout); }
+        for (size_t i = 0; i < hi - head; i++) for (Node &nn : outv[i]) { nodes.push_back(nn); byctx[ctxkey(nn.ctx, (int)nn.ctx.size(), nn.tag)].push_back((int)nodes.size() - 1); }
+        head = hi;
+        if (verbose && head - lastrep >= 2000) { lastrep = head; printf("  explored %zu, kept %zu, pruned %zu, least best credit %d, depth %d, gadget searches %lld (arrangements %lld)%c", head, nodes.size(), pruned, minbest, nodes[head - 1].depth, gcalls, gnodes, 10); fflush(stdout); }
+    }
+    printf("functions kept %zu, steps %zu, pruned %zu, least best credit %d, largest depth %d, gadget searches %lld (arrangements %lld)%c", nodes.size(), tested, pruned, minbest, nodes.back().depth, gcalls, gnodes, 10);
+    if (emptyAt < 0 && nodes.size() <= maxF && getenv("PROF_DUMP")) { FILE *fo = fopen(getenv("PROF_DUMP"), "w");
+        for (size_t f = 0; f < nodes.size(); f++) { const Node &o = nodes[f]; fprintf(fo, "%d ", o.tag); if (o.ctx.empty()) fprintf(fo, "-"); for (int x : o.ctx) fprintf(fo, "%d", x); fprintf(fo, " %d", o.depth);
+            for (auto &e : o.f) { int p[12], tr[12]; int r = sunkey(e.first, p, tr); fprintf(fo, " "); if (r == 0) fprintf(fo, "="); for (int i = 0; i < r; i++) { fprintf(fo, "%d", p[i]); if (tr[i] >= 0) fprintf(fo, "%d", tr[i]); else fprintf(fo, "-"); } fprintf(fo, ":%d", e.second); }
+            for (int x = 0; x < 6; x++) for (int y = 0; y < 6; y++) for (int a = 0; a < 4; a++) for (int b = 0; b < 4; b++) if (o.V[vidx(x, y, a, b)] >= 0) fprintf(fo, " V%d%d%d%d:%d", x, y, a, b, (int)o.V[vidx(x, y, a, b)]);
+            for (int x = 0; x < 6; x++) for (int a = 0; a < 4; a++) for (int b = 0; b < 4; b++) if (o.V1[(x * 4 + a) * 4 + b] >= 0) fprintf(fo, " W%d%d%d:%d", x, a, b, (int)o.V1[(x * 4 + a) * 4 + b]);
+            fprintf(fo, "%c", 10); }
+        fclose(fo); }
+    if (emptyAt < 0 && nodes.size() <= maxF) printf("RESULT: closed. Every word can be read%c", 10);
+    else if (emptyAt >= 0) printf("RESULT: some word cannot be read%c", 10);
+    else printf("RESULT: not closed within the limit%c", 10);
+    if (getenv("PROF_DEEP")) { int k = atoi(getenv("PROF_DEEP")); size_t st = nodes.size() > (size_t)k * 997 ? nodes.size() - (size_t)k * 997 : 0;
+        for (size_t f = st; f < nodes.size(); f += 997) { std::vector<int> w = word_of((int)f); printf("deep %zu depth %d states %zu word ", f, nodes[f].depth, nodes[f].f.size()); for (int x : w) printf("%d", x); printf("%c", 10); } }
+    return 0;
+}

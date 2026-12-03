@@ -1,0 +1,8 @@
+HARD-FOUND LB=27 D=28 L=77 nodes=774270 x=[11,10,9,12,13,16,15,14,1,0,17,2,6,4,5,3,7,8]
+campaign N=18 D=28 samples=20000 skipped=0 maxnodes_seen=774270 gen=0
+   LB=27: found=15298 exhausted=0 limit=0
+   LB=28: found=4702 exhausted=0 limit=0
+
+real	1m58.387s
+user	0m0.030s
+sys	0m0.015s

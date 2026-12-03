@@ -1,0 +1,18 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 16 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 4, alphabet 23, deferring from at most 3 rows
+  expanded 2059, kept 4354, waiting 2210, dropped while waiting 319, pruned 1559, least best credit 8, gadget searches 66594799 (arrangements 456782440)
+  expanded 4107, kept 8702, waiting 4284, dropped while waiting 1932, pruned 3058, least best credit 8, gadget searches 125654820 (arrangements 872016458)
+  expanded 6155, kept 13407, waiting 6761, dropped while waiting 4421, pruned 4244, least best credit 8, gadget searches 171335216 (arrangements 1211132461)
+  expanded 8203, kept 18081, waiting 9212, dropped while waiting 6043, pruned 5480, least best credit 8, gadget searches 206950425 (arrangements 1487919737)
+  expanded 10251, kept 22334, waiting 11137, dropped while waiting 6846, pruned 7160, least best credit 8, gadget searches 249208358 (arrangements 1827921935)
+  expanded 12299, kept 25836, waiting 12537, dropped while waiting 8068, pruned 9613, least best credit 8, gadget searches 285600354 (arrangements 2118764560)
+  expanded 14347, kept 29055, waiting 13632, dropped while waiting 8532, pruned 12176, least best credit 8, gadget searches 331361299 (arrangements 2498365169)
+  expanded 16395, kept 32796, waiting 15254, dropped while waiting 8924, pruned 14286, least best credit 8, gadget searches 383816004 (arrangements 2953425651)
+  expanded 18443, kept 36568, waiting 16873, dropped while waiting 9184, pruned 16422, least best credit 8, gadget searches 436056415 (arrangements 3396089806)
+  expanded 20491, kept 39677, waiting 17111, dropped while waiting 9554, pruned 19136, least best credit 8, gadget searches 488485940 (arrangements 3827844729)
+  expanded 22539, kept 42571, waiting 17637, dropped while waiting 10297, pruned 22030, least best credit 8, gadget searches 543881565 (arrangements 4293307020)
+  expanded 24587, kept 46550, waiting 19440, dropped while waiting 10926, pruned 23911, least best credit 8, gadget searches 589494497 (arrangements 4692924922)
+  expanded 26635, kept 50329, waiting 20647, dropped while waiting 11917, pruned 26013, least best credit 8, gadget searches 617873914 (arrangements 4930969022)
+  expanded 28683, kept 55302, waiting 23417, dropped while waiting 12621, pruned 26951, least best credit 8, gadget searches 658864309 (arrangements 5307125643)
+  expanded 30731, kept 59090, waiting 25101, dropped while waiting 13435, pruned 29004, least best credit 8, gadget searches 700570817 (arrangements 5675388280)
+exit

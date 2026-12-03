@@ -1,0 +1,7 @@
+factors: 3750 of length 10
+macro table: 498 entries
+profauto7: T=4 zone of at most 16 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 4, alphabet 54, deferring from at most 3 rows
+expanded 24212, dropped while waiting 1150, still waiting 0
+thread-seconds: closure 249, rolling 246, deferring 7983, domination 2
+functions kept 25362, steps 47313, pruned 21952, least best credit 8, largest depth 24, gadget searches 364419 (arrangements 9238808)
+RESULT: closed. Every word can be read

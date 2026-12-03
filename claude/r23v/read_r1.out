@@ -1,0 +1,18 @@
+factors: 5392 of length 10
+macro table: 498 entries
+profauto7: T=4 zone of at most 14 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 4, alphabet 23, deferring from at most 3 rows
+unfolding 9 letters from 513 functions
+  level 1: children 1028, minimal 898, least best credit 8, 6 s
+  level 2: children 1746, minimal 1480, least best credit 12, 17 s
+  level 3: children 2888, minimal 2405, least best credit 16, 38 s
+  level 4: children 4528, minimal 3731, least best credit 20, 75 s
+  level 5: children 6870, minimal 5534, least best credit 20, 131 s
+  level 6: children 10068, minimal 7770, least best credit 20, 219 s
+  level 7: children 13828, minimal 10361, least best credit 20, 346 s
+  level 8: children 18141, minimal 14069, least best credit 20, 516 s
+  level 9: children 24200, minimal 19762, least best credit 20, 751 s
+expanded 532, dropped while waiting 2, still waiting 0
+thread-seconds: closure 11984, rolling 420, deferring 9211, domination 0
+functions kept 19762, steps 1062, pruned 515, least best credit 8, largest depth 11, gadget searches 1118802256 (arrangements 8516166470)
+RESULT: closed. Every word can be read
+exit

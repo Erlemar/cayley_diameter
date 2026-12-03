@@ -1,0 +1,9 @@
+n=16 rot8           L=64 E=0 T=22 D=22  9 obstructed  bonds*dirs=32  c(R)=[8] c(L)=[8]  K=8 n-K=8  word=13K 0J 3J 10K 7K 13K 0J 10K 13K 14K 15K 1K 2K 5K 12J 11J 9J 14K 15K 2K 12J 15K
+n=17 rot8           L=72 E=0 T=24 D=25  clean  bonds*dirs=34  c(R)=[8] c(L)=[9]  K=8 n-K=9  word=14K 0J 3J 11K 8K 14K 0J 11K 14K 15K 16K 1K 2K 4K 13J 12J 10J 9J 15K 16K 1K 13J 12J 15K
+n=17 rot9           L=72 E=0 T=24 D=25  clean  bonds*dirs=34  c(R)=[9] c(L)=[8]  K=9 n-K=8  word=14K 0J 3J 11K 14K 0J 16J 15J 1K 2K 4K 5K 13J 12J 10J 9J 16J 15J 1K 2K 13J 12J 16J 15J
+n=18 rot9           L=81 E=0 T=27 D=28  clean  bonds*dirs=36  c(R)=[9] c(L)=[9]  K=9 n-K=9  word=15K 0J 3J 12K 9K 15K 0J 12K 15K 16K 17K 1K 2K 4K 5K 14J 13J 11J 10J 16K 17K 1K 2K 14J 13J 16K 17K
+n=19 rot9           L=90 E=0 T=30 D=31  clean  bonds*dirs=38  c(R)=[9] c(L)=[10]  K=9 n-K=10  word=16K 0J 3J 13K 10K 16K 0J 13K 16K 17K 18K 1K 2K 4K 5K 15J 14J 12J 11J 9J 17K 18K 1K 2K 15J 14J 12J 17K 18K 15J
+n=19 rot10          L=90 E=0 T=30 D=31  clean  bonds*dirs=38  c(R)=[10] c(L)=[9]  K=10 n-K=9  word=16K 0J 3J 6J 13K 10K 16K 0J 3J 13K 16K 0J 18J 17J 1K 2K 4K 5K 15J 14J 12J 11J 18J 17J 1K 2K 15J 14J 18J 17J
+n=20 rot10          L=100 E=0 T=34 D=34  1 obstructed  bonds*dirs=40  c(R)=[10] c(L)=[10]  K=10 n-K=10  word=17K 0J 3J 6J 14K 11K 17K 0J 3J 14K 17K 0J 19J 18J 1K 2K 4K 5K 16J 15J 12J 12J 10J 13K 14K 17K 18K 19K 1K 2K 16J 15J 18K 19K
+n=21 rot10          L=110 E=0 T=38 D=38  2 obstructed  bonds*dirs=42  c(R)=[10] c(L)=[11]  K=10 n-K=11  word=18K 0J 3J 6J 15K 12K 18K 0J 3J 15K 12K 10K 18K 0J 15K 18K 19K 20K 1K 2K 4K 5K 17J 16J 14J 12J 11J 19K 17J 15J 14J 20K 1K 2K 17K 20J 18K 19K
+n=21 rot11          L=110 E=0 T=38 D=38  1 obstructed  bonds*dirs=42  c(R)=[11] c(L)=[10]  K=11 n-K=10  word=18K 0J 3J 6J 15K 12K 18K 0J 3J 15K 18K 0J 20J 19J 1K 2K 4K 5K 7K 17J 16J 13J 13J 11J 14K 15K 18K 19K 20K 1K 2K 4K 17J 16J 20J 20J 1K 19J

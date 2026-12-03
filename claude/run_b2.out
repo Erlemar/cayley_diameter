@@ -1,0 +1,20 @@
+loan: 798 prefixes with a loan, 2372 outcomes, 2849 leftover strings, 15 classes (thresholds), 21 start states
+K=3 MCAP=2 JMAX=3 LMAX=16 KG=5 DEFER=1: configurations 19627, deterministic states 6861, largest subset 696, subset entries 808997
+dump written: C:/Users/USER/cayley/research/wrapped4/claude_2026_11_20/xdfa_b2.bin
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 1;1 2;1 2;2 2;2 1;2   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;0 2;2 2;2 2;2 1;2   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;1 1;2 2;1 2;2 1;2   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;1 2;1 2;2 2;2 1;2   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;1 2;2 1;2 2;1 1;2   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;1 2;2 2;1 2;2 1;2   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;1 2;2 2;2 1;2 1;1   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;1 2;2 2;2 2;1 1;2   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 1;1 2;1 2;2 2;2 2;2 1;1   (b=11)
+  no origin: 1;0 1;1 1;0 1;1 1;0 2;0 1;2 2;1 2;2 2;2 1;2   (b=11)
+a=11 b=11: rings 193474, without an accepted origin 186555
+  accepted origins -> rings: 0:186555 1:249 2:692 3:88 4:291 5:784 6:1305 7:1526 8:1497 9:486 11:1
+universal seams found 0, written (containing no shorter one) 0
+
+real	0m5.489s
+user	0m0.030s
+sys	0m0.045s

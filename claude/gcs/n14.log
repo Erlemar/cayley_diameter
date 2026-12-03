@@ -1,0 +1,39 @@
+n=14 states=87178291200 words=2724321600 (21.8 GB) threads=224
+n=14 depth 0: 1 states (cum 1) violators so far 0  t=0s
+   layer 0 expanded+converted in 1s; next layer has 28 states
+n=14 depth 1: 28 states (cum 29) violators so far 0  t=1s
+   layer 1 expanded+converted in 1s; next layer has 546 states
+n=14 depth 2: 546 states (cum 575) violators so far 0  t=1s
+   layer 2 expanded+converted in 0s; next layer has 9142 states
+n=14 depth 3: 9142 states (cum 9717) violators so far 0  t=2s
+   layer 3 expanded+converted in 0s; next layer has 135065 states
+n=14 depth 4: 135065 states (cum 144782) violators so far 0  t=2s
+   layer 4 expanded+converted in 0s; next layer has 1733844 states
+n=14 depth 5: 1733844 states (cum 1878626) violators so far 0  t=3s
+   layer 5 expanded+converted in 1s; next layer has 18927867 states
+n=14 depth 6: 18927867 states (cum 20806493) violators so far 0  t=4s
+   layer 6 expanded+converted in 1s; next layer has 166434438 states
+n=14 depth 7: 166434438 states (cum 187240931) violators so far 0  t=5s
+   layer 7 expanded+converted in 2s; next layer has 1084787036 states
+n=14 depth 8: 1084787036 states (cum 1272027967) violators so far 0  t=8s
+   layer 8 expanded+converted in 10s; next layer has 4837698811 states
+n=14 depth 9: 4837698811 states (cum 6109726778) violators so far 0  t=25s
+   layer 9 expanded+converted in 36s; next layer has 13826585550 states
+n=14 depth 10: 13826585550 states (cum 19936312328) violators so far 0  t=77s
+   layer 10 expanded+converted in 100s; next layer has 24189113164 states
+n=14 depth 11: 24189113164 states (cum 44125425492) violators so far 0  t=195s
+   layer 11 expanded+converted in 173s; next layer has 24830299946 states
+n=14 depth 12: 24830299946 states (cum 68955725438) violators so far 0  t=369s
+   layer 12 expanded+converted in 177s; next layer has 14020559923 states
+n=14 depth 13: 14020559923 states (cum 82976285361) violators so far 0  t=527s
+   layer 13 expanded+converted in 100s; next layer has 3822204470 states
+n=14 depth 14: 3822204470 states (cum 86798489831) violators so far 0  t=609s
+   layer 14 expanded+converted in 28s; next layer has 373590211 states
+n=14 depth 15: 373590211 states (cum 87172080042) violators so far 28  t=633s
+   layer 15 expanded+converted in 5s; next layer has 6205119 states
+n=14 depth 16: 6205119 states (cum 87178285161) violators so far 28  t=635s
+   layer 16 expanded+converted in 1s; next layer has 6039 states
+n=14 depth 17: 6039 states (cum 87178291200) violators so far 28  t=636s
+   layer 17 expanded+converted in 1s; next layer has 0 states
+n=14 depth 18: 0 states (cum 87178291200) violators so far 28  t=636s
+n=14 diameter=17 total=87178291200 complete=1 violators=28 t=636s

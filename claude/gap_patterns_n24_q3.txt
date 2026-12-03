@@ -1,0 +1,6 @@
+gaps=(2, 2, 20) classes=(0, 1, 2) d=None excess=limit
+gaps=(2, 3, 19) classes=(0, 2, 2) d=49 excess=2
+gaps=(2, 4, 18) classes=(0, 0, 2) d=49 excess=2
+gaps=(2, 5, 17) classes=(0, 1, 2) d=None excess=limit
+gaps=(2, 6, 16) classes=(0, 2, 2) d=49 excess=2
+gaps=(2, 7, 15) classes=(0, 0, 2) d=49 excess=2

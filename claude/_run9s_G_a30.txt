@@ -1,0 +1,11 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 16 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 4, alphabet 30, deferring from at most 3 rows
+  expanded 2051, kept 4519, waiting 2425, dropped while waiting 80, pruned 2494, least best credit 8, gadget searches 77018661 (arrangements 516326713)
+  expanded 4099, kept 7284, waiting 3138, dropped while waiting 132, pruned 6752, least best credit 8, gadget searches 213521286 (arrangements 1456145910)
+  expanded 6147, kept 10626, waiting 4414, dropped while waiting 173, pruned 10417, least best credit 8, gadget searches 404984131 (arrangements 2864351131)
+  expanded 8195, kept 14462, waiting 6172, dropped while waiting 292, pruned 13602, least best credit 8, gadget searches 586353399 (arrangements 4202399950)
+  expanded 10243, kept 17793, waiting 7408, dropped while waiting 490, pruned 17334, least best credit 8, gadget searches 767358684 (arrangements 5557647160)
+  expanded 12291, kept 22262, waiting 9605, dropped while waiting 972, pruned 19885, least best credit 8, gadget searches 876896563 (arrangements 6333398173)
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+exit

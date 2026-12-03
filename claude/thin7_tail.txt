@@ -1,0 +1,80 @@
+    int C0 = argc > 9 ? atoi(argv[9]) : CMAX; size_t maxF = argc > 10 ? (size_t)atoll(argv[10]) : 2000000; int FLOOR = argc > 11 ? atoi(argv[11]) : 0;
+    std::vector<int> wt(N); std::vector<char> stop(N);
+    for (size_t i = 0; i < N; i++) { const Cfg &c = cfgs[i]; int inv = 0; for (int x = 0; x < c.n; x++) for (int y = x + 1; y < c.n; y++) if (c.rk[x] > c.rk[y]) inv++; wt[i] = c.n * 200 + inv; stop[i] = (let_succ[i * 6] != -3); }
+    typedef std::vector<std::pair<int, signed char> > Fn;      // generators, sorted by configuration id
+    std::vector<signed char> val(N, -1); std::vector<char> der(N, 0); std::vector<int> touched;
+    std::vector<std::vector<int> > bucket(17 * 200 + 2);
+    // closure of the images of the generators under a letter (l = -1: no letter, just the closure); leaves val[] filled
+    // for the touched configurations; gens = generators of the result; returns the best credit at a stopping place
+    // closure under moves (cost 3) and forced drops of the values in val[] of the touched configurations
+    auto closure = [&](int maxw) {
+        for (int w = maxw; w >= 0; w--) {
+            std::vector<int> &bk = bucket[w]; if (bk.empty()) continue;
+            for (size_t t2 = 0; t2 < bk.size(); t2++) { int c = bk[t2]; int v = val[c]; char from = (stop[c] || der[c]) ? 1 : 0;
+                for (int sx : dr_succ[c]) { if (val[sx] < 0) { touched.push_back(sx); bucket[wt[sx]].push_back(sx); }
+                    if (v > val[sx]) { val[sx] = (signed char)v; der[sx] = from; } else if (v == val[sx] && from) der[sx] = 1; }
+                if (v >= 3) for (int sx : mv_succ[c]) { if (val[sx] < 0) { touched.push_back(sx); bucket[wt[sx]].push_back(sx); }
+                    if (v - 3 > val[sx]) { val[sx] = (signed char)(v - 3); der[sx] = from; } else if (v - 3 == val[sx] && from) der[sx] = 1; } }
+            bk.clear();
+        }
+    };
+    std::vector<std::pair<int, signed char> > fullset;
+    // step: the full function is rebuilt from its generators, the letter is applied to every stopping configuration,
+    // and the result is closed again.  Leaves val[] filled; gens = generators of the result; returns the best credit.
+    auto step = [&](const Fn &F, int l, Fn &gens) {
+        gens.clear(); touched.clear(); int maxw = -1;
+        for (auto &e : F) { int c1 = e.first; if (val[c1] < 0) { touched.push_back(c1); bucket[wt[c1]].push_back(c1); if (wt[c1] > maxw) maxw = wt[c1]; } if (e.second > val[c1]) val[c1] = e.second; }
+        closure(maxw);
+        fullset.clear(); for (int c : touched) { if (stop[c]) fullset.push_back(std::make_pair(c, val[c])); val[c] = -1; der[c] = 0; }
+        touched.clear(); maxw = -1;
+        int cr = CR + LAM * (1 - l % 3);
+        for (auto &e : fullset) { int c1 = let_succ[(size_t)e.first * 6 + l]; if (c1 < 0) continue; int v = std::min((int)e.second + cr, CMAX);
+            if (val[c1] < 0) { touched.push_back(c1); bucket[wt[c1]].push_back(c1); if (wt[c1] > maxw) maxw = wt[c1]; }
+            if (v > val[c1]) val[c1] = (signed char)v; }
+        closure(maxw);
+        int best = -1;
+        for (int c : touched) if (stop[c]) { if (val[c] > best) best = val[c]; if (!der[c]) gens.push_back(std::make_pair(c, val[c])); }
+        std::sort(gens.begin(), gens.end());
+        return best;
+    };
+    auto clear_val = [&]() { for (int c : touched) { val[c] = -1; der[c] = 0; } };
+    std::vector<Fn> Fs; std::vector<int> parent, pletter, depth;
+    std::unordered_multimap<long long, int> anchor;       // (anchor configuration) -> kept function; the anchor is the generator with the largest credit
+    auto anchor_of = [&](const Fn &F) { int bi = 0; for (size_t i = 1; i < F.size(); i++) if (F[i].second > F[bi].second) bi = (int)i; return (long long)F[bi].first; };
+    auto word_of = [&](int k) { std::string w; while (parent[k] >= 0) { char tmp[8]; snprintf(tmp, sizeof tmp, "%d;%d ", pletter[k] / 3 + 1, pletter[k] % 3); w = std::string(tmp) + w; k = parent[k]; } return w; };
+    Fn F0; F0.push_back(std::make_pair(start, (signed char)C0)); Fs.push_back(F0); parent.push_back(-1); pletter.push_back(-1); depth.push_back(0); anchor.insert(std::make_pair(anchor_of(F0), 0));
+    size_t emptyAt = (size_t)-1, lowAt = (size_t)-1; size_t maxgens = 1, maxfull = 1; unsigned long long totgens = 1; int mincredit = C0; size_t pruned = 0, tested = 0;
+    for (size_t head = 0; head < Fs.size(); head++) {
+        if (Fs.size() > maxF) { printf("stopped: more than %zu functions%c", maxF, 10); break; }
+        Fn Fcur = Fs[head];
+        int hp = cfgs[Fcur[0].first].hprev & 3; int flag = cfgs[Fcur[0].first].hprev & 4;
+        for (int l = 0; l < 6; l++) {
+            int h = l / 3 + 1, g = l % 3;
+            if (hp && !(g <= hp && hp <= g + h)) continue;
+            if (BLOCKFREE && flag && g == 0 && hp == h) continue;
+            if (!WORD.empty() && WORD[cfgs[Fcur[0].first].hprev / 8] != l) continue;
+            Fn G; int best = step(Fcur, l, G); tested++;
+            if (touched.size() > maxfull) maxfull = touched.size();
+            if (best < 0) { clear_val(); if (emptyAt == (size_t)-1) { emptyAt = head; printf("EMPTY after the word: %s%d;%d%c", word_of((int)head).c_str(), h, g, 10); fflush(stdout); } continue; }
+            if (best < mincredit) mincredit = best;
+            if (best < FLOOR && depth[head] + 1 >= 6 && lowAt == (size_t)-1) { lowAt = head; printf("best credit %d below the floor after the word: %s%d;%d%c", best, word_of((int)head).c_str(), h, g, 10); fflush(stdout); }
+            // is some kept function below G?  candidates: kept functions whose anchor is a stopping configuration of G
+            bool dom = false;
+            for (int c : touched) { if (!stop[c] || dom) continue; auto rg = anchor.equal_range((long long)c);
+                for (auto it = rg.first; it != rg.second && !dom; ++it) { const Fn &F = Fs[it->second]; bool ok = true;
+                    for (auto &e : F) if (val[e.first] < e.second) { ok = false; break; }
+                    if (ok) dom = true; } }
+            clear_val();
+            if (dom) { pruned++; continue; }
+            if (G.size() > maxgens) maxgens = G.size(); totgens += G.size();
+            anchor.insert(std::make_pair(anchor_of(G), (int)Fs.size())); Fs.push_back(G); parent.push_back((int)head); pletter.push_back(l); depth.push_back(depth[head] + 1);
+        }
+        if (verbose && head % 2000 == 0) { printf("  explored %zu, kept %zu, pruned %zu, generators at most %zu (mean %.1f), closure at most %zu, least best credit %d, depth %d%c", head, Fs.size(), pruned, maxgens, (double)totgens / Fs.size(), maxfull, mincredit, depth[head], 10); fflush(stdout); }
+    }
+    printf("functions kept %zu, steps %zu, pruned %zu, generators at most %zu (mean %.1f), closure at most %zu, least best credit %d, largest depth %d%c", Fs.size(), tested, pruned, maxgens, (double)totgens / Fs.size(), maxfull, mincredit, depth.empty() ? 0 : depth.back(), 10);
+    if (emptyAt == (size_t)-1 && lowAt == (size_t)-1 && Fs.size() <= maxF) printf("RESULT: closed. Every word can be read with %d units for each letter (start credit %d, cap %d, window %d, floor %d)%c", CR, C0, CMAX, WMAX, FLOOR, 10);
+    else if (emptyAt != (size_t)-1) printf("RESULT: some word cannot be read%c", 10);
+    else if (lowAt != (size_t)-1) printf("RESULT: the credit falls below the floor for some word%c", 10);
+    else printf("RESULT: not closed within the limit%c", 10);
+    return 0;
+}

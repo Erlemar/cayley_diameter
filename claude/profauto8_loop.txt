@@ -1,0 +1,35 @@
+    size_t pruned = 0, tested = 0; int minbest = CMAX; long long emptyAt = -1; size_t lastrep = 0;
+    size_t BATCH = getenv("PROF_BATCH") ? (size_t)atoll(getenv("PROF_BATCH")) : 256;
+    for (size_t head = 0; head < nodes.size(); ) {
+        if (nodes.size() > maxF) { printf("stopped: more than %zu functions%c", maxF, 10); break; }
+        if (emptyAt >= 0) break;
+        size_t hi = std::min(head + BATCH, nodes.size());
+        std::vector<std::vector<Node> > outv(hi - head); std::vector<int> empl(hi - head, -1);
+        size_t s_pruned = 0, s_tested = 0; int s_min = 1000;
+        #pragma omp parallel for schedule(dynamic, 1) reduction(+:s_pruned,s_tested) reduction(min:s_min)
+        for (long long hh = (long long)head; hh < (long long)hi; hh++) {
+            for (int l = 0; l < 6; l++) {
+                if (!tight(nodes[hh].ctx.data(), (int)nodes[hh].ctx.size(), l)) continue;
+                Node nn; step(nodes[hh], l, nn); s_tested++; nn.tag = (nodes[hh].tag + LG(l)) % 3;
+                int best = NOV; for (auto &e : nn.f) if (e.second > best) best = e.second; for (int i = 0; i < NV; i++) if (nn.V[i] > best) best = nn.V[i]; for (int i = 0; i < NV1; i++) if (nn.V1[i] > best) best = nn.V1[i];
+                if (best == NOV) { if (empl[hh - head] < 0) empl[hh - head] = l; continue; }
+                if (best < s_min) s_min = best;
+                int dep = MINDEP; for (auto &e : nn.f) { int r = (int)(e.first & 15); if (r > dep) dep = r; } if (dep > (int)nn.ctx.size()) dep = (int)nn.ctx.size();
+                bool dom = false;
+                for (int d = std::min(MINDEP, (int)nn.ctx.size()); d <= dep && !dom; d++) { auto it = byctx.find(ctxkey(nn.ctx, d, nn.tag)); if (it == byctx.end()) continue;
+                    for (int id : it->second) { const Node &o = nodes[id]; bool ok = true;
+                        for (auto &e : o.f) { auto it2 = nn.f.find(e.first); if (it2 == nn.f.end() || it2->second < e.second) { ok = false; break; } }
+                        if (ok) for (int i = 0; i < NV; i++) if (o.V[i] > nn.V[i]) { ok = false; break; }
+                        if (ok) for (int i = 0; i < NV1; i++) if (o.V1[i] > nn.V1[i]) { ok = false; break; }
+                        if (ok) { dom = true; break; } } }
+                if (dom) { s_pruned++; continue; }
+                nn.parent = (int)hh; nn.letter = l; nn.depth = nodes[hh].depth + 1; nn.ctx.resize(dep);
+                outv[hh - head].push_back(nn);
+            }
+        }
+        pruned += s_pruned; tested += s_tested; if (s_min < minbest) minbest = s_min;
+        for (size_t i = 0; i < hi - head; i++) if (empl[i] >= 0 && emptyAt < 0) { emptyAt = (long long)(head + i); std::vector<int> w = word_of((int)(head + i)); w.push_back(empl[i]); if (getenv("PROF_OUT")) { FILE *fo = fopen(getenv("PROF_OUT"), "w"); for (int x : w) fputc(48 + x, fo); fputc(10, fo); fclose(fo); } printf("EMPTY after the word (%zu letters): %s%c", w.size(), wordstr(w).c_str(), 10); fflush(stdout); }
+        for (size_t i = 0; i < hi - head; i++) for (Node &nn : outv[i]) { nodes.push_back(nn); byctx[ctxkey(nn.ctx, (int)nn.ctx.size(), nn.tag)].push_back((int)nodes.size() - 1); }
+        head = hi;
+        if (verbose && head - lastrep >= 2000) { lastrep = head; printf("  explored %zu, kept %zu, pruned %zu, least best credit %d, depth %d, gadget searches %lld (arrangements %lld)%c", head, nodes.size(), pruned, minbest, nodes[head - 1].depth, gcalls, gnodes, 10); fflush(stdout); }
+    }

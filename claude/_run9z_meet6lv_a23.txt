@@ -1,0 +1,12 @@
+macro table: 498 entries
+profauto7: T=4 zone of at most 16 tokens and 10 rows, gadget length 10, credit 4 for a letter, 3 for a move, cap 30, start 3, alphabet 23, deferring from at most 3 rows
+  round 1: contexts 5, to do 4, steps 4, updates 4, least best credit 3, states 8, 0 s
+  round 2: contexts 17, to do 12, steps 16, updates 16, least best credit 3, states 77, 0 s
+  round 3: contexts 50, to do 33, steps 49, updates 49, least best credit 3, states 979, 6 s
+  round 4: contexts 144, to do 94, steps 143, updates 143, least best credit 3, states 8577, 9 s
+  round 5: contexts 410, to do 266, steps 409, updates 409, least best credit 3, states 75395, 10 s
+  round 6: contexts 1163, to do 753, steps 1162, updates 1162, least best credit 3, states 678029, 15 s
+  round 7: contexts 2748, to do 1585, steps 3294, updates 2747, least best credit 3, states 2183147, 38 s
+  round 8: contexts 4496, to do 2644, steps 7777, updates 5824, least best credit 3, states 3964787, 86 s
+  round 9: contexts 6009, to do 3610, steps 15250, updates 10546, least best credit 3, states 5256186, 166 s
+exit

@@ -1,0 +1,2 @@
+macro table: 498 entries
+periodic words up to period 6: 2023; zone 16, 4 for a letter, cap 60, start 4

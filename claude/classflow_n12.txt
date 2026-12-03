@@ -1,0 +1,19 @@
+N=12 D=13  max class-flow LB over S_N = 13   violations(LB > d) = 0
+   d - LB = 0 : 302592635
+   d - LB = 2 : 175278895
+   d - LB = 4 : 1129494
+   d - LB = 6 : 576
+   d=0: 1 perms, LB tight for 1
+   d=1: 24 perms, LB tight for 24
+   d=2: 420 perms, LB tight for 420
+   d=3: 6476 perms, LB tight for 6428
+   d=4: 88152 perms, LB tight for 85110
+   d=5: 990970 perms, LB tight for 917598
+   d=6: 8260290 perms, LB tight for 7204470
+   d=7: 43535486 perms, LB tight for 35425544
+   d=8: 124299840 perms, LB tight for 92674056
+   d=9: 171717058 perms, LB tight for 108707298
+   d=10: 105922108 perms, LB tight for 49999136
+   d=11: 23247282 perms, LB tight for 7383468
+   d=12: 929989 perms, LB tight for 187118
+   d=13: 3504 perms, LB tight for 1964
