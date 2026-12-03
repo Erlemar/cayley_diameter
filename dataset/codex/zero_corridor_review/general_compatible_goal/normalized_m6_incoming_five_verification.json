@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "verified_minimum_words": 380,
+  "literal_moves": 7406,
+  "wrapped_moves": 905,
+  "case_counts": {
+    "ordered_pair": 340,
+    "first_r2_core": 6,
+    "perfect_clip_then_height_three_isolated_then_double_zero": 18,
+    "perfect_clip_then_perfect_height_three_run": 16
+  },
+  "randomized_layout_attempts": 909,
+  "accepted_randomized_layouts": 0,
+  "verification": "literal periodic code, exact source hypotheses and complete affine word replay",
+  "scope": "normalized M6 incoming5 theorem; neither universal incoming5 nor full compatible closure",
+  "digest": "1f4915a09e8c10f08b35bbf016e77e14aeef3c498b0b4d04040e06b445c2912c",
+  "constructor_sha256": "512a8cc4b73a6824c7e09251eea8dfe7659867aadc708ea938ed7702c3171523"
+}

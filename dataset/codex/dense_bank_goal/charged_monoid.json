@@ -1,0 +1,614 @@
+{
+  "complete": true,
+  "states": 151,
+  "maximum_possible_states": 512,
+  "zero_witness": "ABCCCBCCAABA",
+  "table_sha256": "48d09c252fd3e3ce90d587809db8f1273c77153e66ed9bf953d56008b1d89559",
+  "scope": "all products of the charged four-triple normal relations, not the full cyclic parser",
+  "relations": [
+    {
+      "matrix": 0,
+      "witness": "ABCCCBCCAABA"
+    },
+    {
+      "matrix": 1,
+      "witness": "ABCCCBCCAABBCBCC"
+    },
+    {
+      "matrix": 2,
+      "witness": "ABCCCBCC"
+    },
+    {
+      "matrix": 3,
+      "witness": "ABCC"
+    },
+    {
+      "matrix": 4,
+      "witness": "ABCCCBCCAABB"
+    },
+    {
+      "matrix": 5,
+      "witness": "ABCCCBCCABBB"
+    },
+    {
+      "matrix": 6,
+      "witness": "ABCCCBCCCCAC"
+    },
+    {
+      "matrix": 7,
+      "witness": "AABC"
+    },
+    {
+      "matrix": 8,
+      "witness": "BACCCBCCAABBCBCC"
+    },
+    {
+      "matrix": 9,
+      "witness": "BAABCBCCAABBCBCC"
+    },
+    {
+      "matrix": 11,
+      "witness": "AAAAAABBCBCC"
+    },
+    {
+      "matrix": 16,
+      "witness": "BACCCBCC"
+    },
+    {
+      "matrix": 18,
+      "witness": "BAABCBCC"
+    },
+    {
+      "matrix": 19,
+      "witness": "CAABCBCC"
+    },
+    {
+      "matrix": 23,
+      "witness": "AAAA"
+    },
+    {
+      "matrix": 24,
+      "witness": "BACC"
+    },
+    {
+      "matrix": 25,
+      "witness": "BABCAABBCBCC"
+    },
+    {
+      "matrix": 26,
+      "witness": "BAAACBCC"
+    },
+    {
+      "matrix": 27,
+      "witness": "BAAB"
+    },
+    {
+      "matrix": 31,
+      "witness": "CAAB"
+    },
+    {
+      "matrix": 32,
+      "witness": "BACCCBCCAABB"
+    },
+    {
+      "matrix": 36,
+      "witness": "BAABCBCCAABB"
+    },
+    {
+      "matrix": 39,
+      "witness": "AAAAAABB"
+    },
+    {
+      "matrix": 40,
+      "witness": "BACCCBCCABBB"
+    },
+    {
+      "matrix": 45,
+      "witness": "BAABCBCCABBB"
+    },
+    {
+      "matrix": 47,
+      "witness": "ABBB"
+    },
+    {
+      "matrix": 48,
+      "witness": "BACCCBCCCCAC"
+    },
+    {
+      "matrix": 54,
+      "witness": "BAABCBCCCCAC"
+    },
+    {
+      "matrix": 55,
+      "witness": "AAAACCAC"
+    },
+    {
+      "matrix": 56,
+      "witness": "BAAC"
+    },
+    {
+      "matrix": 58,
+      "witness": "BABC"
+    },
+    {
+      "matrix": 59,
+      "witness": "BAAA"
+    },
+    {
+      "matrix": 60,
+      "witness": "BABCAABB"
+    },
+    {
+      "matrix": 61,
+      "witness": "BABCABBB"
+    },
+    {
+      "matrix": 62,
+      "witness": "BABCCCAC"
+    },
+    {
+      "matrix": 63,
+      "witness": "CBBC"
+    },
+    {
+      "matrix": 64,
+      "witness": "CBCCCBCCAABBCBCC"
+    },
+    {
+      "matrix": 65,
+      "witness": "AAACCBCCCBCCAABBCBCC"
+    },
+    {
+      "matrix": 66,
+      "witness": "CBCC"
+    },
+    {
+      "matrix": 67,
+      "witness": "AAACCBCC"
+    },
+    {
+      "matrix": 72,
+      "witness": "CBABCBCCCBCCAABBCBCC"
+    },
+    {
+      "matrix": 73,
+      "witness": "AABBCBCCCBCCAABBCBCC"
+    },
+    {
+      "matrix": 74,
+      "witness": "CCACCBCC"
+    },
+    {
+      "matrix": 75,
+      "witness": "AABBCBCC"
+    },
+    {
+      "matrix": 82,
+      "witness": "CBCACBCC"
+    },
+    {
+      "matrix": 83,
+      "witness": "CAACCBCC"
+    },
+    {
+      "matrix": 90,
+      "witness": "CBABCBCC"
+    },
+    {
+      "matrix": 91,
+      "witness": "CAAACBCC"
+    },
+    {
+      "matrix": 128,
+      "witness": "CBCCCBCC"
+    },
+    {
+      "matrix": 129,
+      "witness": "CBCCCCACCBCC"
+    },
+    {
+      "matrix": 130,
+      "witness": "AAACCBCCCBCC"
+    },
+    {
+      "matrix": 131,
+      "witness": "CBCCBAAACBCC"
+    },
+    {
+      "matrix": 133,
+      "witness": "CBCCCCACCCCC"
+    },
+    {
+      "matrix": 135,
+      "witness": "CBCCBABC"
+    },
+    {
+      "matrix": 137,
+      "witness": "CBCACBCCCCACCBCC"
+    },
+    {
+      "matrix": 139,
+      "witness": "CAACCBCCCCACCBCC"
+    },
+    {
+      "matrix": 144,
+      "witness": "CBABCBCCCBCC"
+    },
+    {
+      "matrix": 145,
+      "witness": "CCACCBCCCCACCBCC"
+    },
+    {
+      "matrix": 146,
+      "witness": "AABBCBCCCBCC"
+    },
+    {
+      "matrix": 147,
+      "witness": "AABBCBCCBAAACBCC"
+    },
+    {
+      "matrix": 149,
+      "witness": "CCACCBCCCCACCCCC"
+    },
+    {
+      "matrix": 151,
+      "witness": "AABBCBCCBABC"
+    },
+    {
+      "matrix": 153,
+      "witness": "CBABCBCCCCACCBCC"
+    },
+    {
+      "matrix": 155,
+      "witness": "CAAACBCCBAAACBCC"
+    },
+    {
+      "matrix": 173,
+      "witness": "CBCACBCCCCACCCCC"
+    },
+    {
+      "matrix": 175,
+      "witness": "CAACCBCCCCACCCCC"
+    },
+    {
+      "matrix": 189,
+      "witness": "CBABCBCCCCACCCCC"
+    },
+    {
+      "matrix": 191,
+      "witness": "CAAACBCCBABC"
+    },
+    {
+      "matrix": 192,
+      "witness": "CBCCABCC"
+    },
+    {
+      "matrix": 193,
+      "witness": "CBCCAABBCBCC"
+    },
+    {
+      "matrix": 194,
+      "witness": "CBCCCAABCBCC"
+    },
+    {
+      "matrix": 195,
+      "witness": "CBCCBAAB"
+    },
+    {
+      "matrix": 198,
+      "witness": "CBCCCCAC"
+    },
+    {
+      "matrix": 199,
+      "witness": "CBCCBAAA"
+    },
+    {
+      "matrix": 201,
+      "witness": "CBCACBCCAABBCBCC"
+    },
+    {
+      "matrix": 203,
+      "witness": "CAACCBCCAABBCBCC"
+    },
+    {
+      "matrix": 210,
+      "witness": "CBCACBCCCAABCBCC"
+    },
+    {
+      "matrix": 211,
+      "witness": "CAACCBCCCAABCBCC"
+    },
+    {
+      "matrix": 216,
+      "witness": "CBABCBCCABCC"
+    },
+    {
+      "matrix": 217,
+      "witness": "CBABCBCCAABBCBCC"
+    },
+    {
+      "matrix": 218,
+      "witness": "CBABCBCCCAABCBCC"
+    },
+    {
+      "matrix": 219,
+      "witness": "AABBCBCCABCC"
+    },
+    {
+      "matrix": 222,
+      "witness": "CCACCBCCCCAC"
+    },
+    {
+      "matrix": 223,
+      "witness": "AABBCBCCBAAA"
+    },
+    {
+      "matrix": 246,
+      "witness": "CBCACBCCCCAC"
+    },
+    {
+      "matrix": 247,
+      "witness": "CAACCBCCCCAC"
+    },
+    {
+      "matrix": 254,
+      "witness": "CBABCBCCCCAC"
+    },
+    {
+      "matrix": 255,
+      "witness": "CAAACBCCBAAA"
+    },
+    {
+      "matrix": 256,
+      "witness": "CBCCCBCCAABB"
+    },
+    {
+      "matrix": 260,
+      "witness": "AAACCBCCCBCCAABB"
+    },
+    {
+      "matrix": 263,
+      "witness": "AABA"
+    },
+    {
+      "matrix": 273,
+      "witness": ""
+    },
+    {
+      "matrix": 279,
+      "witness": "AAAC"
+    },
+    {
+      "matrix": 283,
+      "witness": "CBCA"
+    },
+    {
+      "matrix": 287,
+      "witness": "CAAC"
+    },
+    {
+      "matrix": 288,
+      "witness": "CBABCBCCCBCCAABB"
+    },
+    {
+      "matrix": 292,
+      "witness": "AABBCBCCCBCCAABB"
+    },
+    {
+      "matrix": 295,
+      "witness": "AABB"
+    },
+    {
+      "matrix": 303,
+      "witness": "CABB"
+    },
+    {
+      "matrix": 307,
+      "witness": "CCAC"
+    },
+    {
+      "matrix": 311,
+      "witness": "AAACCCAC"
+    },
+    {
+      "matrix": 315,
+      "witness": "CBAB"
+    },
+    {
+      "matrix": 319,
+      "witness": "CAAA"
+    },
+    {
+      "matrix": 320,
+      "witness": "CBCCCBCCABBB"
+    },
+    {
+      "matrix": 322,
+      "witness": "CCCC"
+    },
+    {
+      "matrix": 325,
+      "witness": "AAACCBCCCBCCABBB"
+    },
+    {
+      "matrix": 327,
+      "witness": "AAACCCCC"
+    },
+    {
+      "matrix": 338,
+      "witness": "CBCACCCC"
+    },
+    {
+      "matrix": 343,
+      "witness": "CAACCCCC"
+    },
+    {
+      "matrix": 360,
+      "witness": "CBABCBCCCBCCABBB"
+    },
+    {
+      "matrix": 362,
+      "witness": "CCACCCCC"
+    },
+    {
+      "matrix": 365,
+      "witness": "AABBCBCCCBCCABBB"
+    },
+    {
+      "matrix": 367,
+      "witness": "AABBCCCC"
+    },
+    {
+      "matrix": 378,
+      "witness": "CBABCCCC"
+    },
+    {
+      "matrix": 383,
+      "witness": "CAAACCCC"
+    },
+    {
+      "matrix": 384,
+      "witness": "CBCCCBCCCCAC"
+    },
+    {
+      "matrix": 387,
+      "witness": "CBCCCCACCBCCCCAC"
+    },
+    {
+      "matrix": 390,
+      "witness": "AAACCBCCCBCCCCAC"
+    },
+    {
+      "matrix": 391,
+      "witness": "CBCCBABCCCAC"
+    },
+    {
+      "matrix": 411,
+      "witness": "CBCACBCCCCACCBCCCCAC"
+    },
+    {
+      "matrix": 415,
+      "witness": "CAACCBCCCCACCBCCCCAC"
+    },
+    {
+      "matrix": 432,
+      "witness": "CBABCBCCCBCCCCAC"
+    },
+    {
+      "matrix": 435,
+      "witness": "CCACCBCCCCACCBCCCCAC"
+    },
+    {
+      "matrix": 438,
+      "witness": "AABBCBCCCBCCCCAC"
+    },
+    {
+      "matrix": 439,
+      "witness": "AABBCBCCBABCCCAC"
+    },
+    {
+      "matrix": 443,
+      "witness": "CBABCBCCCCACCBCCCCAC"
+    },
+    {
+      "matrix": 447,
+      "witness": "CAAACBCCBABCCCAC"
+    },
+    {
+      "matrix": 448,
+      "witness": "CBCCAABA"
+    },
+    {
+      "matrix": 450,
+      "witness": "CBCCAAAA"
+    },
+    {
+      "matrix": 451,
+      "witness": "CBCCCAAB"
+    },
+    {
+      "matrix": 452,
+      "witness": "CBCCAABB"
+    },
+    {
+      "matrix": 453,
+      "witness": "CBCCABBB"
+    },
+    {
+      "matrix": 454,
+      "witness": "CCCCCCAC"
+    },
+    {
+      "matrix": 455,
+      "witness": "CBCCCAAA"
+    },
+    {
+      "matrix": 466,
+      "witness": "CBCACBCCAAAA"
+    },
+    {
+      "matrix": 471,
+      "witness": "CAACCBCCAAAA"
+    },
+    {
+      "matrix": 475,
+      "witness": "CBCACBCCCAAB"
+    },
+    {
+      "matrix": 479,
+      "witness": "CAACCBCCCAAB"
+    },
+    {
+      "matrix": 484,
+      "witness": "CBCACBCCAABB"
+    },
+    {
+      "matrix": 487,
+      "witness": "CAACCBCCAABB"
+    },
+    {
+      "matrix": 493,
+      "witness": "CBCACBCCABBB"
+    },
+    {
+      "matrix": 495,
+      "witness": "CAACCBCCABBB"
+    },
+    {
+      "matrix": 502,
+      "witness": "CBCACCCCCCAC"
+    },
+    {
+      "matrix": 503,
+      "witness": "CAACCCCCCCAC"
+    },
+    {
+      "matrix": 504,
+      "witness": "CBABCBCCAABA"
+    },
+    {
+      "matrix": 506,
+      "witness": "CBABCBCCAAAA"
+    },
+    {
+      "matrix": 507,
+      "witness": "CBABCBCCCAAB"
+    },
+    {
+      "matrix": 508,
+      "witness": "CBABCBCCAABB"
+    },
+    {
+      "matrix": 509,
+      "witness": "CBABCBCCABBB"
+    },
+    {
+      "matrix": 510,
+      "witness": "CBABCCCCCCAC"
+    },
+    {
+      "matrix": 511,
+      "witness": "AABBCBCCAAAA"
+    }
+  ]
+}

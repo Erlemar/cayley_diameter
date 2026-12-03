@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "literal_source_models": 64,
+  "prescribed_residue_comparisons": 21024,
+  "verified_sources": 437,
+  "sources_with_nonzero_targets": 435,
+  "verified_charged_words": 281,
+  "verified_moves": 21189,
+  "word_counts": {
+    "single_charge_one": 141,
+    "paired_charges": 65,
+    "single_charge_two": 75
+  },
+  "wrapped_prefix_words": 73,
+  "physical_lower_bound": "source degree zero and displacement range<=n",
+  "scope": "conditional charged families; arbitrary-input diameter still unproved",
+  "source_sha256": "542e5d0c8b285f8798ff0d49b93c21417db2f40475129978f9dffe4b68bf8001"
+}

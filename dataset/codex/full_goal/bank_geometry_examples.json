@@ -1,0 +1,133 @@
+[
+  {
+    "word": "IBAI",
+    "cut": 0,
+    "rotated": "IBAI",
+    "event": 0,
+    "tiles": [
+      {
+        "start": 0,
+        "word": "IBAI",
+        "mode": "anchor",
+        "own": 0,
+        "following": 0
+      }
+    ],
+    "scope": "abstract parity tiling; concrete bank roles remain hypotheses"
+  },
+  {
+    "word": "IBICCA",
+    "cut": 3,
+    "rotated": "CCAIBI",
+    "event": 0,
+    "tiles": [
+      {
+        "start": 0,
+        "word": "CCAI",
+        "mode": "anchor",
+        "own": 0,
+        "following": 1
+      },
+      {
+        "start": 4,
+        "word": "BI",
+        "mode": "normal",
+        "own": 1,
+        "following": 0
+      }
+    ],
+    "scope": "abstract parity tiling; concrete bank roles remain hypotheses"
+  },
+  {
+    "word": "IBICCB",
+    "cut": 3,
+    "rotated": "CCBIBI",
+    "event": 0,
+    "tiles": [
+      {
+        "start": 0,
+        "word": "CCBI",
+        "mode": "anchor",
+        "own": 0,
+        "following": 1
+      },
+      {
+        "start": 4,
+        "word": "BI",
+        "mode": "normal",
+        "own": 1,
+        "following": 0
+      }
+    ],
+    "scope": "abstract parity tiling; concrete bank roles remain hypotheses"
+  },
+  {
+    "word": "IBICCC",
+    "cut": 3,
+    "rotated": "CCCIBI",
+    "event": 0,
+    "tiles": [
+      {
+        "start": 0,
+        "word": "CCCI",
+        "mode": "anchor",
+        "own": 0,
+        "following": 1
+      },
+      {
+        "start": 4,
+        "word": "BI",
+        "mode": "normal",
+        "own": 1,
+        "following": 0
+      }
+    ],
+    "scope": "abstract parity tiling; concrete bank roles remain hypotheses"
+  },
+  {
+    "word": "IBAIII",
+    "cut": 4,
+    "rotated": "IIIBAI",
+    "event": 0,
+    "tiles": [
+      {
+        "start": 0,
+        "word": "IIIB",
+        "mode": "anchor",
+        "own": 0,
+        "following": 1
+      },
+      {
+        "start": 4,
+        "word": "AI",
+        "mode": "normal",
+        "own": 1,
+        "following": 0
+      }
+    ],
+    "scope": "abstract parity tiling; concrete bank roles remain hypotheses"
+  },
+  {
+    "word": "AIBICC",
+    "cut": 4,
+    "rotated": "CCAIBI",
+    "event": 0,
+    "tiles": [
+      {
+        "start": 0,
+        "word": "CCAI",
+        "mode": "anchor",
+        "own": 0,
+        "following": 1
+      },
+      {
+        "start": 4,
+        "word": "BI",
+        "mode": "normal",
+        "own": 1,
+        "following": 0
+      }
+    ],
+    "scope": "abstract parity tiling; concrete bank roles remain hypotheses"
+  }
+]

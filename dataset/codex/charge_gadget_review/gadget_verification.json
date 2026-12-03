@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "models": {
+    "pair": 588,
+    "pair_gap1": 490,
+    "one_unit": 300,
+    "one_general": 1250
+  },
+  "total_models": 2628,
+  "verified_prefix_moves": 8056,
+  "verified_full_word_moves": 44953,
+  "minimum_period": 5,
+  "maximum_period": 18,
+  "wrapped_starts_tested": true,
+  "unrelated_positive_codes_tested": true,
+  "waste_per_full_word": 2,
+  "source_constructor": "existing affine_code_three_probe.lift_from_code",
+  "verification": "independent literal periodic inversion counts and label replay",
+  "digest": "8cf0b53a533dfffdf37905fe4de055e5a9fb4b30ac63c28997bd77eed8e1bf05",
+  "scope": "local affine gadgets; physical equality requires a minimum lift",
+  "gadget_sha256": "65f8540ea51a03a354eb92fe75698d702138ed46ae947e3b3e35429bb9e9e2a4"
+}

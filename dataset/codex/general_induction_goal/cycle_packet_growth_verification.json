@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "words": 9305,
+  "verified_moves": 137780,
+  "orientations": {
+    "ascending": 4540,
+    "descending": 4765
+  },
+  "u_counts": {
+    "0": 1861,
+    "1": 1861,
+    "2": 1861,
+    "3": 1861,
+    "4": 1861
+  },
+  "nonordinary_children": 990,
+  "nonperfect_words": 1810,
+  "maximum_period": 22,
+  "scope": "Conditional all-size growth lemma; universal six-deletion coverage remains unproved.",
+  "constructor_sha256": "b3ddf331ee0bff12c21dc60d4242705976767bab1d8d7953cf010334642d58fc"
+}

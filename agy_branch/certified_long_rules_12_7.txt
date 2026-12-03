@@ -1,0 +1,15 @@
+# Certified k in {9, 10, 11} stable order-bit rules achieving exact universal single-phase rate 12/7:
+# Format: <residue_word_len_k> <adj_bit_mask_len_k-1> <certified_excess_allowance>
+# First 3 rules alone achieve exact period-8 rate 7/4 = 1.75; all 12 achieve exact period-7 rate 12/7.
+1001010021 011010110 18
+101010021 01010110 18
+1010021001 010110011 18
+100100021 01101110 16
+100010021 01110110 16
+100100002 01101111 14
+100000001 01101111 16
+100000001 01111111 16
+101010101 01010101 16
+210010021 00110110 20
+10010021001 0110110011 18
+210021001 00110011 14

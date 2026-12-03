@@ -1,0 +1,40 @@
+{
+  "helpers": [
+    {
+      "file": "frozen_weighted_routing.py",
+      "source": "/home/artgor/cayley/diameter_claude_2026_11_20/agents/E_routing_lemma/routing_lemma.py",
+      "source_sha256": "7fee1aafad5f96633a7e956813c7117e9b2ed1d440a953ae61f53d91c7bbfe1c",
+      "sha256": "f9c4e03b760f75ce4819505fee7c3dfae053c82cd527260a301b66823d1752c5",
+      "functions": {
+        "budget_plan": "97d175850bdb7584d68a05a9d62cf171266ef255094fe7991a19d964e445656d",
+        "_weights": "be3cf5c02a6e244a832db4b6d157f5f9ca0d329521797384bc5a46d70852e4ec",
+        "check_plan": "e60daac4acd294e3af4b8896e820c6ca498dcbb94177829e915ef5b4fbc55b79"
+      },
+      "copy_mode": "verbatim AST source segments"
+    },
+    {
+      "file": "frozen_phase_routing.py",
+      "source": "/home/artgor/cayley/diameter_claude_2026_11_20/agents/D_routing/blocks.py",
+      "source_sha256": "603387c6b50a4066c49d83b61bee6f779c0d22dcf17c4b946f8124050b26e21d",
+      "sha256": "02c983f5f393348ca035a3cb072f28ba36f988b517b2e3a7ade6311ccd378fd2",
+      "functions": {
+        "cycle_index": "d78feab5aabbea3e797f4ff802df8f5ccf6988126ebbfc0cea9315fc43c8ab3d",
+        "demands": "6bcdd40fa7d15fce67ae78526772bd5f4e978a74bf69a27e520e71922571f425",
+        "plan_residues": "b2c7de76991990da1d8482b237b1f162f754aeca777826253ed59c7b1cd6740c",
+        "solve_z": "6779f6eced7e4fa6b5c6bc99cb6b19516ecc4af302e4cf9e576b76eb51d7dd10"
+      },
+      "copy_mode": "verbatim AST source segments"
+    },
+    {
+      "file": "frozen_perfect_finish.py",
+      "source": "/home/artgor/cayley/diameter_claude_2026_11_20/agents/D_routing/lab.py",
+      "source_sha256": "b6acbabf59f9334ced2593b58edfc67d5932841d652ca4bda5ab181a484c04f2",
+      "sha256": "906c68d27f354200cb43278fc85942a59621dc8731abc321ab3d0748a81627ed",
+      "functions": {
+        "fast_finish": "891bae642bcc505d5fa5d6b75fa12aeae0452bdcff24e14cbc5b6ed2e690720a"
+      },
+      "copy_mode": "verbatim AST source segments"
+    }
+  ],
+  "scope": "reviewed mathematical functions needed to reproduce the sparse-eight constructor"
+}

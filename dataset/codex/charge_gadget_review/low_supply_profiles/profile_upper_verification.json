@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "complete_domains": [
+    {
+      "m": 6,
+      "complete": true,
+      "profiles": 141
+    },
+    {
+      "m": 9,
+      "complete": true,
+      "profiles": 3139
+    }
+  ],
+  "verified_words": 3310,
+  "case_counts": {
+    "previous_two": 670,
+    "previous_one": 2546,
+    "one_zero_before": 92,
+    "all_one": 2
+  },
+  "verified_four_cycle_moves": 88240,
+  "verified_cyclic_adjacent_moves": 253528,
+  "maximum_period": 120,
+  "word_digest": "f724b87bdfc3fbc5511b7907eab11b77a4cfaedb49ca7dd852c3f7ad205d612f",
+  "constructor_sha256": "01ebb3b94dc08b7c67a85a1519c996621c353ba5fed46f6afbd708ce2e7c76d8",
+  "scope": "uniform g(L)+2 upper for this forward-cycle class; no optimality claim for waste-eight words"
+}

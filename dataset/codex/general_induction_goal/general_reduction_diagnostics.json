@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "nonmatching_literature": {
+    "ball_size": 426,
+    "layers": [
+      1,
+      6,
+      27,
+      111,
+      281
+    ],
+    "lower_bound_verified": 5,
+    "matches_user_target": false
+  },
+  "zero_folding_cases": 17,
+  "raw_base16": {
+    "ordinary_sources_checked": 35,
+    "sources_with_both_packet_types": 3,
+    "raw_balanced_contractions_checked": 4,
+    "wrapped_n10_ball_size": 50803,
+    "wrapped_n10_radius4_layers": [
+      1,
+      20,
+      310,
+      4172,
+      46300
+    ],
+    "child_distance_lower_bound": 10
+  },
+  "scope": "Structural induction diagnostics only; full diameter bound remains unproved.",
+  "verifier_sha256": "53d095296bdfb0155700a4de5ba7b59a353e8f39a6b7d3eac1ba4fbfe507cbf6"
+}

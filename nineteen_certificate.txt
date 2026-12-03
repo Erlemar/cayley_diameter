@@ -1,0 +1,131 @@
+Wrapped consecutive four-cycles on nineteen fixed sites
+Trial diameter 31
+
+Audited 253955520 routes at offset 0, 4805 seeds, maximum 18
+Audited 253955520 routes at offset 1, 10064 seeds, maximum 20
+Audited 253955520 routes at offset 2, 10080 seeds, maximum 22
+Audited 253955520 routes at offset 3, 10080 seeds, maximum 23
+Audited 253955520 routes at offset 4, 10080 seeds, maximum 25
+Audited 253955520 routes at offset 5, 10080 seeds, maximum 27
+Audited 253955520 routes at offset 6, 10080 seeds, maximum 30
+
+Initial dead-end edges 1568178
+Verified tail 1 representatives 14873155 already covered 456219 trie nodes 14416936 full decodes 667351 individual 54854 failed classes 0 dead-end edges 2195481
+Verified tail 2 representatives 4077694 already covered 371128 trie nodes 3706566 full decodes 129316 individual 2619 failed classes 0 dead-end edges 1161998
+Verified tail 9 representatives 4649588 already covered 568007 trie nodes 8612170 full decodes 1407196 individual 45231 failed classes 0 dead-end edges 1362060
+Verified tail 11 representatives 34759 already covered 15291 trie nodes 30447 full decodes 732 individual 42 failed classes 0 dead-end edges 10648
+Verified tail 154 representatives 5087480 already covered 605723 trie nodes 136297795 full decodes 93720351 individual 21007114 failed classes 0 dead-end edges 1327480
+Verified tail 280 representatives 14872825 already covered 1062626 trie nodes 193347342 full decodes 73983917 individual 2041761 failed classes 0 dead-end edges 3668926
+Verified tail 682 representatives 2560737 already covered 540067 trie nodes 29014879 full decodes 13328992 individual 117763 failed classes 0 dead-end edges 1196411
+Verified tail 1000 representatives 16846 already covered 10492 trie nodes 35603 full decodes 12373 individual 94 failed classes 0 dead-end edges 6020
+Verified tail 1055 representatives 4644082 already covered 913777 trie nodes 182837676 full decodes 164684753 individual 15540636 failed classes 0 dead-end edges 2127381
+Remaining patterns 62991605
+
+Initial dead-end edges 0
+Verified tail 12951 representatives 12958941 already covered 1923133 trie nodes 5052571248 full decodes 6404540220 individual 379061630 failed classes 0 dead-end edges 4417149
+Remaining patterns 36503268
+
+Initial dead-end edges 0
+Verified tail 15815 representatives 38360 already covered 13928 trie nodes 3259463 full decodes 43620 individual 3359 failed classes 0 dead-end edges 10782
+Verified tail 19073 representatives 57635 already covered 38372 trie nodes 488633 full decodes 429961 individual 898 failed classes 0 dead-end edges 27578
+Verified tail 19834 representatives 1098029 already covered 431575 trie nodes 115818808 full decodes 151071440 individual 1121308 failed classes 0 dead-end edges 691996
+Verified tail 25691 representatives 251353 already covered 89196 trie nodes 49725317 full decodes 17568746 individual 1136849 failed classes 0 dead-end edges 136562
+Verified tail 61818 representatives 5331523 already covered 1461501 trie nodes 12046324464 full decodes 16157250966 individual 2126448023 failed classes 0 dead-end edges 3200786
+Remaining patterns 22951039
+
+Initial dead-end edges 0
+Incompatible inverse intersections 435464 dead-end edges 3094
+Incompatible inverse intersections 712 dead-end edges 24
+Incompatible inverse intersections 2 dead-end edges 6
+Verified tail 121210 representatives 453681 already covered 217765 trie nodes 471949062 full decodes 547601219 individual 52554875 failed classes 0 dead-end edges 279909
+Incompatible inverse intersections 37788 dead-end edges 350
+Incompatible inverse intersections 74 dead-end edges 4
+Verified tail 171392 representatives 416157 already covered 223793 trie nodes 33650540 full decodes 38819328 individual 259934 failed classes 0 dead-end edges 262552
+Incompatible inverse intersections 28536 dead-end edges 268
+Incompatible inverse intersections 2 dead-end edges 0
+Verified tail 218483 representatives 6172724 already covered 2968526 trie nodes 7034885714 full decodes 8184265371 individual 293753609 failed classes 0 dead-end edges 4362756
+Incompatible inverse intersections 239008 dead-end edges 2126
+Incompatible inverse intersections 3168 dead-end edges 236
+Incompatible inverse intersections 86 dead-end edges 16
+Verified tail 222502 representatives 337269 already covered 223050 trie nodes 76577638 full decodes 87757778 individual 844659 failed classes 0 dead-end edges 199968
+Incompatible inverse intersections 29242 dead-end edges 434
+Incompatible inverse intersections 122 dead-end edges 28
+Incompatible inverse intersections 2 dead-end edges 2
+Remaining patterns 9571888
+
+Initial dead-end edges 0
+Verified tail 958467 representatives 250338 already covered 166490 trie nodes 86752760 full decodes 121001243 individual 816107 failed classes 0 dead-end edges 135295
+Incompatible inverse intersections 20558 dead-end edges 170
+Incompatible inverse intersections 168 dead-end edges 16
+Incompatible inverse intersections 44 dead-end edges 0
+Verified tail 1438583 representatives 3375740 already covered 1950614 trie nodes 9167212954 full decodes 11837601122 individual 217313506 failed classes 0 dead-end edges 2216276
+Incompatible inverse intersections 128820 dead-end edges 2066
+Incompatible inverse intersections 5194 dead-end edges 334
+Incompatible inverse intersections 656 dead-end edges 28
+Verified tail 1470408 representatives 911411 already covered 555309 trie nodes 3998485724 full decodes 4013699610 individual 330808490 failed classes 0 dead-end edges 717290
+Incompatible inverse intersections 129778 dead-end edges 6532
+Incompatible inverse intersections 15122 dead-end edges 1472
+Incompatible inverse intersections 2094 dead-end edges 188
+Verified tail 1974833 representatives 804211 already covered 578856 trie nodes 1493616081 full decodes 1429675908 individual 66827397 failed classes 0 dead-end edges 439648
+Incompatible inverse intersections 61610 dead-end edges 6596
+Incompatible inverse intersections 8620 dead-end edges 1072
+Incompatible inverse intersections 1704 dead-end edges 436
+Remaining patterns 1489409
+
+Proved snapshot edges 1489409
+Unproved patterns with a tail at most 1974833: 0
+
+Proved snapshot edges 1489409
+Incompatible inverse intersections 202 dead-end edges 46
+Incompatible inverse intersections 22 dead-end edges 4
+Incompatible inverse intersections 4 dead-end edges 0
+After intersection pruning 1489131
+Complement roots 98097 nodes 3447638752 orbits 520983457 permutations 39583200975 unresolved 0
+
+Conditional preview edges 1641489
+After intersection pruning 1489139
+Complement roots 98097 nodes 3447638752 orbits 520983457 permutations 39583200975 unresolved 0
+Reference language 2009 patterns 20599 permutations 317 orbits
+Replayed 10000 independent packet paths, maximum 40
+Rotated chord matchings agree at 3,722 exact offsets and 4,652 further upper bounds.
+Replayed 221 protected pairs, all 720 single blocks, and 72 full constructions.
+
+Input attaining 31
+10 9 11 12 13 14 15 16 17 18 0 1 2 3 4 5 6 7 8
+Sorting length and signed one-based window starts
+31 16 3 2 19 -13 -14 -15 12 11 10 9 -16 -17 -18 15 14 13 12 6 9 -3 -4 7 -3 2 1 19 18 17 16 15
+
+SHA-256 of the tables used for this run
+846153dea0580f0c4f3f011a0d67a366e3a0af015542415fd690d4937f0a9799  w4_packet_radius_0.bin
+1a47a62d27d255e36f41b2aa623f5b9384e234a9ea8548a8a4d0c91c59a6026b  w4_packet_radius_1.bin
+705cffc95700e8a59339c49d1e844564f74fbf97debf7f7f200bedecc7ac20dc  w4_packet_radius_2.bin
+a263aa99d134fc50bda67090b0492ecf072c14bd601833b7300bed2725db39dc  w4_packet_radius_3.bin
+f3b332ce08f918810305441bce35bec016c486165b83f43461846802e6d1c62e  w4_packet_radius_4.bin
+edd08b3b1bcf74e7492e2761ce4314f5facab8808c0a59dcbc06315395aa50d6  w4_packet_radius_5.bin
+9c7ccd183df88150c10ca1cab757e074c5f022f99254e6d86081a865aa877a28  w4_packet_radius_6.bin
+6fc2260d5861484dc9ca30eaddcdf721d71b78928cc5c2b6e82525210fee8135  w4_nineteen_cost_0.bin
+ff485ad07689dc06a93f8b6ddda00be419f6562bb120f8e02e79bca623fa51af  w4_nineteen_back_0.bin
+dcdb57245dd9f4b437672fa8fbff40d3a8704080d4022e974a8864569a613add  w4_nineteen_tape_0.bin
+a6c79cb972848fd4928b8d5d9b9690335c3f70466fc1e005d8642e2525d2d4bf  w4_nineteen_cost_1.bin
+90c5f5839844f767ef79d844998006c8a42989c71a75909dc097d0cf5cd12ab3  w4_nineteen_back_1.bin
+159cb74579997f08f314478e55d659ee85b30d0afaaf0675fdb16031b5e7e5e9  w4_nineteen_tape_1.bin
+7d338333c5b9fa77af109b914d2e4020a126b1e63155ba2a1846ef41b29bcc01  w4_nineteen_cost_2.bin
+6590dab9abc4127af78dd74aff7b98e41809fdaebcfbe416870bd7a1a49bff81  w4_nineteen_back_2.bin
+07f586324cc59e7824cd959b2a17d73b2f851e4708101ac508600282e6fa6a4f  w4_nineteen_tape_2.bin
+68dc6e5e20a678222210dd4b0fb9fd0c6752996b7d8ecfaed50a0c96d2e7bf04  w4_nineteen_cost_3.bin
+ebeeae4e2b36fa158b6e7b9424bba0f017ecb179aa6fa8776c787deffa7e7522  w4_nineteen_back_3.bin
+da5f09f21e74b2cb38b7e6e5ac34257e27f3e0ca9eb62d6253cbc0f0b893b2d9  w4_nineteen_tape_3.bin
+346190c6818c37681814152302db906113325d1cc7b3d2f7c71f1f0a1885a82a  w4_nineteen_cost_4.bin
+41748645ade8bcf1232be3c6e91fbfa19365c5e4279249aeaae763deec91c401  w4_nineteen_back_4.bin
+ba4128b11499cb20ef07e6d0405adc980370543515ada956abda42d3963fa0cf  w4_nineteen_tape_4.bin
+8f489655ba0f2af3669da589a9a5d6d03810e9bf48ee94e4707df19de1da8662  w4_nineteen_cost_5.bin
+2b61353234f9da782043f224c9c1905844a11846985d39f11773814f92d08080  w4_nineteen_back_5.bin
+ee6a639d0f0dfa23a669dd2e487eaa6308a592c9190a6e2f67b573b6cae8b5de  w4_nineteen_tape_5.bin
+e5319ad8e77fd22bcfe21678d58de59e309be97b645ddfd21e736389674ec942  w4_nineteen_cost_6.bin
+dd3c48d1feca0c4854a88ba2c35040eab675c6f7330cb7078a5aab9f98638bac  w4_nineteen_back_6.bin
+9803d4b465ee6c046b91659f796c29598a941b912d9c6b5e722909875f20f353  w4_nineteen_tape_6.bin
+54a74c1304eec7f486b52cd05354fab6e67b0d6d1923139a4043e2bb9f368aba  w4_nineteen_proved_31_1055.bin
+a3148c1b6845178f73d14af9f3bd94361042fc90230c17b033c974ea4b105412  w4_nineteen_proved_31_12951.bin
+5bec838d86b7d4ea6b39074d00922d479dc8e285f7905f0d393cf8d1b69a5736  w4_nineteen_proved_31_61818.bin
+5e516e845642bad4f9ab44cb40a6630f3c98f42f83c1da5e56d760a83e01fa63  w4_nineteen_proved_31_222502.bin
+7f935705591f4ca4858acb78f346acdc596b0edee6f2ee8b0e7dbaa736bda210  w4_nineteen_proved_31_1974833.bin

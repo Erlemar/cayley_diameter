@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "status": "exhausted",
+  "source": [
+    2,
+    1,
+    0,
+    3,
+    4,
+    7,
+    9,
+    5,
+    6,
+    8
+  ],
+  "code": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    2,
+    3,
+    0,
+    0,
+    0
+  ],
+  "E": 8,
+  "cap": 4,
+  "graph": "nonwrapping consecutive four-cell rotations, both directions",
+  "left_ball_size": 166,
+  "right_ball_size": 166,
+  "left_layers": [
+    1,
+    14,
+    151
+  ],
+  "right_layers": [
+    1,
+    14,
+    151
+  ],
+  "intersection_size": 0,
+  "left_sha256": "9db6a1a632ea7de5c159d6098f36e2998c496b44f5ff5465714d68ff047f52ac",
+  "right_sha256": "419063486032ae6c266a63b6d2bfc22ad1b92a9e5fbe2226a49f5c9d58f20d28",
+  "scope": "rejects the proposed four-move local seven-core closure only; no diameter refutation"
+}

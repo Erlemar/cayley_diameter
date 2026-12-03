@@ -1,0 +1,6697 @@
+{
+  "complete": true,
+  "checked": 742,
+  "checks": [
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 3,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 4,
+      "waste": 2,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 5,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 4,
+      "waste": 2,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 5,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 6,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 5,
+      "waste": 2,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 6,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 7,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 6,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 7,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 7,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 4,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 5,
+      "waste": 4,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 6,
+      "waste": 4,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 5,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 6,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 7,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 6,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 7,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 8,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 7,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 8,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 8,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 6,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 5,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 6,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 7,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 6,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 7,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 7,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 6,
+      "waste": 4,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 7,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 8,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 7,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 8,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 8,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 7,
+      "moves": 19,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 7,
+      "waste": 2,
+      "wrapped_moves": 0,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 8,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 19,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 19,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 20,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 8,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 9,
+      "waste": 4,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 19,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 19,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 20,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 19,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 20,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 8,
+      "moves": 21,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 15,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 19,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 19,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 20,
+      "waste": 2,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 19,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 20,
+      "waste": 2,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 21,
+      "waste": 2,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 20,
+      "waste": 2,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 21,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 22,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 10,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 13,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 14,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 17,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 19,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 19,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 20,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 19,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 20,
+      "waste": 4,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 21,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 20,
+      "waste": 4,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 21,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 22,
+      "waste": 4,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 21,
+      "waste": 4,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 22,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "one_core",
+      "n": 9,
+      "moves": 23,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 4,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "many_cores",
+      "n": 7,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "many_cores",
+      "n": 7,
+      "moves": 15,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 7,
+      "waste": 4,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 23,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "many_cores",
+      "n": 7,
+      "moves": 9,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 21,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 22,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "many_cores",
+      "n": 7,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 16,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 18,
+      "waste": 2,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "many_cores",
+      "n": 7,
+      "moves": 18,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 16,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 13,
+      "waste": 2,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "many_cores",
+      "n": 7,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 12,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 14,
+      "waste": 2,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 10,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 17,
+      "waste": 2,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "many_cores",
+      "n": 6,
+      "moves": 7,
+      "waste": 4,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 4
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 11,
+      "waste": 2,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 3
+    },
+    {
+      "kind": "many_cores",
+      "n": 8,
+      "moves": 12,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "many_cores",
+      "n": 7,
+      "moves": 11,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 44,
+      "waste": 4,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 39
+    },
+    {
+      "kind": "many_cores",
+      "n": 10,
+      "moves": 21,
+      "waste": 8,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 35,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "many_cores",
+      "n": 11,
+      "moves": 23,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "many_cores",
+      "n": 11,
+      "moves": 10,
+      "waste": 6,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "many_cores",
+      "n": 11,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "many_cores",
+      "n": 10,
+      "moves": 23,
+      "waste": 8,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "many_cores",
+      "n": 15,
+      "moves": 28,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 22
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 22,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 30,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 28
+    },
+    {
+      "kind": "many_cores",
+      "n": 11,
+      "moves": 30,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 26
+    },
+    {
+      "kind": "many_cores",
+      "n": 10,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "many_cores",
+      "n": 12,
+      "moves": 23,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 31,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 28,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 25
+    },
+    {
+      "kind": "many_cores",
+      "n": 10,
+      "moves": 29,
+      "waste": 6,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 26
+    },
+    {
+      "kind": "many_cores",
+      "n": 11,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "many_cores",
+      "n": 11,
+      "moves": 31,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "many_cores",
+      "n": 12,
+      "moves": 33,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "many_cores",
+      "n": 12,
+      "moves": 30,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 26
+    },
+    {
+      "kind": "many_cores",
+      "n": 9,
+      "moves": 30,
+      "waste": 6,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 26
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 31,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 28
+    },
+    {
+      "kind": "many_cores",
+      "n": 10,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 25,
+      "waste": 8,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 23
+    },
+    {
+      "kind": "many_cores",
+      "n": 12,
+      "moves": 31,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 27
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 26,
+      "waste": 4,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 25
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "many_cores",
+      "n": 10,
+      "moves": 24,
+      "waste": 4,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "many_cores",
+      "n": 12,
+      "moves": 26,
+      "waste": 4,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 24
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 26,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 23
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 35,
+      "waste": 4,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 34
+    },
+    {
+      "kind": "many_cores",
+      "n": 12,
+      "moves": 33,
+      "waste": 8,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 30
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 23,
+      "waste": 4,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 23,
+      "waste": 4,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "many_cores",
+      "n": 20,
+      "moves": 36,
+      "waste": 8,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 33
+    },
+    {
+      "kind": "many_cores",
+      "n": 15,
+      "moves": 37,
+      "waste": 10,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 35
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 39,
+      "waste": 10,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 33
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 29,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 28
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 30,
+      "waste": 12,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 25
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 49,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 44
+    },
+    {
+      "kind": "many_cores",
+      "n": 15,
+      "moves": 39,
+      "waste": 8,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 37
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 38,
+      "waste": 8,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 36
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 30,
+      "waste": 8,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 53,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 50
+    },
+    {
+      "kind": "many_cores",
+      "n": 17,
+      "moves": 38,
+      "waste": 8,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 32
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 43,
+      "waste": 12,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 39
+    },
+    {
+      "kind": "many_cores",
+      "n": 19,
+      "moves": 50,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 49
+    },
+    {
+      "kind": "many_cores",
+      "n": 17,
+      "moves": 39,
+      "waste": 10,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 36
+    },
+    {
+      "kind": "many_cores",
+      "n": 17,
+      "moves": 43,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 42
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 31,
+      "waste": 8,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 35,
+      "waste": 8,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 31
+    },
+    {
+      "kind": "many_cores",
+      "n": 15,
+      "moves": 38,
+      "waste": 12,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 37
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 40,
+      "waste": 8,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 34
+    },
+    {
+      "kind": "many_cores",
+      "n": 17,
+      "moves": 50,
+      "waste": 10,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 44
+    },
+    {
+      "kind": "many_cores",
+      "n": 19,
+      "moves": 46,
+      "waste": 10,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 43
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 40,
+      "waste": 10,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 37
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 46,
+      "waste": 10,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 42
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 45,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 40
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 57,
+      "waste": 10,
+      "wrapped_moves": 14,
+      "minimum_range": false,
+      "normalization_moves": 50
+    },
+    {
+      "kind": "many_cores",
+      "n": 15,
+      "moves": 35,
+      "waste": 8,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 34
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 32,
+      "waste": 10,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 30
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 32,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 31
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 37,
+      "waste": 10,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 34
+    },
+    {
+      "kind": "many_cores",
+      "n": 14,
+      "moves": 50,
+      "waste": 8,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 46
+    },
+    {
+      "kind": "many_cores",
+      "n": 13,
+      "moves": 28,
+      "waste": 10,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 26
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 31,
+      "waste": 12,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 31
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 49,
+      "waste": 8,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 46
+    },
+    {
+      "kind": "many_cores",
+      "n": 15,
+      "moves": 40,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 36
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 43,
+      "waste": 10,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 39
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 43,
+      "waste": 12,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 36
+    },
+    {
+      "kind": "many_cores",
+      "n": 23,
+      "moves": 73,
+      "waste": 10,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 70
+    },
+    {
+      "kind": "many_cores",
+      "n": 17,
+      "moves": 44,
+      "waste": 8,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 42
+    },
+    {
+      "kind": "many_cores",
+      "n": 19,
+      "moves": 58,
+      "waste": 10,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 54
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 50,
+      "waste": 12,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 45
+    },
+    {
+      "kind": "many_cores",
+      "n": 19,
+      "moves": 49,
+      "waste": 14,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 44
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 58,
+      "waste": 12,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 56
+    },
+    {
+      "kind": "many_cores",
+      "n": 19,
+      "moves": 55,
+      "waste": 14,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 51
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 49,
+      "waste": 10,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 45
+    },
+    {
+      "kind": "many_cores",
+      "n": 20,
+      "moves": 62,
+      "waste": 10,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 55
+    },
+    {
+      "kind": "many_cores",
+      "n": 19,
+      "moves": 63,
+      "waste": 12,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 54
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 61,
+      "waste": 14,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 54
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 57,
+      "waste": 12,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 53
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 50,
+      "waste": 12,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 48
+    },
+    {
+      "kind": "many_cores",
+      "n": 20,
+      "moves": 63,
+      "waste": 8,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 55
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 58,
+      "waste": 14,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 54
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 40,
+      "waste": 8,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 36
+    },
+    {
+      "kind": "many_cores",
+      "n": 23,
+      "moves": 58,
+      "waste": 12,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 57
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 46,
+      "waste": 10,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 44
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 72,
+      "waste": 14,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 72
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 57,
+      "waste": 14,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 47
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 46,
+      "waste": 14,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 37
+    },
+    {
+      "kind": "many_cores",
+      "n": 25,
+      "moves": 71,
+      "waste": 12,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 66
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 61,
+      "waste": 10,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 59
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 50,
+      "waste": 10,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 48
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 53,
+      "waste": 12,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 48
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 50,
+      "waste": 12,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 47
+    },
+    {
+      "kind": "many_cores",
+      "n": 24,
+      "moves": 70,
+      "waste": 12,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 64
+    },
+    {
+      "kind": "many_cores",
+      "n": 20,
+      "moves": 40,
+      "waste": 12,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 34
+    },
+    {
+      "kind": "many_cores",
+      "n": 18,
+      "moves": 59,
+      "waste": 14,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 56
+    },
+    {
+      "kind": "many_cores",
+      "n": 23,
+      "moves": 56,
+      "waste": 10,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 52
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 60,
+      "waste": 14,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 54
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 69,
+      "waste": 12,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 66
+    },
+    {
+      "kind": "many_cores",
+      "n": 16,
+      "moves": 70,
+      "waste": 16,
+      "wrapped_moves": 14,
+      "minimum_range": false,
+      "normalization_moves": 63
+    },
+    {
+      "kind": "many_cores",
+      "n": 19,
+      "moves": 53,
+      "waste": 12,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 49
+    },
+    {
+      "kind": "many_cores",
+      "n": 24,
+      "moves": 71,
+      "waste": 16,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 68
+    },
+    {
+      "kind": "many_cores",
+      "n": 26,
+      "moves": 65,
+      "waste": 16,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 63
+    },
+    {
+      "kind": "many_cores",
+      "n": 25,
+      "moves": 52,
+      "waste": 14,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 50
+    },
+    {
+      "kind": "many_cores",
+      "n": 26,
+      "moves": 50,
+      "waste": 16,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 46
+    },
+    {
+      "kind": "many_cores",
+      "n": 24,
+      "moves": 70,
+      "waste": 14,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 67
+    },
+    {
+      "kind": "many_cores",
+      "n": 25,
+      "moves": 65,
+      "waste": 12,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 62
+    },
+    {
+      "kind": "many_cores",
+      "n": 29,
+      "moves": 72,
+      "waste": 14,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 66
+    },
+    {
+      "kind": "many_cores",
+      "n": 29,
+      "moves": 84,
+      "waste": 18,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 93,
+      "waste": 20,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 83
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 73,
+      "waste": 12,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 69
+    },
+    {
+      "kind": "many_cores",
+      "n": 29,
+      "moves": 49,
+      "waste": 14,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 46
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 63,
+      "waste": 16,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 59
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 68,
+      "waste": 16,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 64
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 73,
+      "waste": 18,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 70
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 79,
+      "waste": 14,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 74
+    },
+    {
+      "kind": "many_cores",
+      "n": 24,
+      "moves": 73,
+      "waste": 14,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 67
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 74,
+      "waste": 14,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 71
+    },
+    {
+      "kind": "many_cores",
+      "n": 32,
+      "moves": 75,
+      "waste": 14,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 72
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 80,
+      "waste": 16,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "many_cores",
+      "n": 24,
+      "moves": 57,
+      "waste": 20,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 55
+    },
+    {
+      "kind": "many_cores",
+      "n": 26,
+      "moves": 87,
+      "waste": 16,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 79
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 63,
+      "waste": 14,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 60
+    },
+    {
+      "kind": "many_cores",
+      "n": 26,
+      "moves": 77,
+      "waste": 12,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 70
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 84,
+      "waste": 16,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "many_cores",
+      "n": 23,
+      "moves": 59,
+      "waste": 14,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 58
+    },
+    {
+      "kind": "many_cores",
+      "n": 23,
+      "moves": 83,
+      "waste": 14,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 74
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 90,
+      "waste": 16,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 81
+    },
+    {
+      "kind": "many_cores",
+      "n": 26,
+      "moves": 51,
+      "waste": 14,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 51
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 68,
+      "waste": 14,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 67
+    },
+    {
+      "kind": "many_cores",
+      "n": 26,
+      "moves": 73,
+      "waste": 12,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 67
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 68,
+      "waste": 14,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 65
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 77,
+      "waste": 16,
+      "wrapped_moves": 13,
+      "minimum_range": false,
+      "normalization_moves": 70
+    },
+    {
+      "kind": "many_cores",
+      "n": 21,
+      "moves": 75,
+      "waste": 12,
+      "wrapped_moves": 14,
+      "minimum_range": false,
+      "normalization_moves": 71
+    },
+    {
+      "kind": "many_cores",
+      "n": 23,
+      "moves": 54,
+      "waste": 12,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 51
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 77,
+      "waste": 16,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 69
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 75,
+      "waste": 20,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 71
+    },
+    {
+      "kind": "many_cores",
+      "n": 25,
+      "moves": 88,
+      "waste": 18,
+      "wrapped_moves": 13,
+      "minimum_range": false,
+      "normalization_moves": 78
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 61,
+      "waste": 18,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 57
+    },
+    {
+      "kind": "many_cores",
+      "n": 24,
+      "moves": 78,
+      "waste": 18,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 72
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 84,
+      "waste": 20,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 78
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 80,
+      "waste": 16,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 67
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 99,
+      "waste": 16,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 90
+    },
+    {
+      "kind": "many_cores",
+      "n": 33,
+      "moves": 84,
+      "waste": 14,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 80
+    },
+    {
+      "kind": "many_cores",
+      "n": 29,
+      "moves": 76,
+      "waste": 18,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 72
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 88,
+      "waste": 22,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 84
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 92,
+      "waste": 20,
+      "wrapped_moves": 13,
+      "minimum_range": false,
+      "normalization_moves": 88
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 78,
+      "waste": 18,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 71
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 81,
+      "waste": 18,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 75
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 88,
+      "waste": 20,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 84
+    },
+    {
+      "kind": "many_cores",
+      "n": 29,
+      "moves": 99,
+      "waste": 18,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 93
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 83,
+      "waste": 20,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 74
+    },
+    {
+      "kind": "many_cores",
+      "n": 26,
+      "moves": 62,
+      "waste": 18,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 58
+    },
+    {
+      "kind": "many_cores",
+      "n": 33,
+      "moves": 71,
+      "waste": 18,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 63
+    },
+    {
+      "kind": "many_cores",
+      "n": 22,
+      "moves": 57,
+      "waste": 16,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 53
+    },
+    {
+      "kind": "many_cores",
+      "n": 33,
+      "moves": 89,
+      "waste": 18,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 83
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 89,
+      "waste": 18,
+      "wrapped_moves": 13,
+      "minimum_range": false,
+      "normalization_moves": 83
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 89,
+      "waste": 16,
+      "wrapped_moves": 13,
+      "minimum_range": false,
+      "normalization_moves": 84
+    },
+    {
+      "kind": "many_cores",
+      "n": 28,
+      "moves": 84,
+      "waste": 18,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 76
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 79,
+      "waste": 14,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 76
+    },
+    {
+      "kind": "many_cores",
+      "n": 32,
+      "moves": 79,
+      "waste": 18,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 73
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 93,
+      "waste": 16,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 83
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 58,
+      "waste": 16,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 55
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 94,
+      "waste": 20,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 84
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 76,
+      "waste": 18,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 71
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 80,
+      "waste": 20,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 79
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 70,
+      "waste": 16,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 61
+    },
+    {
+      "kind": "many_cores",
+      "n": 29,
+      "moves": 94,
+      "waste": 20,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 89
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 90,
+      "waste": 18,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 79
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 99,
+      "waste": 18,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 94
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 60,
+      "waste": 18,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 57
+    },
+    {
+      "kind": "many_cores",
+      "n": 36,
+      "moves": 90,
+      "waste": 22,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 84
+    },
+    {
+      "kind": "many_cores",
+      "n": 36,
+      "moves": 90,
+      "waste": 20,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 88
+    },
+    {
+      "kind": "many_cores",
+      "n": 30,
+      "moves": 103,
+      "waste": 24,
+      "wrapped_moves": 15,
+      "minimum_range": false,
+      "normalization_moves": 94
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 105,
+      "waste": 16,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 93
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 93,
+      "waste": 26,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 79
+    },
+    {
+      "kind": "many_cores",
+      "n": 29,
+      "moves": 89,
+      "waste": 24,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 85
+    },
+    {
+      "kind": "many_cores",
+      "n": 32,
+      "moves": 79,
+      "waste": 18,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "many_cores",
+      "n": 41,
+      "moves": 98,
+      "waste": 24,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 97
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 113,
+      "waste": 20,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 105
+    },
+    {
+      "kind": "many_cores",
+      "n": 33,
+      "moves": 114,
+      "waste": 22,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 104
+    },
+    {
+      "kind": "many_cores",
+      "n": 36,
+      "moves": 109,
+      "waste": 24,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 100
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 103,
+      "waste": 22,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 96
+    },
+    {
+      "kind": "many_cores",
+      "n": 33,
+      "moves": 85,
+      "waste": 18,
+      "wrapped_moves": 13,
+      "minimum_range": false,
+      "normalization_moves": 84
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 78,
+      "waste": 24,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 75
+    },
+    {
+      "kind": "many_cores",
+      "n": 37,
+      "moves": 106,
+      "waste": 20,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 99
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 93,
+      "waste": 24,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 91
+    },
+    {
+      "kind": "many_cores",
+      "n": 38,
+      "moves": 124,
+      "waste": 20,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 119
+    },
+    {
+      "kind": "many_cores",
+      "n": 27,
+      "moves": 75,
+      "waste": 18,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 74
+    },
+    {
+      "kind": "many_cores",
+      "n": 37,
+      "moves": 82,
+      "waste": 18,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "many_cores",
+      "n": 33,
+      "moves": 104,
+      "waste": 24,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 98
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 118,
+      "waste": 18,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 103
+    },
+    {
+      "kind": "many_cores",
+      "n": 37,
+      "moves": 96,
+      "waste": 18,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 96
+    },
+    {
+      "kind": "many_cores",
+      "n": 38,
+      "moves": 115,
+      "waste": 18,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 112
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 114,
+      "waste": 24,
+      "wrapped_moves": 13,
+      "minimum_range": false,
+      "normalization_moves": 104
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 109,
+      "waste": 22,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 101
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 87,
+      "waste": 22,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 83
+    },
+    {
+      "kind": "many_cores",
+      "n": 39,
+      "moves": 93,
+      "waste": 22,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 88
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 87,
+      "waste": 22,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 86
+    },
+    {
+      "kind": "many_cores",
+      "n": 39,
+      "moves": 116,
+      "waste": 24,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 112
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 107,
+      "waste": 18,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 96
+    },
+    {
+      "kind": "many_cores",
+      "n": 37,
+      "moves": 115,
+      "waste": 28,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 111
+    },
+    {
+      "kind": "many_cores",
+      "n": 36,
+      "moves": 78,
+      "waste": 20,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 73
+    },
+    {
+      "kind": "many_cores",
+      "n": 31,
+      "moves": 108,
+      "waste": 22,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 101
+    },
+    {
+      "kind": "many_cores",
+      "n": 34,
+      "moves": 87,
+      "waste": 24,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 86
+    },
+    {
+      "kind": "many_cores",
+      "n": 36,
+      "moves": 107,
+      "waste": 18,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 96
+    },
+    {
+      "kind": "many_cores",
+      "n": 40,
+      "moves": 94,
+      "waste": 24,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 90
+    },
+    {
+      "kind": "many_cores",
+      "n": 40,
+      "moves": 112,
+      "waste": 26,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 100
+    },
+    {
+      "kind": "many_cores",
+      "n": 43,
+      "moves": 111,
+      "waste": 24,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 103
+    },
+    {
+      "kind": "many_cores",
+      "n": 36,
+      "moves": 111,
+      "waste": 22,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 100
+    },
+    {
+      "kind": "many_cores",
+      "n": 38,
+      "moves": 89,
+      "waste": 26,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 79
+    },
+    {
+      "kind": "many_cores",
+      "n": 38,
+      "moves": 128,
+      "waste": 20,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 117
+    },
+    {
+      "kind": "many_cores",
+      "n": 41,
+      "moves": 120,
+      "waste": 20,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 111
+    },
+    {
+      "kind": "many_cores",
+      "n": 40,
+      "moves": 100,
+      "waste": 24,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 93
+    },
+    {
+      "kind": "many_cores",
+      "n": 33,
+      "moves": 107,
+      "waste": 26,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 99
+    },
+    {
+      "kind": "many_cores",
+      "n": 42,
+      "moves": 129,
+      "waste": 24,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 119
+    },
+    {
+      "kind": "many_cores",
+      "n": 42,
+      "moves": 137,
+      "waste": 24,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 130
+    },
+    {
+      "kind": "many_cores",
+      "n": 39,
+      "moves": 126,
+      "waste": 24,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 122
+    },
+    {
+      "kind": "many_cores",
+      "n": 42,
+      "moves": 104,
+      "waste": 24,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 98
+    },
+    {
+      "kind": "many_cores",
+      "n": 37,
+      "moves": 105,
+      "waste": 24,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 100
+    },
+    {
+      "kind": "many_cores",
+      "n": 41,
+      "moves": 82,
+      "waste": 22,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 80
+    },
+    {
+      "kind": "many_cores",
+      "n": 40,
+      "moves": 107,
+      "waste": 22,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 103
+    },
+    {
+      "kind": "many_cores",
+      "n": 39,
+      "moves": 101,
+      "waste": 22,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 94
+    },
+    {
+      "kind": "many_cores",
+      "n": 42,
+      "moves": 115,
+      "waste": 22,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 111
+    },
+    {
+      "kind": "many_cores",
+      "n": 42,
+      "moves": 106,
+      "waste": 26,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 99
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 114,
+      "waste": 24,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 109
+    },
+    {
+      "kind": "many_cores",
+      "n": 35,
+      "moves": 128,
+      "waste": 22,
+      "wrapped_moves": 12,
+      "minimum_range": false,
+      "normalization_moves": 115
+    },
+    {
+      "kind": "many_cores",
+      "n": 43,
+      "moves": 111,
+      "waste": 26,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 107
+    },
+    {
+      "kind": "many_cores",
+      "n": 41,
+      "moves": 116,
+      "waste": 24,
+      "wrapped_moves": 11,
+      "minimum_range": false,
+      "normalization_moves": 111
+    },
+    {
+      "kind": "many_cores",
+      "n": 39,
+      "moves": 83,
+      "waste": 24,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 80
+    },
+    {
+      "kind": "many_cores",
+      "n": 43,
+      "moves": 106,
+      "waste": 24,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 100
+    },
+    {
+      "kind": "many_cores",
+      "n": 43,
+      "moves": 118,
+      "waste": 28,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 113
+    },
+    {
+      "kind": "many_cores",
+      "n": 38,
+      "moves": 91,
+      "waste": 24,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 84
+    },
+    {
+      "kind": "many_cores",
+      "n": 47,
+      "moves": 138,
+      "waste": 22,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 130
+    },
+    {
+      "kind": "many_cores",
+      "n": 39,
+      "moves": 109,
+      "waste": 26,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 98
+    },
+    {
+      "kind": "many_cores",
+      "n": 41,
+      "moves": 92,
+      "waste": 20,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 89
+    },
+    {
+      "kind": "many_cores",
+      "n": 43,
+      "moves": 111,
+      "waste": 24,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 106
+    },
+    {
+      "kind": "many_cores",
+      "n": 36,
+      "moves": 110,
+      "waste": 26,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 104
+    },
+    {
+      "kind": "many_cores",
+      "n": 41,
+      "moves": 111,
+      "waste": 20,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 104
+    },
+    {
+      "kind": "many_cores",
+      "n": 40,
+      "moves": 98,
+      "waste": 24,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 94
+    },
+    {
+      "kind": "many_cores",
+      "n": 45,
+      "moves": 106,
+      "waste": 24,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 98
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 6,
+      "waste": 6,
+      "wrapped_moves": 2,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 9,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 9
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 6,
+      "waste": 6,
+      "wrapped_moves": 1,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 13,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 22,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 12,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 12,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 10,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 21,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 14,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 23,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 10,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 11,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 13,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 11,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 15,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 18,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 24,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 11,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 7
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 15,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 6
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 15,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 22,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 14,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 10,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 12,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 12,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 10,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 22,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 27,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 15,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 13,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 13,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 22,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 11,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 12,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 13
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 21,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 23,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 22,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 18,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 10
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 27,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 22,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": false,
+      "normalization_moves": 21
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 23,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 21
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 14,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 13,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 15,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 12
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 15,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 14,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 18,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": false,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 23,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 31,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 27
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 16,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 11
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 27,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 21
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 16
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 17,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 15
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 34,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 31
+    },
+    {
+      "kind": "motif",
+      "n": 9,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": false,
+      "normalization_moves": 18
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "motif",
+      "n": 12,
+      "moves": 29,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": false,
+      "normalization_moves": 25
+    },
+    {
+      "kind": "motif",
+      "n": 15,
+      "moves": 26,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": false,
+      "normalization_moves": 26
+    },
+    {
+      "kind": "motif",
+      "n": 6,
+      "moves": 18,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "motif",
+      "n": 8,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": false,
+      "normalization_moves": 19
+    },
+    {
+      "kind": "motif",
+      "n": 7,
+      "moves": 19,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": false,
+      "normalization_moves": 17
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 7,
+      "moves": 5,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 7,
+      "moves": 5,
+      "waste": 6,
+      "wrapped_moves": 0,
+      "minimum_range": true,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 10,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 8,
+      "moves": 5,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 8,
+      "moves": 5,
+      "waste": 6,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 11,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 0,
+      "minimum_range": true,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 9,
+      "moves": 5,
+      "waste": 6,
+      "wrapped_moves": 1,
+      "minimum_range": true,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 9,
+      "moves": 5,
+      "waste": 6,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 5
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 12,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 10,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 0,
+      "minimum_range": true,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 13,
+      "moves": 14,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 16,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 11,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 0,
+      "minimum_range": true,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 14,
+      "moves": 14,
+      "waste": 6,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 17,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 12,
+      "moves": 8,
+      "waste": 6,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 8
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 15,
+      "moves": 14,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 14
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 18,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 16,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 19,
+      "moves": 29,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 22,
+      "moves": 38,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 38
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 17,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 20,
+      "moves": 29,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 23,
+      "moves": 38,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 38
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 18,
+      "moves": 20,
+      "waste": 6,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 20
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 21,
+      "moves": 29,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 29
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 24,
+      "moves": 38,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": true,
+      "normalization_moves": 38
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 22,
+      "moves": 38,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 38
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 25,
+      "moves": 50,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": true,
+      "normalization_moves": 50
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 28,
+      "moves": 62,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": true,
+      "normalization_moves": 62
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 23,
+      "moves": 38,
+      "waste": 6,
+      "wrapped_moves": 1,
+      "minimum_range": true,
+      "normalization_moves": 38
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 26,
+      "moves": 50,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 50
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 29,
+      "moves": 62,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 62
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 24,
+      "moves": 38,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 38
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 27,
+      "moves": 50,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 50
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 30,
+      "moves": 62,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": true,
+      "normalization_moves": 62
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 28,
+      "moves": 62,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 62
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 31,
+      "moves": 77,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": true,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 34,
+      "moves": 92,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": true,
+      "normalization_moves": 92
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 29,
+      "moves": 62,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 62
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 32,
+      "moves": 77,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": true,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 35,
+      "moves": 92,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 92
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 30,
+      "moves": 62,
+      "waste": 6,
+      "wrapped_moves": 6,
+      "minimum_range": true,
+      "normalization_moves": 62
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 33,
+      "moves": 77,
+      "waste": 6,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 77
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 36,
+      "moves": 92,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": true,
+      "normalization_moves": 92
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 34,
+      "moves": 92,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": true,
+      "normalization_moves": 92
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 37,
+      "moves": 110,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": true,
+      "normalization_moves": 110
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 40,
+      "moves": 128,
+      "waste": 6,
+      "wrapped_moves": 11,
+      "minimum_range": true,
+      "normalization_moves": 128
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 35,
+      "moves": 92,
+      "waste": 6,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 92
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 38,
+      "moves": 110,
+      "waste": 6,
+      "wrapped_moves": 8,
+      "minimum_range": true,
+      "normalization_moves": 110
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 41,
+      "moves": 128,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": true,
+      "normalization_moves": 128
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 36,
+      "moves": 92,
+      "waste": 6,
+      "wrapped_moves": 7,
+      "minimum_range": true,
+      "normalization_moves": 92
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 39,
+      "moves": 110,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": true,
+      "normalization_moves": 110
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 42,
+      "moves": 128,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": true,
+      "normalization_moves": 128
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 40,
+      "moves": 128,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": true,
+      "normalization_moves": 128
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 43,
+      "moves": 149,
+      "waste": 6,
+      "wrapped_moves": 12,
+      "minimum_range": true,
+      "normalization_moves": 149
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 46,
+      "moves": 170,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": true,
+      "normalization_moves": 170
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 41,
+      "moves": 128,
+      "waste": 6,
+      "wrapped_moves": 10,
+      "minimum_range": true,
+      "normalization_moves": 128
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 44,
+      "moves": 149,
+      "waste": 6,
+      "wrapped_moves": 13,
+      "minimum_range": true,
+      "normalization_moves": 149
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 47,
+      "moves": 170,
+      "waste": 6,
+      "wrapped_moves": 12,
+      "minimum_range": true,
+      "normalization_moves": 170
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 42,
+      "moves": 128,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": true,
+      "normalization_moves": 128
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 45,
+      "moves": 149,
+      "waste": 6,
+      "wrapped_moves": 9,
+      "minimum_range": true,
+      "normalization_moves": 149
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 48,
+      "moves": 170,
+      "waste": 6,
+      "wrapped_moves": 11,
+      "minimum_range": true,
+      "normalization_moves": 170
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 46,
+      "moves": 170,
+      "waste": 6,
+      "wrapped_moves": 13,
+      "minimum_range": true,
+      "normalization_moves": 170
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 49,
+      "moves": 194,
+      "waste": 6,
+      "wrapped_moves": 11,
+      "minimum_range": true,
+      "normalization_moves": 194
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 52,
+      "moves": 218,
+      "waste": 6,
+      "wrapped_moves": 15,
+      "minimum_range": true,
+      "normalization_moves": 218
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 47,
+      "moves": 170,
+      "waste": 6,
+      "wrapped_moves": 14,
+      "minimum_range": true,
+      "normalization_moves": 170
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 50,
+      "moves": 194,
+      "waste": 6,
+      "wrapped_moves": 11,
+      "minimum_range": true,
+      "normalization_moves": 194
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 53,
+      "moves": 218,
+      "waste": 6,
+      "wrapped_moves": 12,
+      "minimum_range": true,
+      "normalization_moves": 218
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 48,
+      "moves": 170,
+      "waste": 6,
+      "wrapped_moves": 15,
+      "minimum_range": true,
+      "normalization_moves": 170
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 51,
+      "moves": 194,
+      "waste": 6,
+      "wrapped_moves": 13,
+      "minimum_range": true,
+      "normalization_moves": 194
+    },
+    {
+      "kind": "minimum_binary",
+      "n": 54,
+      "moves": 218,
+      "waste": 6,
+      "wrapped_moves": 11,
+      "minimum_range": true,
+      "normalization_moves": 218
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 60,
+      "moves": 133,
+      "waste": 16,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 129
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 60,
+      "moves": 130,
+      "waste": 16,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 124
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 60,
+      "moves": 140,
+      "waste": 16,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 129
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 60,
+      "moves": 152,
+      "waste": 22,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 143
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 90,
+      "moves": 190,
+      "waste": 12,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 185
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 90,
+      "moves": 185,
+      "waste": 16,
+      "wrapped_moves": 2,
+      "minimum_range": true,
+      "normalization_moves": 178
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 90,
+      "moves": 212,
+      "waste": 20,
+      "wrapped_moves": 4,
+      "minimum_range": true,
+      "normalization_moves": 203
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 90,
+      "moves": 173,
+      "waste": 22,
+      "wrapped_moves": 5,
+      "minimum_range": true,
+      "normalization_moves": 167
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 120,
+      "moves": 215,
+      "waste": 14,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 210
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 120,
+      "moves": 235,
+      "waste": 22,
+      "wrapped_moves": 1,
+      "minimum_range": true,
+      "normalization_moves": 231
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 120,
+      "moves": 217,
+      "waste": 18,
+      "wrapped_moves": 3,
+      "minimum_range": true,
+      "normalization_moves": 203
+    },
+    {
+      "kind": "long_many_cores",
+      "n": 120,
+      "moves": 250,
+      "waste": 20,
+      "wrapped_moves": 1,
+      "minimum_range": true,
+      "normalization_moves": 244
+    }
+  ],
+  "counts": {
+    "long_many_cores": 12,
+    "many_cores": 280,
+    "minimum_binary": 72,
+    "motif": 90,
+    "one_core": 288
+  },
+  "moves": 30568,
+  "wrapped_moves": 4670,
+  "minimum_sources": 86,
+  "constructor_sha256": "8158abaedfb57de96939c8a782c76e709fbb1b2f819458b234e1957d0750be4d",
+  "verifier_sha256": "4d67b12ae2d5c525a3a3e048b74e0fd0bcdd3e2812a95f9ad59a7bffc83471b8",
+  "scope": "literal checks of the proved conditional core and motif theorems; no all-input closure"
+}

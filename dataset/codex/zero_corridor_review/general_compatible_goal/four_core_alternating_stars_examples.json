@@ -1,0 +1,1510 @@
+[
+  {
+    "source": [
+      0,
+      6,
+      4,
+      8,
+      -2,
+      2,
+      3
+    ],
+    "source_code": [
+      1,
+      5,
+      3,
+      5,
+      0,
+      0,
+      0
+    ],
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 4,
+    "core_start": 0,
+    "events": [],
+    "normalization_moves": 4,
+    "scope": "four-cell mixed core with an actual shared zero packet"
+  },
+  {
+    "source": [
+      0,
+      6,
+      4,
+      8,
+      -2,
+      2,
+      3
+    ],
+    "source_code": [
+      1,
+      5,
+      3,
+      5,
+      0,
+      0,
+      0
+    ],
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 4,
+    "core_start": 0,
+    "events": [],
+    "normalization_moves": 4,
+    "scope": "four-cell mixed core with an actual shared zero packet"
+  },
+  {
+    "source": [
+      2,
+      6,
+      -4,
+      0,
+      1,
+      5,
+      11
+    ],
+    "source_code": [
+      3,
+      5,
+      0,
+      0,
+      0,
+      1,
+      5
+    ],
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 4,
+    "core_start": 5,
+    "events": [],
+    "normalization_moves": 4,
+    "scope": "four-cell mixed core with an actual shared zero packet"
+  },
+  {
+    "source": [
+      2,
+      6,
+      -4,
+      0,
+      1,
+      5,
+      11
+    ],
+    "source_code": [
+      3,
+      5,
+      0,
+      0,
+      0,
+      1,
+      5
+    ],
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 4,
+    "core_start": 5,
+    "events": [],
+    "normalization_moves": 4,
+    "scope": "four-cell mixed core with an actual shared zero packet"
+  },
+  {
+    "source": [
+      -2,
+      9,
+      7,
+      11,
+      -4,
+      -1,
+      1
+    ],
+    "source_code": [
+      1,
+      8,
+      6,
+      8,
+      0,
+      0,
+      0
+    ],
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 9,
+    "waste": 4,
+    "core_start": 0,
+    "events": [],
+    "normalization_moves": 4,
+    "scope": "four-cell mixed core with an actual shared zero packet"
+  },
+  {
+    "source": [
+      -2,
+      9,
+      7,
+      11,
+      -4,
+      -1,
+      1
+    ],
+    "source_code": [
+      1,
+      8,
+      6,
+      8,
+      0,
+      0,
+      0
+    ],
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 9,
+    "waste": 4,
+    "core_start": 0,
+    "events": [],
+    "normalization_moves": 4,
+    "scope": "four-cell mixed core with an actual shared zero packet"
+  },
+  {
+    "source": [
+      -6,
+      7,
+      3,
+      9,
+      -2,
+      11,
+      -1
+    ],
+    "source_code": [
+      0,
+      6,
+      3,
+      6,
+      0,
+      6,
+      0
+    ],
+    "path": [
+      [
+        1,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 9,
+    "waste": 6,
+    "start": 0,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 7,
+    "scope": "seven-cell compatible motif; arbitrary outside heights"
+  },
+  {
+    "source": [
+      1,
+      7,
+      -4,
+      9,
+      -3,
+      -1,
+      12
+    ],
+    "source_code": [
+      3,
+      6,
+      0,
+      6,
+      0,
+      0,
+      6
+    ],
+    "path": [
+      [
+        6,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 9,
+    "waste": 6,
+    "start": 5,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 7,
+    "scope": "seven-cell compatible motif; arbitrary outside heights"
+  },
+  {
+    "source": [
+      -10,
+      5,
+      1,
+      7,
+      -6,
+      9,
+      -5,
+      6,
+      29
+    ],
+    "source_code": [
+      0,
+      6,
+      3,
+      6,
+      0,
+      6,
+      0,
+      3,
+      21
+    ],
+    "path": [
+      [
+        1,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -3,
+      -3,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 17,
+    "waste": 6,
+    "start": 0,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 9,
+    "scope": "seven-cell compatible motif; arbitrary outside heights"
+  },
+  {
+    "source": [
+      -3,
+      5,
+      -8,
+      7,
+      -7,
+      17,
+      18,
+      -5,
+      12
+    ],
+    "source_code": [
+      3,
+      6,
+      0,
+      6,
+      0,
+      12,
+      12,
+      0,
+      6
+    ],
+    "path": [
+      [
+        8,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -3,
+      -3,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 17,
+    "waste": 6,
+    "start": 7,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 9,
+    "scope": "seven-cell compatible motif; arbitrary outside heights"
+  },
+  {
+    "source": [
+      6,
+      1,
+      8,
+      -5,
+      10,
+      -3,
+      12,
+      -1,
+      14,
+      3,
+      16,
+      5,
+      18,
+      7
+    ],
+    "source_code": [
+      6,
+      3,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 17,
+    "waste": 6,
+    "start": 13,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 11,
+    "scope": "alternating maximum insertion over arbitrary incoming-one compatible quotient",
+    "quotient": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "quotient_code": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "quotient_incoming": 1,
+    "identity_child": false,
+    "maximum": 6,
+    "incoming_maximum": 8,
+    "physical_upper": 17,
+    "word_fits_physical_upper": true,
+    "rotation_uses_another_minimum_lift": false
+  },
+  {
+    "source": [
+      0,
+      7,
+      -6,
+      9,
+      -4,
+      11,
+      -2,
+      13,
+      2,
+      15,
+      4,
+      17,
+      6,
+      19
+    ],
+    "source_code": [
+      3,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6
+    ],
+    "path": [
+      [
+        13,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 17,
+    "waste": 6,
+    "start": 12,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 11,
+    "scope": "alternating maximum insertion over arbitrary incoming-one compatible quotient",
+    "quotient": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "quotient_code": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "quotient_incoming": 1,
+    "identity_child": false,
+    "maximum": 6,
+    "incoming_maximum": 8,
+    "physical_upper": 17,
+    "word_fits_physical_upper": true,
+    "rotation_uses_another_minimum_lift": false
+  },
+  {
+    "source": [
+      6,
+      1,
+      8,
+      -5,
+      10,
+      -3,
+      12,
+      -1,
+      14,
+      9,
+      16,
+      3,
+      18,
+      5,
+      20,
+      7,
+      22,
+      11,
+      24,
+      13
+    ],
+    "source_code": [
+      6,
+      3,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      3,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 24,
+    "waste": 6,
+    "start": 19,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 15,
+    "scope": "alternating maximum insertion over arbitrary incoming-one compatible quotient",
+    "quotient": [
+      3,
+      0,
+      1,
+      2,
+      7,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "quotient_code": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "quotient_incoming": 1,
+    "identity_child": false,
+    "maximum": 6,
+    "incoming_maximum": 8,
+    "physical_upper": 34,
+    "word_fits_physical_upper": true,
+    "rotation_uses_another_minimum_lift": false
+  },
+  {
+    "source": [
+      0,
+      7,
+      -6,
+      9,
+      -4,
+      11,
+      -2,
+      13,
+      8,
+      15,
+      2,
+      17,
+      4,
+      19,
+      6,
+      21,
+      10,
+      23,
+      12,
+      25
+    ],
+    "source_code": [
+      3,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      3,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6
+    ],
+    "path": [
+      [
+        19,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -3,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 24,
+    "waste": 6,
+    "start": 18,
+    "local_maximum": 6,
+    "local_lower": 3,
+    "normalization_moves": 15,
+    "scope": "alternating maximum insertion over arbitrary incoming-one compatible quotient",
+    "quotient": [
+      3,
+      0,
+      1,
+      2,
+      7,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "quotient_code": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "quotient_incoming": 1,
+    "identity_child": false,
+    "maximum": 6,
+    "incoming_maximum": 8,
+    "physical_upper": 34,
+    "word_fits_physical_upper": true,
+    "rotation_uses_another_minimum_lift": false
+  }
+]

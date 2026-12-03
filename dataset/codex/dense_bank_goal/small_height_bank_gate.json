@@ -1,0 +1,42 @@
+{
+  "atlas_sha256": "212740c90ae811b34ced9f92e6036a4d762ef0ea9996e8369e43b71c830289aa",
+  "maximum_anchor_minimum_bulk": 9,
+  "checked_anchor_rows": 1020,
+  "pair_minimum_bulk": [
+    [
+      [
+        "AI",
+        1
+      ],
+      9
+    ],
+    [
+      [
+        "BI",
+        2
+      ],
+      9
+    ],
+    [
+      [
+        "CI",
+        1
+      ],
+      6
+    ],
+    [
+      [
+        "II",
+        0
+      ],
+      9
+    ]
+  ],
+  "n18_source_words": 3367,
+  "holes": [],
+  "maximum_selected_minimum_bulk": 9,
+  "bank_size": 5,
+  "largest_support": 17,
+  "physical_period": 18,
+  "scope": "all mixed six-letter source schedules at h9; uses existing bank composition and finisher"
+}

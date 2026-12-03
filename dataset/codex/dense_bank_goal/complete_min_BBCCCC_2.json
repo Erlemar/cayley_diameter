@@ -1,0 +1,28 @@
+{
+  "word": "BBCCCC",
+  "following": 2,
+  "certificate": null,
+  "provenance": {
+    "method": "multi-source/multi-goal uniform affine search",
+    "minimum_bulk": 18,
+    "source_count": 20,
+    "correction_counts": {
+      "-6": 20
+    },
+    "source_table_sha256": "9c4bc74fa87df19a5fa4432f03612576ddcd12b234a1f6160fd0e75ca63a2ed3",
+    "nodes_cap": 50000,
+    "state_cap": 300000,
+    "depth": 160,
+    "typed_transport": true,
+    "score_variant": 1,
+    "minimum_sources_only": true,
+    "native_result": {
+      "status": "node_cap",
+      "nodes": 50000,
+      "states": 83617,
+      "stored_nodes": 83617,
+      "depth_truncated": false
+    }
+  },
+  "scope": "missing bank role; node/state caps are inconclusive"
+}

@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "sources": 300,
+  "source_counts": {
+    "minimum_compatible": 120,
+    "minimum_mixed": 120,
+    "nonminimum": 60
+  },
+  "clipping_checks": 1981,
+  "inversion_subset_edges": 79175,
+  "literal_adjacent_moves": 79175,
+  "wrapped_adjacent_moves": 3436,
+  "cached_binary_factor_substitutions": 111,
+  "literal_four_cycle_moves": 233,
+  "verification": "literal periodic inversion sets, adjacent routes and four-cycle endpoints",
+  "scope": "clipping and conditional word composition; no new universal factor sorter",
+  "digest": "d922290a526ee37481d0f8909f9edc350c0c812ed541390cb9e9d3e8e71dc7bc",
+  "constructor_sha256": "2d6374b7b5afd75fda21cebb6fe3b3cb0ebad5f79b185060eaa81c2523fd0beb"
+}

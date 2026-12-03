@@ -1,0 +1,28 @@
+{
+  "word": "BACCAB",
+  "following": 3,
+  "certificate": null,
+  "provenance": {
+    "method": "multi-source/multi-goal uniform affine search",
+    "minimum_bulk": 18,
+    "source_count": 20,
+    "correction_counts": {
+      "-6": 20
+    },
+    "source_table_sha256": "ba1ff014ae97707d88600af6b8fa171204be5e7311cc7737b9cbb07048d71c48",
+    "nodes_cap": 50000,
+    "state_cap": 300000,
+    "depth": 160,
+    "typed_transport": true,
+    "score_variant": 1,
+    "minimum_sources_only": true,
+    "native_result": {
+      "status": "node_cap",
+      "nodes": 50000,
+      "states": 86354,
+      "stored_nodes": 86354,
+      "depth_truncated": false
+    }
+  },
+  "scope": "missing bank role; node/state caps are inconclusive"
+}

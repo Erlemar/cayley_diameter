@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "verified_minimum_words": 4708,
+  "complete_binary_cyclic_classes_n6_through_n16": 4640,
+  "literal_moves": 31662,
+  "wrapped_moves": 9477,
+  "case_counts": {
+    "incoming_four_perfect_packet": 2726,
+    "incoming_four_height_three_isolated_then_double_zero": 226,
+    "incoming_four_height_three_one_run_then_two_run": 34,
+    "incoming_four_height_three_alternating": 7,
+    "incoming_four_height_three_perfect_run": 66,
+    "incoming_four_height_three_two_run_then_double_zero": 8,
+    "perfect_packet": 1204,
+    "run_four_core": 14,
+    "perfect_run_three": 59,
+    "ordered_pair": 270,
+    "small_p311_boundary": 2,
+    "run_two_one_run_then_two_run": 49,
+    "p311_six_core": 17,
+    "first_r2_core": 1,
+    "perfect_clip_then_height_three_isolated_then_double_zero": 4,
+    "perfect_clip_then_perfect_height_three_run": 6,
+    "height_nine_pair": 15
+  },
+  "maximum_initial_code": 90,
+  "verification": "literal periodic inversion counts and independent both-direction target replay",
+  "scope": "complete incoming-five theorem; incoming-unbounded compatible source remains open",
+  "digest": "5719a7f906571da9d1691d67d1c0bdf998453a057f0401ab5289eb848e16870b",
+  "constructor_sha256": "5a9f9020cd532cc66dc867648afe296d3a9e5802d369843228fffe3cc4dfb5c7"
+}

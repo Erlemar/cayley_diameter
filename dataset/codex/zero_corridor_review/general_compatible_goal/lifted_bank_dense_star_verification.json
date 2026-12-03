@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "checked_words": 252,
+  "counts": {
+    "p311_core": 30,
+    "p401_core": 30,
+    "bank14_core": 30,
+    "bank9_core": 30,
+    "p311_motif": 30,
+    "p401_motif": 30,
+    "dense_adjacent_star": 30,
+    "dense_smaller_star": 42
+  },
+  "literal_moves": 15731,
+  "wrapped_moves": 1859,
+  "verification": "literal periodic inversion counts and four-cell target replay",
+  "scope": "uniform finite-bank lifting and dense single-star insertion; not arbitrary compatible closure",
+  "digest": "93e82323bcc05706562d3f66437b73e2d055ec130e0e86692062a4caa46a92db",
+  "constructor_sha256": {
+    "lifted_bank_core.py": "ff19f83355928994fcee0c4ee1ee55e715efe2635b57624649dd3aace9566034",
+    "dense_single_star.py": "591ea089121471cc961898236bd5aeb0e976ecbe315c19c6ba8000d174f2b80b"
+  }
+}

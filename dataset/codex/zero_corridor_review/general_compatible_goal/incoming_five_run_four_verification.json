@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "checked_words": 71,
+  "counts": {
+    "core": 50,
+    "motif": 12,
+    "periodic": 9
+  },
+  "literal_moves": 2056,
+  "wrapped_moves": 319,
+  "verification": "literal periodic inversion counts and four-cell target rotations",
+  "scope": "R4 motif and charged-five core; full incoming5 covered only after separate assembly",
+  "digest": "6aaee932f824dcc5829e5069b063b258f0a81f5d3e879670567e909af112d31b",
+  "constructor_sha256": "8dde1a1216f52e2364fd9ed072ea71750118b2e6befd1aff29ca7e520976f4e9"
+}

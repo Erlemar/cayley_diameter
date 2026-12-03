@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "noncentral_fixed_plan_words": 37,
+  "literal_moves": 10553,
+  "wrapped_moves": 272,
+  "maximum_n": 100,
+  "named_n100_offset47_example": true,
+  "digest": "5b4a7eccb295e80d7875beadbda39b719454628665fcba304d2eee40cc8c45d2",
+  "constructor_sha256": "7183b771d1972fe653945a676bf32addbd2e53f66322614426c0b0f82906e89b",
+  "reviewed_helper_hashes": {
+    "frozen_bo_core.py": "56596f7b8d5c92fef37f5e6d3488cbc5bfc85ac24fc04cf1e66707a33f7ea7c9",
+    "frozen_bo_general.py": "c1cf9a644f71c91fd1f38a3359cd79c1c6c6e60c1c788e250763a6cb3ef8bb9e"
+  },
+  "scope": "far-offset pumping envelope; the full sparse or diameter covering theorem is not claimed"
+}

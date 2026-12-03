@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "checks": 1584,
+  "completed_comparisons": 1584,
+  "raw_caps": 0,
+  "strong_caps": 0,
+  "bucket_one_move_inequalities": 28512,
+  "constructor_sha256": "758f982740924f73ae647dc0a82541f19d0694fad7e7bacd2376775610987c94",
+  "scope": "small exact equivalence tests; affine bucket bound and symmetries have separate all-size proofs"
+}

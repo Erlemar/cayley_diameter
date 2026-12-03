@@ -1,0 +1,81 @@
+{
+  "title": "CayleyPy-4 Conjecture11: consecutive four-cycle diameter",
+  "page": "https://www.trureturing.org/research/chervov-2026-cayleypy4-conjecture-eleven-refutation/",
+  "paper": "https://arxiv.org/abs/2603.22195v1",
+  "section": "8.5",
+  "printed_page": 57,
+  "proof_source": "https://github.com/the-omega-institute/trureturing/blob/bba1aad31d92f0ac31774c3a7e7c04a3db945c56/D5/S0/CayleyGrowth/ConsecutiveFourCycleDiameterRefutation.result.lean",
+  "graph": "Sn, consecutive NONWRAPPING four-cycles and inverses",
+  "stated_domain": "n>=6",
+  "stated_formula_at_n6": "n(n-1)/6-1=4",
+  "witness": [
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "generators": [
+    [
+      1,
+      2,
+      3,
+      0,
+      4,
+      5
+    ],
+    [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      0,
+      2,
+      3,
+      4,
+      1,
+      5
+    ],
+    [
+      0,
+      4,
+      1,
+      2,
+      3,
+      5
+    ],
+    [
+      0,
+      1,
+      3,
+      4,
+      5,
+      2
+    ],
+    [
+      0,
+      1,
+      5,
+      2,
+      3,
+      4
+    ]
+  ],
+  "layers": [
+    1,
+    6,
+    27,
+    111,
+    281
+  ],
+  "ball_size": 426,
+  "ball_sha256": "5545e1db9571e110c5f4cc3f4b2c3ef24846414b07258d6c57290a86e9470ec6",
+  "lower_bound_verified": 5,
+  "matches_user_target": false,
+  "mismatch": "Our graph wraps every consecutive window, our domain is n=9 or n>=11, and our bound is different."
+}

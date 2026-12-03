@@ -1,0 +1,34 @@
+{
+  "word": "ABCCCC",
+  "following": 2,
+  "certificate": null,
+  "provenance": {
+    "method": "multi-source/multi-goal uniform affine search",
+    "minimum_bulk": 18,
+    "source_count": 3196,
+    "correction_counts": {
+      "-6": 20,
+      "-4": 180,
+      "-2": 772,
+      "0": 2224
+    },
+    "source_table_sha256": "6f9cfe7c0c7f2657b277ffb7ca1c2b8407599ef76dcd5b00161710b46c0930dd",
+    "nodes_cap": 200000,
+    "state_cap": 1000000,
+    "depth": 160,
+    "typed_transport": true,
+    "score_variant": 1,
+    "bucket_potential": true,
+    "minimum_sources_only": false,
+    "native_result": {
+      "status": "node_cap",
+      "nodes": 200000,
+      "states": 342653,
+      "stored_nodes": 342653,
+      "phi_height": 21,
+      "bucket_pruning": true,
+      "depth_truncated": false
+    }
+  },
+  "scope": "missing bank role; node/state caps are inconclusive"
+}

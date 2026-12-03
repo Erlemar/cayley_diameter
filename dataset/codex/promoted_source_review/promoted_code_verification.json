@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "literal_promoted_models": 15164,
+  "marked_type_checks": {
+    "ordinary_ascending": 18628,
+    "ordinary_descending": 18592,
+    "promoted_ascending": 18592,
+    "promoted_descending": 18628
+  },
+  "models_with_R_impurity": 12313,
+  "models_with_L_impurity": 12330,
+  "targeted_selector_branches": {
+    "ascending_promotions_all_R_backgrounds": 17,
+    "ordinary": 45,
+    "descending_promotions_all_L_backgrounds": 18
+  },
+  "scope": "Code formulas and source-interface audit only; not a full diameter proof.",
+  "verifier_sha256": "5cc2aa6fadee1a7faf4bbcd6954f9058caf8a7a84e556d43f4b3bf77399ad381"
+}

@@ -1,0 +1,1838 @@
+[
+  {
+    "source": [
+      4,
+      1,
+      0,
+      2,
+      3
+    ],
+    "source_code": [
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "final_core": 0,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3
+    ],
+    "moves": 3,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      4,
+      1,
+      0,
+      2,
+      3
+    ],
+    "source_code": [
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "final_core": 0,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3
+    ],
+    "moves": 3,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      0,
+      -1,
+      1,
+      2,
+      8
+    ],
+    "source_code": [
+      1,
+      0,
+      0,
+      0,
+      4
+    ],
+    "core_start": 4,
+    "final_core": 4,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3
+    ],
+    "moves": 3,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      0,
+      -1,
+      1,
+      2,
+      8
+    ],
+    "source_code": [
+      1,
+      0,
+      0,
+      0,
+      4
+    ],
+    "core_start": 4,
+    "final_core": 4,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3
+    ],
+    "moves": 3,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      7,
+      0,
+      -1,
+      1,
+      3
+    ],
+    "source_code": [
+      7,
+      1,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "final_core": 0,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      7,
+      0,
+      -1,
+      1,
+      3
+    ],
+    "source_code": [
+      7,
+      1,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "final_core": 0,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      -1,
+      -2,
+      0,
+      2,
+      11
+    ],
+    "source_code": [
+      1,
+      0,
+      0,
+      0,
+      7
+    ],
+    "core_start": 4,
+    "final_core": 4,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      -1,
+      -2,
+      0,
+      2,
+      11
+    ],
+    "source_code": [
+      1,
+      0,
+      0,
+      0,
+      7
+    ],
+    "core_start": 4,
+    "final_core": 4,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      22,
+      19,
+      -12,
+      -10,
+      -9
+    ],
+    "source_code": [
+      22,
+      19,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "final_core": 3,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3
+    ],
+    "moves": 15,
+    "waste": 4,
+    "normalization_moves": 15,
+    "events": [
+      {
+        "kind": "shift_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 2
+      },
+      {
+        "kind": "shift_pair",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 4
+      },
+      {
+        "kind": "shift_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 6
+      },
+      {
+        "kind": "shift_pair",
+        "core": 2,
+        "examined": 0,
+        "word_offset": 8
+      },
+      {
+        "kind": "shift_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 10
+      },
+      {
+        "kind": "close_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 12
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      22,
+      19,
+      -12,
+      -10,
+      -9
+    ],
+    "source_code": [
+      22,
+      19,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "final_core": 3,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3
+    ],
+    "moves": 15,
+    "waste": 4,
+    "normalization_moves": 15,
+    "events": [
+      {
+        "kind": "shift_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 2
+      },
+      {
+        "kind": "shift_pair",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 4
+      },
+      {
+        "kind": "shift_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 6
+      },
+      {
+        "kind": "shift_pair",
+        "core": 2,
+        "examined": 0,
+        "word_offset": 8
+      },
+      {
+        "kind": "shift_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 10
+      },
+      {
+        "kind": "close_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 12
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      18,
+      -13,
+      -11,
+      -10,
+      26
+    ],
+    "source_code": [
+      19,
+      0,
+      0,
+      0,
+      22
+    ],
+    "core_start": 4,
+    "final_core": 2,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3
+    ],
+    "moves": 15,
+    "waste": 4,
+    "normalization_moves": 15,
+    "events": [
+      {
+        "kind": "shift_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_pair",
+        "core": 2,
+        "examined": 0,
+        "word_offset": 2
+      },
+      {
+        "kind": "shift_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 4
+      },
+      {
+        "kind": "shift_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 6
+      },
+      {
+        "kind": "shift_pair",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 8
+      },
+      {
+        "kind": "shift_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 10
+      },
+      {
+        "kind": "close_pair",
+        "core": 2,
+        "examined": 0,
+        "word_offset": 12
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      18,
+      -13,
+      -11,
+      -10,
+      26
+    ],
+    "source_code": [
+      19,
+      0,
+      0,
+      0,
+      22
+    ],
+    "core_start": 4,
+    "final_core": 2,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3
+    ],
+    "moves": 15,
+    "waste": 4,
+    "normalization_moves": 15,
+    "events": [
+      {
+        "kind": "shift_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_pair",
+        "core": 2,
+        "examined": 0,
+        "word_offset": 2
+      },
+      {
+        "kind": "shift_pair",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 4
+      },
+      {
+        "kind": "shift_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 6
+      },
+      {
+        "kind": "shift_pair",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 8
+      },
+      {
+        "kind": "shift_pair",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 10
+      },
+      {
+        "kind": "close_pair",
+        "core": 2,
+        "examined": 0,
+        "word_offset": 12
+      }
+    ],
+    "scope": "one ordered r1 pair; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      -2,
+      4,
+      0,
+      1,
+      7
+    ],
+    "source_code": [
+      0,
+      3,
+      0,
+      0,
+      3
+    ],
+    "start": 0,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      1,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 4,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  },
+  {
+    "source": [
+      -2,
+      -1,
+      5,
+      1,
+      7
+    ],
+    "source_code": [
+      0,
+      0,
+      3,
+      0,
+      3
+    ],
+    "start": 3,
+    "path": [
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      1,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 4,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  },
+  {
+    "source": [
+      -3,
+      3,
+      -1,
+      1,
+      10
+    ],
+    "source_code": [
+      0,
+      3,
+      0,
+      0,
+      6
+    ],
+    "start": 0,
+    "path": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 5,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 4,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  },
+  {
+    "source": [
+      -3,
+      -1,
+      8,
+      0,
+      6
+    ],
+    "source_code": [
+      0,
+      0,
+      6,
+      0,
+      3
+    ],
+    "start": 3,
+    "path": [
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      1,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 5,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 4,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  },
+  {
+    "source": [
+      -6,
+      4,
+      5,
+      -3,
+      7,
+      8,
+      0,
+      10,
+      11,
+      3,
+      13,
+      14,
+      6,
+      16,
+      17,
+      9,
+      19,
+      20,
+      12,
+      22,
+      23,
+      15,
+      25,
+      26,
+      18,
+      28,
+      29
+    ],
+    "source_code": [
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3
+    ],
+    "path": [
+      [
+        9,
+        1
+      ],
+      [
+        8,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        12,
+        -1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        18,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        12,
+        -1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        18,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "changes": [
+      3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 20,
+    "waste": 6,
+    "scope": "constant 330 arrangement via inverse pair core; not general binary coverage"
+  },
+  {
+    "source": [
+      -18,
+      10,
+      11,
+      -15,
+      13,
+      14,
+      -12,
+      16,
+      17,
+      -9,
+      19,
+      20,
+      -6,
+      22,
+      23,
+      -3,
+      25,
+      26,
+      0,
+      28,
+      29,
+      3,
+      31,
+      32,
+      6,
+      34,
+      35,
+      9,
+      37,
+      38,
+      12,
+      40,
+      41,
+      15,
+      43,
+      44
+    ],
+    "source_code": [
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9,
+      0,
+      9,
+      9
+    ],
+    "path": [
+      [
+        21,
+        1
+      ],
+      [
+        20,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        27,
+        -1
+      ],
+      [
+        30,
+        -1
+      ],
+      [
+        33,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        12,
+        -1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        17,
+        -1
+      ],
+      [
+        18,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        27,
+        -1
+      ],
+      [
+        30,
+        -1
+      ],
+      [
+        33,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        12,
+        -1
+      ],
+      [
+        14,
+        -1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        18,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        27,
+        -1
+      ],
+      [
+        30,
+        -1
+      ],
+      [
+        33,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        11,
+        -1
+      ],
+      [
+        12,
+        -1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        18,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        27,
+        -1
+      ],
+      [
+        30,
+        -1
+      ],
+      [
+        33,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        8,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        12,
+        -1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        18,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        27,
+        -1
+      ],
+      [
+        30,
+        -1
+      ],
+      [
+        33,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        12,
+        -1
+      ],
+      [
+        15,
+        -1
+      ],
+      [
+        18,
+        -1
+      ],
+      [
+        21,
+        -1
+      ],
+      [
+        24,
+        -1
+      ],
+      [
+        27,
+        -1
+      ],
+      [
+        30,
+        -1
+      ],
+      [
+        33,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "changes": [
+      3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 74,
+    "waste": 6,
+    "scope": "constant 330 arrangement via inverse pair core; not general binary coverage"
+  }
+]

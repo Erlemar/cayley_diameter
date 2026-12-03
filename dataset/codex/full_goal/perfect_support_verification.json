@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "two_gap_prefixes": 120,
+  "uniform_block_words": 96,
+  "moves": 6712,
+  "wrapped_moves": 731,
+  "minimum_sources": 96,
+  "digest": "b921b53237bb2fda20d5493d598ed0e26d28635bd23ad4a2cfb594a326bb9269",
+  "constructor_sha256": "e05246a4e3ff6963e8231e1dc09cc48511baf1e9b52fc48f58ce9454f6ef3dca",
+  "verification": "independent literal periodic inversion counts and actual four-cell rotations",
+  "scope": "two-gap perfect clipping and shared uniform-block sorting; not universal support coverage"
+}

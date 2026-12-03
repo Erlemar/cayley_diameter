@@ -1,0 +1,12 @@
+{
+  "checked": 384,
+  "rejections": [],
+  "metadata": {
+    "checked_six_columns": 204,
+    "expected": 216,
+    "minimum_uniform_height": 27,
+    "frozen_sha256": "48d09c252fd3e3ce90d587809db8f1273c77153e66ed9bf953d56008b1d89559",
+    "catalogue_sha256": "f64f95d38f227b99daad087f2efe8080505b87eab4a57cc42c1caf0d7c7819f3",
+    "scope": "exact language projection of checked kernels; physical height and budget gates retained"
+  }
+}

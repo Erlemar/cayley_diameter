@@ -1,0 +1,1323 @@
+{
+  "complete": true,
+  "counts": {
+    "4": 175,
+    "6": 3367,
+    "8": 58975
+  },
+  "long_checks": 1000,
+  "total_checks": 63517,
+  "required_six_columns": 144,
+  "obligations": [
+    {
+      "word": "ABCCII",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCII",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCII",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCIA",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCIB",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCIC",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCAI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCAB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCAB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCAB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCBI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCBA",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCBA",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCBA",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCBB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCBB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCBB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCCI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCCB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCCB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCCB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCCC",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCCC",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "ABCCCC",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABII",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABII",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABII",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABIA",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABIB",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABIC",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABAI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABAB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABAB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABAB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABBI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABBA",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABBA",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABBA",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABBB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABBB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABBB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABCI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABCB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABCB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABCB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABCC",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABCC",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BAABCC",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCII",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCII",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCII",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCIA",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCIB",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCIC",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCAI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCAB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCAB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCAB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCBI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCBA",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCBA",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCBA",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCBB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCBB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCBB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCCI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCCB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCCB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCCB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCCC",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCCC",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BACCCC",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCII",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCII",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCII",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCIA",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCIB",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCIC",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCAI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCAB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCAB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCAB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCBI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCBA",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCBA",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCBA",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCBB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCBB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCBB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCCI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCCB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCCB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCCB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCCC",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCCC",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBBCCC",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCII",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCII",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCII",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCIA",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCIB",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCIC",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCAI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCAB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCAB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCAB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCBI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCBA",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCBA",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCBA",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCBB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCBB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCBB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCCI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCCB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCCB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCCB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCCC",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCCC",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "BBCCCC",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCII",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCII",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCII",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCIA",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCIB",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCIC",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCAI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCAB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCAB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCAB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCBI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCBA",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCBA",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCBA",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCBB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCBB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCBB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCCI",
+      "receiving": 0,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCCB",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCCB",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCCB",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCCC",
+      "receiving": 1,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCCC",
+      "receiving": 2,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "CBCCCC",
+      "receiving": 3,
+      "own_options": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "artificial_pair_roles_removed": true,
+  "fake_pair_merges_required": 0,
+  "existing_interface_columns_checked": 1906,
+  "two_quad_macro_columns_checked": 864,
+  "ready_macro_prefixes": [
+    "AA",
+    "AC",
+    "BC",
+    "CA"
+  ],
+  "frozen_table_sha256": "48d09c252fd3e3ce90d587809db8f1273c77153e66ed9bf953d56008b1d89559",
+  "script_sha256": "a38db5c89f996d8b5aee8667069af8e20f43af45fd133bacc7d79056ada1118f",
+  "abstract_table_source_sha256": "f42f46d3b149d6183b784533823ec708dd9637ab128cb17b04d5a7ac6d74b36e",
+  "scope": "conditional abstract parity language; not a physical kernel or diameter certificate"
+}

@@ -1,0 +1,880 @@
+{
+  "complete": true,
+  "checked": 119,
+  "checks": [
+    {
+      "kind": "all_k_words",
+      "k": 2,
+      "n": 16,
+      "moves": 12,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 3,
+      "n": 24,
+      "moves": 17,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 4,
+      "n": 32,
+      "moves": 22,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 5,
+      "n": 40,
+      "moves": 27,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 6,
+      "n": 48,
+      "moves": 32,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 7,
+      "n": 56,
+      "moves": 37,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 8,
+      "n": 64,
+      "moves": 42,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 9,
+      "n": 72,
+      "moves": 47,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 10,
+      "n": 80,
+      "moves": 52,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 11,
+      "n": 88,
+      "moves": 57,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 12,
+      "n": 96,
+      "moves": 62,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 13,
+      "n": 104,
+      "moves": 67,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 14,
+      "n": 112,
+      "moves": 72,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 15,
+      "n": 120,
+      "moves": 77,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 16,
+      "n": 128,
+      "moves": 82,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 17,
+      "n": 136,
+      "moves": 87,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 18,
+      "n": 144,
+      "moves": 92,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 19,
+      "n": 152,
+      "moves": 97,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 20,
+      "n": 160,
+      "moves": 102,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 21,
+      "n": 168,
+      "moves": 107,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 22,
+      "n": 176,
+      "moves": 112,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 23,
+      "n": 184,
+      "moves": 117,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 24,
+      "n": 192,
+      "moves": 122,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 25,
+      "n": 200,
+      "moves": 127,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 26,
+      "n": 208,
+      "moves": 132,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 27,
+      "n": 216,
+      "moves": 137,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 28,
+      "n": 224,
+      "moves": 142,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 29,
+      "n": 232,
+      "moves": 147,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "all_k_words",
+      "k": 30,
+      "n": 240,
+      "moves": 152,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 16,
+      "moves": 12,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 16,
+      "moves": 12,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 16,
+      "moves": 12,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 16,
+      "moves": 12,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 24,
+      "moves": 17,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 24,
+      "moves": 17,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 24,
+      "moves": 17,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 24,
+      "moves": 17,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 56,
+      "moves": 37,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 56,
+      "moves": 37,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 56,
+      "moves": 37,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "cyclic_motif",
+      "n": 56,
+      "moves": 37,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 9,
+      "moves": 7,
+      "wrapped_moves": 3,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 9,
+      "moves": 7,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 9,
+      "moves": 7,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 9,
+      "moves": 7,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 9,
+      "moves": 7,
+      "wrapped_moves": 1,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 9,
+      "moves": 7,
+      "wrapped_moves": 4,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 10,
+      "moves": 7,
+      "wrapped_moves": 3,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 10,
+      "moves": 14,
+      "wrapped_moves": 4,
+      "minimum_width": 28
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 10,
+      "moves": 15,
+      "wrapped_moves": 4,
+      "minimum_width": 32
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 10,
+      "moves": 12,
+      "wrapped_moves": 2,
+      "minimum_width": 22
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 10,
+      "moves": 8,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 10,
+      "moves": 9,
+      "wrapped_moves": 1,
+      "minimum_width": 12
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 11,
+      "moves": 12,
+      "wrapped_moves": 4,
+      "minimum_width": 22
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 11,
+      "moves": 8,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 11,
+      "moves": 20,
+      "wrapped_moves": 5,
+      "minimum_width": 36
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 11,
+      "moves": 12,
+      "wrapped_moves": 2,
+      "minimum_width": 19
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 11,
+      "moves": 23,
+      "wrapped_moves": 5,
+      "minimum_width": 37
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 11,
+      "moves": 19,
+      "wrapped_moves": 4,
+      "minimum_width": 27
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 12,
+      "moves": 14,
+      "wrapped_moves": 4,
+      "minimum_width": 23
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 12,
+      "moves": 31,
+      "wrapped_moves": 9,
+      "minimum_width": 43
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 12,
+      "moves": 20,
+      "wrapped_moves": 5,
+      "minimum_width": 39
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 12,
+      "moves": 14,
+      "wrapped_moves": 3,
+      "minimum_width": 23
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 12,
+      "moves": 23,
+      "wrapped_moves": 5,
+      "minimum_width": 32
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 12,
+      "moves": 24,
+      "wrapped_moves": 5,
+      "minimum_width": 32
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 17,
+      "moves": 58,
+      "wrapped_moves": 13,
+      "minimum_width": 52
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 17,
+      "moves": 44,
+      "wrapped_moves": 9,
+      "minimum_width": 43
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 17,
+      "moves": 48,
+      "wrapped_moves": 10,
+      "minimum_width": 48
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 17,
+      "moves": 48,
+      "wrapped_moves": 9,
+      "minimum_width": 46
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 17,
+      "moves": 62,
+      "wrapped_moves": 11,
+      "minimum_width": 52
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 17,
+      "moves": 49,
+      "wrapped_moves": 9,
+      "minimum_width": 46
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 24,
+      "moves": 79,
+      "wrapped_moves": 11,
+      "minimum_width": 50
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 24,
+      "moves": 78,
+      "wrapped_moves": 12,
+      "minimum_width": 58
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 24,
+      "moves": 91,
+      "wrapped_moves": 10,
+      "minimum_width": 59
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 24,
+      "moves": 107,
+      "wrapped_moves": 13,
+      "minimum_width": 68
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 24,
+      "moves": 67,
+      "wrapped_moves": 11,
+      "minimum_width": 46
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 24,
+      "moves": 83,
+      "wrapped_moves": 13,
+      "minimum_width": 60
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 31,
+      "moves": 112,
+      "wrapped_moves": 12,
+      "minimum_width": 63
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 31,
+      "moves": 92,
+      "wrapped_moves": 10,
+      "minimum_width": 51
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 31,
+      "moves": 133,
+      "wrapped_moves": 17,
+      "minimum_width": 72
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 31,
+      "moves": 96,
+      "wrapped_moves": 11,
+      "minimum_width": 55
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 31,
+      "moves": 130,
+      "wrapped_moves": 17,
+      "minimum_width": 71
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 31,
+      "moves": 128,
+      "wrapped_moves": 16,
+      "minimum_width": 68
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 50,
+      "moves": 220,
+      "wrapped_moves": 13,
+      "minimum_width": 73
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 50,
+      "moves": 215,
+      "wrapped_moves": 15,
+      "minimum_width": 80
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 50,
+      "moves": 200,
+      "wrapped_moves": 15,
+      "minimum_width": 60
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 50,
+      "moves": 197,
+      "wrapped_moves": 12,
+      "minimum_width": 65
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 50,
+      "moves": 193,
+      "wrapped_moves": 13,
+      "minimum_width": 68
+    },
+    {
+      "kind": "arbitrary_outside_heights",
+      "n": 50,
+      "moves": 200,
+      "wrapped_moves": 14,
+      "minimum_width": 68
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 11,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 11,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 11,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 11,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 11,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 11,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 12,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 12,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 12,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 12,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 12,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 12,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 17,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 17,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 17,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 17,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 17,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 17,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 24,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 24,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 24,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 24,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 24,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 24,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 31,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 31,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 31,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 31,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 8
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 31,
+      "moves": 5,
+      "wrapped_moves": 0,
+      "minimum_width": 10
+    },
+    {
+      "kind": "perfect_tile",
+      "n": 31,
+      "moves": 5,
+      "wrapped_moves": 2,
+      "minimum_width": 10
+    }
+  ],
+  "counts": {
+    "all_k_words": 29,
+    "arbitrary_outside_heights": 48,
+    "cyclic_motif": 12,
+    "perfect_tile": 30
+  },
+  "moves": 5849,
+  "wrapped_moves": 483,
+  "maximum_period": 240,
+  "constructor_sha256": "f0674681864931ffe0ef57052c750d5d08069bc23c173d9f3644949e10db183f",
+  "verifier_sha256": "e92bee64018752d4cd645c2e6781858537ce51d87b2ad5ff2c4ee83068d70cd7",
+  "scope": "literal checks of the general nine-cell motif and all-k streaming proof; full compatible bound remains open"
+}

@@ -1,0 +1,20 @@
+--- agy_branch/certify_two_guard_full_mask.cpp
++++ certify_two_guard_snapshot.cpp
+@@ -47,5 +47,9 @@
+ 
+ constexpr int W = 8;
++#ifdef WRAPPED4_ZERO_GUARDS
++constexpr int kGuards = 0;
++#else
+ constexpr int kGuards = 2;
++#endif
+ constexpr int kTailLimit = kGuards + 2; // 4 (5 tail residues: 0, 1, 2, 3, 4)
+ 
+@@ -564,5 +568,6 @@
+                                         int best = local;
+                                         if (has_0guard) best = std::min<int>(best, bit_cost_0guard[k][code][fm]);
+-                                        if (rank == 0 && tail >= kGuards) best = std::min<int>(best, inc_price[k][code]);
++                                        if (kGuards == 2 && rank == 0 && tail >= kGuards)
++                                            best = std::min<int>(best, inc_price[k][code]);
+ 
+                                         for (int small = 1; small < k; ++small) {

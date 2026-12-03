@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "verified_prefixes": 120,
+  "literal_moves": 2070,
+  "wrapped_moves": 213,
+  "minimum_sources": 60,
+  "side_counts": {
+    "double_zero_before": 80,
+    "double_zero_after": 40
+  },
+  "maximum_run": 36,
+  "maximum_period": 49,
+  "verification": "literal periodic target rotations and outgoing inversion counts",
+  "scope": "zero-cost general reduction for a support criterion; not universal coverage",
+  "digest": "7fb2e356da8024a8e44ab1f945921a591854cdca5cfe86f1dff3f0a4ed0555ed",
+  "constructor_sha256": "c0f45718dc3172f47163b500356c3df79c8585d4c3c74221e66538f4a31c5499"
+}

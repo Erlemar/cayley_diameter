@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "local_rows": 15,
+  "source_R": 3,
+  "correction": -2,
+  "waste": 2,
+  "minimum_bulk": 3,
+  "support": 11,
+  "bank_size": 5,
+  "kernels_sha256": "ad74cb61485e1d999f08f3057e9b3678ca2af2387029119d2fb21b3eb35c4425",
+  "scoped_comparison_proof": "every h>=3 divisible by3; physical use also requires n>=11",
+  "transitions": [
+    "XB/XC input1 or2 -> phase of X",
+    "XA input3 -> phase of X"
+  ],
+  "scope": "exact source, full affine updates, budgets; no cyclic universality claim"
+}

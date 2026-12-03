@@ -1,0 +1,31 @@
+{
+  "word": "ICCBCA",
+  "following": 3,
+  "certificate": null,
+  "provenance": {
+    "method": "multi-source/multi-goal uniform affine search",
+    "minimum_bulk": 18,
+    "source_count": 6842,
+    "correction_counts": {
+      "-5": 56,
+      "-3": 476,
+      "-1": 1814,
+      "1": 4496
+    },
+    "source_table_sha256": "a58e5fa553438696c2914e2ec22e2415308158dbc1f6a88e427074e0bf7a1c39",
+    "nodes_cap": 200000,
+    "state_cap": 1000000,
+    "depth": 160,
+    "typed_transport": false,
+    "score_variant": 1,
+    "minimum_sources_only": false,
+    "native_result": {
+      "status": "node_cap",
+      "nodes": 200000,
+      "states": 267331,
+      "stored_nodes": 267331,
+      "depth_truncated": false
+    }
+  },
+  "scope": "missing bank role; node/state caps are inconclusive"
+}

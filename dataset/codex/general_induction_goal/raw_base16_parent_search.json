@@ -1,0 +1,137 @@
+{
+  "status": "found",
+  "nodes": 9287,
+  "L": 59,
+  "path": [
+    [
+      0,
+      -1
+    ],
+    [
+      8,
+      -1
+    ],
+    [
+      9,
+      -1
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      15,
+      -1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      15,
+      -1
+    ],
+    [
+      15,
+      -1
+    ],
+    [
+      6,
+      -1
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      7,
+      -1
+    ]
+  ],
+  "n": 16,
+  "permutation": [
+    1,
+    9,
+    10,
+    11,
+    0,
+    14,
+    15,
+    13,
+    12,
+    8,
+    7,
+    3,
+    4,
+    5,
+    6,
+    2
+  ],
+  "budget": 21,
+  "node_cap": 200000,
+  "elapsed_seconds": 0.32498531799865304,
+  "pruning": "DISABLE_PERFECT_PRUNING; physical cyclic length and metric symmetries only",
+  "independent_physical_replay": true,
+  "word_lift": [
+    1,
+    9,
+    10,
+    -5,
+    0,
+    -2,
+    -1,
+    13,
+    12,
+    8,
+    7,
+    3,
+    4,
+    21,
+    22,
+    18
+  ],
+  "word_lift_length": 59,
+  "word_waste": 4,
+  "exact_physical_distance": 21,
+  "scope": "This one parent attains its crossing/parity lower bound; raw induction obstruction is not a diameter counterexample."
+}

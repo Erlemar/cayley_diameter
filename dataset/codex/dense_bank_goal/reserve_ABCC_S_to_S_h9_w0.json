@@ -1,0 +1,364 @@
+{
+  "types": [
+    3,
+    4,
+    5,
+    5
+  ],
+  "own": 4,
+  "following": 4,
+  "special": 0,
+  "charge_position": 0,
+  "charge_style": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -3
+      ]
+    ],
+    [
+      [
+        1,
+        -2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  ],
+  "cost_potential": [
+    0,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "early": true,
+  "requires_zero_triple": false,
+  "allowed_wrong_carriers": 0,
+  "certificate": null,
+  "attempts": [
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1592,
+      "states": 1592
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 6199,
+      "states": 6199
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 2648,
+      "states": 2648
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 2810,
+      "states": 2810
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 954,
+      "states": 954
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 13965,
+      "states": 13965
+    }
+  ],
+  "search": {
+    "cap_per_source": 20000,
+    "depth": 80,
+    "minimum_bulk": 9,
+    "correction_only": -4
+  },
+  "scope": "local source-valid role; all-word closure is not asserted"
+}

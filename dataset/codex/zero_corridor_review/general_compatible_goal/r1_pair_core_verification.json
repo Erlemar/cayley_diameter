@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "checked_words": 647,
+  "counts": {
+    "core": 432,
+    "motif": 180,
+    "constant_330": 35
+  },
+  "literal_moves": 22516,
+  "wrapped_moves": 4412,
+  "minimum_sources": 22,
+  "event_counts": {
+    "close_pair": 612,
+    "shift_pair": 1548
+  },
+  "verification": "literal periodic target rotations and full affine endpoints",
+  "scope": "ordered r1 pair and stated all-height motifs; universal compatible bound remains open",
+  "constructor_sha256": "69f067e2b555513ea9f0035aaf4e4fc7fdc05bfe2f571dce3a0167e0df9ca2bc"
+}

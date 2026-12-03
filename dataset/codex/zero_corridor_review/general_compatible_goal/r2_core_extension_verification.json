@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "checked_words": 984,
+  "counts": {
+    "core": 600,
+    "motif": 384
+  },
+  "literal_moves": 20848,
+  "wrapped_moves": 5688,
+  "event_counts": {
+    "close_zero_middle": 600,
+    "close_positive_middle": 384,
+    "shift_zero_middle": 720,
+    "shift_positive_middle": 1056
+  },
+  "verification": "literal periodic target rotations and full affine endpoints",
+  "scope": "relaxed r2 core and all-height motif; no universal source coverage",
+  "constructor_sha256": "e8aaa1eab8b56618559b3b63d0cc07dd55eea95ea7bcf15235302d41158f0675"
+}

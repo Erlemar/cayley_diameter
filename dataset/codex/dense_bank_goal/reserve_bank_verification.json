@@ -1,0 +1,31 @@
+{
+  "kernels": 4,
+  "full_source_replays": 18,
+  "complete_moves": 5553,
+  "literal_local_moves": 144,
+  "all_kernels_uniform_height": "every h >= 9 divisible by three",
+  "bank_inventory": [
+    0,
+    1,
+    1,
+    1,
+    2
+  ],
+  "bank_correction": [
+    0,
+    -1,
+    -1,
+    -1,
+    -4
+  ],
+  "cost_potential": [
+    0,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "kernels_sha256": "ec60faf34df6147a2b669c6e6b6f80ea6b660dfe24eb4674daf47dd8e238b3c5",
+  "physical_words_sha256": "5d27985b6b89baca72a295634589912c1c946f6c16d17ff811381dfacaf4878b",
+  "scope": "four expanded-bank kernels and closed examples; all-word closure remains open"
+}

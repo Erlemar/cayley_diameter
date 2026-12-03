@@ -1,0 +1,96 @@
+{
+  "complete": true,
+  "n": 9,
+  "source": [
+    -7,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "projection": [
+    2,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    0
+  ],
+  "E": 7,
+  "maximum": 1,
+  "q": 1,
+  "rectangle": 8,
+  "width": 8,
+  "proposed_waste_cap": 5,
+  "proposed_move_cap": 3,
+  "affine_ball_radius": 3,
+  "affine_ball_size": 3709,
+  "layers": [
+    1,
+    18,
+    261,
+    3429
+  ],
+  "ball_sha256": "4eb4336068eaca059dac2190d6d2b889fc369a8f3117706b5150af8d50745dc9",
+  "fixed_distance": 5,
+  "fixed_word": [
+    [
+      6,
+      -1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "fixed_waste": 8,
+  "physical_distance": 3,
+  "physical_word": [
+    [
+      7,
+      -1
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      1,
+      -1
+    ]
+  ],
+  "physical_word_lift": [
+    2,
+    -8,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "physical_word_lift_length": 9,
+  "D": 8,
+  "actual_parity_cap": 7,
+  "scope": "refutes the proposed rectangle-area fixed-source bound; actual diameter bound holds"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "two_step",
+    "periods": [
+      6,
+      12,
+      18
+    ],
+    "positive_templates": [],
+    "scope": "these template families only; no general negative or all-size conclusion"
+  },
+  {
+    "kind": "six_step",
+    "periods": [
+      12,
+      18,
+      24
+    ],
+    "positive_templates": [],
+    "scope": "these template families only; no general negative or all-size conclusion"
+  }
+]

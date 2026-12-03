@@ -1,0 +1,16 @@
+[
+  {
+    "source": "/home/artgor/cayley/diameter_claude_2026_11_20/agents/G_bad_offset_general/bo_general.py",
+    "original_sha256": "c1cf9a644f71c91fd1f38a3359cd79c1c6c6e60c1c788e250763a6cb3ef8bb9e",
+    "bundled": "frozen_bo_general.py",
+    "bundled_sha256": "c1cf9a644f71c91fd1f38a3359cd79c1c6c6e60c1c788e250763a6cb3ef8bb9e",
+    "change": "verbatim"
+  },
+  {
+    "source": "/home/artgor/cayley/diameter_claude_2026_11_20/agents/G_bad_offset_general/bo_core.py",
+    "original_sha256": "cbe719b87baa0570ec59645feba25d2477f4e4a72c887ca8721ea1862549cbdb",
+    "bundled": "frozen_bo_core.py",
+    "bundled_sha256": "56596f7b8d5c92fef37f5e6d3488cbc5bfc85ac24fc04cf1e66707a33f7ea7c9",
+    "change": "import relocation only"
+  }
+]

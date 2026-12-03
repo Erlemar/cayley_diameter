@@ -1,0 +1,10 @@
+{
+  "local_rows": 1,
+  "full_closed_source_words": 3,
+  "complete_moves": 639,
+  "prefix_moves": 66,
+  "catalogue_sha256": "6f489f444f00c089ff2e9d3b19f984587baeea21498479c0215b939cba5906f9",
+  "words_sha256": "2c494aa86a92156cb770ce0a32766b8de7902cbe02b13f840b8e07693f5c41cd",
+  "independent_checker_sha256": "04e2e507dccff76a21b01a18570cec32fd4d0678515b5759257195002e5694d3",
+  "scope": "independent literal endpoints and source ledgers; all-word coverage remains open"
+}

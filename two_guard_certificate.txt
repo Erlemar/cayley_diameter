@@ -1,0 +1,135 @@
+Unrestricted two-guard certificate, equations (544)–(546)
+
+Run from the repository root. The offset-zero twelve-site physical BFS can be regenerated using certify_packet.cpp as in twentyone_certificate.txt. The commands below use the working directory tables21 and standard C++17 with pthreads and zlib.
+
+mkdir -p tables21
+c++ -O3 -std=c++17 -pthread certify_packet.cpp -o tables21/build_child
+./tables21/build_child build tables21 0
+c++ -O3 -std=c++17 -pthread agy_branch/certify_two_guard_full_mask.cpp -lz -o tables21/two_guard_submitted
+./tables21/two_guard_submitted all tables21/w4_packet_radius_0.bin agy_branch/two_guard_w8_claims4.bin.gz
+./tables21/two_guard_submitted build tables21/w4_packet_radius_0.bin agy_branch/bit_cost_w8.bin.gz tables21/claims_submitted.gz
+python3 -c 'import gzip; a=gzip.open("tables21/claims_submitted.gz").read(); b=gzip.open("agy_branch/two_guard_w8_claims4.bin.gz").read(); assert len(a)==4031076 and a==b'
+python3 -B agy_branch/verify_two_guard_unrestricted_slope.py
+
+The submitted data have uncompressed SHA-256 53388579e660162adc234aaef2049bf39221ada7dc233bda74c46a13b0ee98ed. The maintained builder reads an immutable input array on each relaxation pass. Its small-width oracle tests that its allowance is at least the stored value. For the independent upper-bound certificate, the rates used by (546) are checked again after omitting the zero-guard input entirely.
+
+The following patch now only selects the zero-guard specialization used in the independent provenance check.
+
+patch -s -o tables21/certify_two_guard_snapshot.cpp agy_branch/certify_two_guard_full_mask.cpp < two_guard_snapshot.patch
+c++ -O3 -std=c++17 -pthread tables21/certify_two_guard_snapshot.cpp -lz -o tables21/two_guard_snapshot
+./tables21/two_guard_snapshot build tables21/w4_packet_radius_0.bin '' tables21/claims_no_seed.gz
+./tables21/two_guard_snapshot verify-rates tables21/claims_no_seed.gz
+python3 verify_two_guard_descent_bound.py
+
+The empty argument to build disables the zero-guard seed. This table has uncompressed SHA-256 0cb8869c8dc22b4fd46345cbfb9facfc6bc00d9dfad16d1367664ddae5984961. Exactly 1,497 entries increase by six. The three finite recurrences close with 444,556, 7,583,937 and 19,708,575 histories, with the original intercepts and extremal periods. The last Python program proves 247/1152 using 361 exact rational rectangles and 245/1143 using 532. It checks the gap counts on all 125,670 colored diagrams through eight sites and constructs an infinite counterexample to the original auxiliary P2 inequality. The manuscript proves the gap counts at arbitrary size. Its arithmetic argument uses the first descent inequality alone.
+
+To check the 1,497 individual improvements as well, first verify the provenance of the entire older zero-guard table. The zero-guard specialization uses trailing gaps 0, 1 and 2, disables every two-guard increasing-order seed, and takes an empty input seed. Its 276,118,167 physical states provide unconditional prices from the unmarked column. The full four-column output has uncompressed SHA-256 c5f3e48682f574ff4e806613f34064818305f5f7564756e2da6b2696fc7742ff.
+
+c++ -O3 -std=c++17 -pthread -DWRAPPED4_ZERO_GUARDS tables21/certify_two_guard_snapshot.cpp -lz -o tables21/zero_guard_snapshot
+./tables21/zero_guard_snapshot build tables21/w4_packet_radius_0.bin '' tables21/zero_guard_physical.gz
+c++ -O3 -std=c++17 -pthread -I. verify_zero_guard_seed.cpp -lz -o tables21/verify_zero_guard_seed
+./tables21/verify_zero_guard_seed tables21/w4_packet_radius_0.bin tables21/zero_guard_physical.gz agy_branch/bit_cost_w8.bin.gz
+./tables21/two_guard_snapshot build tables21/w4_packet_radius_0.bin agy_branch/bit_cost_w8.bin.gz tables21/claims_seed_verified.gz
+python3 -c 'import gzip; a=gzip.open("tables21/claims_seed_verified.gz").read(); b=gzip.open("agy_branch/two_guard_w8_claims4.bin.gz").read(); assert len(a)==4031076 and a==b'
+
+Of the 1,007,769 older allowances, the physical model certifies 1,005,372 directly. The remaining 2,397 have 450,594 compatible relative orders. For each, the verifier splits off smaller consecutive rank blocks or makes at most two preparatory physical turns followed by endpoint insertions and a padded twelve-site lookup. Each new uniform price becomes available only after every compatible order passes. This proves that the individual legacy-seeded two-guard entries are valid upper allowances as well. The stronger intermediate result used for (546) is independence of that entire initial data file.
+
+Effective finite bounds and a new unrestricted coefficient, (552)–(555)
+
+python3 -B agy_branch/verify_effective_descent_bound.py
+python3 -B verify_effective_guard_bound.py
+python3 -B verify_effective_guard_bound.py --size 5249 7000 20000 100000
+c++ -O3 -std=c++17 verify_sliding_benchmarks.cpp -o tables21/verify_sliding
+./tables21/verify_sliding 5249 5289 5350 6000 7000 10000 20000
+
+The root certificate checks the new closing inequalities on 125,670 colored charts, including 4,730 exposed ascents, and all three phases of 2,061 quota repairs involving 5,129 reassigned arrows. It separately regenerates the four-arrow width maximum and checks the all-size constants. The new universal linear coefficient is 11/54 with additive constant 1600/3 in four-turn distance for n >= 12. The two smaller-intercept lines are 245/1143 with +207 and 49/234 with +233. The size-specific outputs at 7,000, 20,000 and 100,000 are 4,085,017, 33,337,725 and 833,354,237, respectively.
+
+To reproduce the crossover audit, run:
+python3 -B verify_effective_crossovers.py tables21/verify_sliding
+
+This reruns the submitted evaluator at every n from 2,400 through 5,476. The combined submitted bounds first improve (522) at 5,249, then strictly improve it for every n >= 5,299. Against the better of (522) and the evaluator of (528), the first strict improvement is 5,287 and every n >= 5,331 is a strict improvement. The complete finite comparison uses actual (528) evaluations wherever a lower witness for its maximization and the (522) upper bound leave the comparison undecided. The threshold 7,200 has an all-size proof in the manuscript. The original claimed example 5,289 and its sufficient threshold 5,355 both hold.
+
+The unrestricted one-fifth bound, (556)
+
+Run python3 -B verify_effective_guard_bound.py to reproduce the checks. For every n >= 12 the new bound is floor(T_n/3+n/5+1000). Of the 125,670 colored charts, the verifier counts 4,730 occurrences each of exposed increasing pairs and of decreasing pairs at a reciprocal swap across one fixed site. The four comparison inequalities combine with weights 2, 1, 1, 1. The local fixed-site construction passes on all 158,322 permutation/interval pairs through seven sites, using 168,986 target interchanges. The verifier also replays five-turn words for the three short transposition lengths, and checks the rational constants in both ranges of the fixed-site count. The proof for arbitrary n is in the three pages beginning at equation (556).
+
+Reflected empty gaps, (557)
+
+The same verifier exhausts 46,225 nonidentity relative permutations with site zero fixed through nine sites, checking all 250,324 colorings. It verifies the reflected counts of empty gaps, the crossing and exterior charges, and the extra compulsory descents. Fifteen copies of the four-arrow estimate and two of the eight-arrow estimate yield the stated sparse-site intercept. The resulting unrestricted bound is floor(T_n/3+61*n/306+1090) for every n >= 12. At one million sites it gives 83,333,533,769. The conjectured cap there is 83,333,333,334.
+
+Counting the two comparisons at successive closings, (560)–(561)
+
+python3 -B verify_effective_guard_bound.py
+python3 -B verify_effective_guard_bound.py --size 1000000 10000000
+
+The first command checks the physical descent count for adjacent double
+closings, the two exterior sides of empty reciprocal ears, and the
+minimum over all fixed-site colorings in both orientations of each seam.
+There are 46,225 oriented charts through nine sites and 250,324 colorings.
+It checks the localized fixed-gap charge and the rational constants for
+the unbounded-size proof. The two new bounds for every n >= 12 are
+
+D4(n) <= floor(T_n/3 + 7*n/36 + 2000).
+D4(n) <= floor(T_n/3 + 27*n/140 + 2352).
+
+At size one million the evaluator gives 83,333,528,542. The target is
+83,333,333,334. The seven- and eight-digit sizes both use (561).
+
+Combining the descent surplus with the fixed-gap contribution, (564)
+
+python3 -B verify_effective_guard_bound.py
+python3 -B verify_effective_guard_bound.py --size 1000000 10000000
+
+The verifier checks the full localized reward on all 46,225 fixed seams
+and the nonnegative linear combination controlling its averaged deficit.
+It checks the nine-to-four mixture of the sparse-site estimates and the
+finite errors at both ends of the remaining ranges. The resulting bound
+for every n >= 12 is floor(T_n/3 + 5*n/26 + 2482), giving 83,333,528,123
+and 8,333,335,258,892 at one million and ten million sites respectively.
+
+Reciprocal exchanges enclosing any nonempty fixed run, (565)
+
+python3 -B verify_effective_guard_bound.py
+python3 -B verify_effective_guard_bound.py --size 1000000 10000000
+
+The physical AGY-3 table tests adjacency at batch entry. A monochromatic
+run with multiple interior fixed sites requires a distinct rate for its
+last three requests. Apply the following patch to a temporary copy of
+the submitted source. The original 4,031,076-byte table is used as is.
+
+patch -s -o /tmp/w4_fixed_run.cpp agy_branch/certify_two_guard_full_mask.cpp < two_guard_fixed_run.patch
+clang++ -O3 -std=c++17 -pthread /tmp/w4_fixed_run.cpp -lz -o /tmp/w4_fixed_run
+/tmp/w4_fixed_run verify-fixed-run agy_branch/two_guard_w8_claims4.bin.gz
+
+The extra unit is earned by an ordinary descent of residue difference
+minus one immediately following a marked increasing pair. The augmented
+rate closes at length 48, with 19,959,168 histories and intercept 40.
+The Python verifier checks the complete patterns at all 250,324
+colorings, and keeps one ordinary descent at each bichromatic closing.
+The bound in (565) is floor(T_n/3 + (16+sqrt(22))*n/108 + 2661).
+Its evaluator takes the irrational floor by integer square root.
+
+Additional descents ending at third-type movers, (571)
+
+python3 -B verify_effective_guard_bound.py
+python3 -B verify_effective_guard_bound.py --size 1000000 10000000
+
+The verifier accounts for descents ending at double closings alone in
+the old coloring inequalities. Among its 250,324 colorings at 46,225
+seams, it checks 2,076 monochromatic and 3,628 bichromatic long ears,
+and 40,952 distinct occurrences of an additional third-site descent.
+The bound for every n >= 12 is floor(T_n/3 + 4*n/21 + 2945). It gives
+83,333,526,754 and 8,333,335,241,040 at one and ten million sites.
+
+Empty gaps ending at third-type sites, (572)
+
+python3 -B verify_effective_guard_bound.py
+python3 -B verify_effective_guard_bound.py --size 1000000 10000000
+
+Each gap ending at a third-type site is unavailable at a double closing.
+The verifier checks this incidence and the two descent counts on all
+250,324 colorings. An exact square expansion covers 39/100 <= F/n <=
+41/100. Outside that slab the rational box test visits 9,713 boxes,
+with maximum depth 31. The all-size bound for n >= 12 is
+floor(T_n/3 + 17*n/90 + 3382). Its values at one and ten million sites
+are 83,333,525,604 and 8,333,335,225,604 respectively.

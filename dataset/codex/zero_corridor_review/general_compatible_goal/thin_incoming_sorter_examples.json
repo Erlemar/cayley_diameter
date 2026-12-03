@@ -1,0 +1,1145 @@
+[
+  {
+    "source": [
+      -2,
+      0,
+      5,
+      1,
+      3,
+      8
+    ],
+    "source_code": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      3
+    ],
+    "start": 1,
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      1,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_pair",
+        "core": 4,
+        "examined": 1,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 4,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage",
+    "case": "isolated_then_double_zero"
+  },
+  {
+    "source": [
+      -3,
+      -2,
+      5,
+      0,
+      7,
+      8
+    ],
+    "source_code": [
+      0,
+      0,
+      3,
+      0,
+      3,
+      3
+    ],
+    "start": 1,
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "changes": [
+      1,
+      -3,
+      -3,
+      -1,
+      -3
+    ],
+    "moves": 5,
+    "waste": 6,
+    "rounds": 0,
+    "sweeps": [
+      {
+        "core": 4,
+        "packet": 1,
+        "core_code": [
+          3,
+          3,
+          1
+        ],
+        "perfect_jumps": 0,
+        "examined": 0
+      }
+    ],
+    "normalization_moves": 5,
+    "scope": "compatible source containing the stated six-cell motif",
+    "case": "one_run_then_two_run"
+  },
+  {
+    "source": [
+      -3,
+      4,
+      -1,
+      6,
+      1,
+      8
+    ],
+    "source_code": [
+      0,
+      3,
+      0,
+      3,
+      0,
+      3
+    ],
+    "path": [
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 5,
+    "waste": 6,
+    "rounds": [
+      {
+        "height": 3,
+        "anchor": 0,
+        "word_offset": 2,
+        "action": "close"
+      }
+    ],
+    "scope": "all-height alternating fixed-lift construction",
+    "case": "alternating"
+  },
+  {
+    "source": [
+      -6,
+      4,
+      5,
+      -3,
+      7,
+      8
+    ],
+    "source_code": [
+      0,
+      3,
+      3,
+      0,
+      3,
+      3
+    ],
+    "path": [
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "changes": [
+      3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 6,
+    "case": "two_run_then_single_zero",
+    "scope": "all binary arrangements with positive runs <=2; not arbitrary binary coverage"
+  },
+  {
+    "source": [
+      -4,
+      -3,
+      5,
+      6,
+      0,
+      8,
+      9
+    ],
+    "source_code": [
+      0,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3
+    ],
+    "start": 6,
+    "path": [
+      [
+        6,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -3,
+      -1,
+      -1,
+      -3
+    ],
+    "moves": 6,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 2,
+        "examined": 1,
+        "word_offset": 1
+      }
+    ],
+    "normalization_moves": 6,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage",
+    "case": "two_run_then_double_zero"
+  },
+  {
+    "source": [
+      6,
+      -1,
+      1,
+      5,
+      2,
+      3,
+      9,
+      4,
+      7,
+      12,
+      8,
+      10,
+      15,
+      11,
+      13,
+      18,
+      14,
+      16
+    ],
+    "source_code": [
+      6,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "incoming_maximum": 3,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 7,
+    "waste": 0,
+    "case": "perfect_packet",
+    "normal_maximum": null,
+    "scope": "every minimum compatible source with maximum incoming <=4"
+  },
+  {
+    "source": [
+      -2,
+      0,
+      8,
+      1,
+      3,
+      7,
+      4,
+      5,
+      11,
+      6,
+      9,
+      14,
+      10,
+      12,
+      17,
+      13,
+      15,
+      20
+    ],
+    "source_code": [
+      0,
+      0,
+      6,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3
+    ],
+    "incoming_maximum": 3,
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 7,
+    "waste": 0,
+    "case": "perfect_packet",
+    "normal_maximum": null,
+    "scope": "every minimum compatible source with maximum incoming <=4"
+  },
+  {
+    "source": [
+      12,
+      -1,
+      1,
+      5,
+      2,
+      3,
+      8,
+      4,
+      6,
+      11,
+      7,
+      9,
+      15,
+      10,
+      13,
+      18,
+      14,
+      16
+    ],
+    "source_code": [
+      12,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "incoming_maximum": 3,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 9,
+    "waste": 0,
+    "case": "perfect_packet",
+    "normal_maximum": null,
+    "scope": "every minimum compatible source with maximum incoming <=4"
+  },
+  {
+    "source": [
+      -2,
+      0,
+      14,
+      1,
+      3,
+      7,
+      4,
+      5,
+      10,
+      6,
+      8,
+      13,
+      9,
+      11,
+      17,
+      12,
+      15,
+      20
+    ],
+    "source_code": [
+      0,
+      0,
+      12,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3
+    ],
+    "incoming_maximum": 3,
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 9,
+    "waste": 0,
+    "case": "perfect_packet",
+    "normal_maximum": null,
+    "scope": "every minimum compatible source with maximum incoming <=4"
+  },
+  {
+    "source": [
+      6,
+      -1,
+      1,
+      5,
+      2,
+      3,
+      9,
+      4,
+      7,
+      12,
+      8,
+      10,
+      15,
+      11,
+      13,
+      18,
+      14,
+      16,
+      21,
+      17,
+      19,
+      24,
+      20,
+      22,
+      27,
+      23,
+      25,
+      30,
+      26,
+      28,
+      33,
+      29,
+      31,
+      36,
+      32,
+      34
+    ],
+    "source_code": [
+      6,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "incoming_maximum": 3,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        30,
+        1
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 13,
+    "waste": 0,
+    "case": "perfect_packet",
+    "normal_maximum": null,
+    "scope": "every minimum compatible source with maximum incoming <=4"
+  },
+  {
+    "source": [
+      -2,
+      0,
+      8,
+      1,
+      3,
+      7,
+      4,
+      5,
+      11,
+      6,
+      9,
+      14,
+      10,
+      12,
+      17,
+      13,
+      15,
+      20,
+      16,
+      18,
+      23,
+      19,
+      21,
+      26,
+      22,
+      24,
+      29,
+      25,
+      27,
+      32,
+      28,
+      30,
+      35,
+      31,
+      33,
+      38
+    ],
+    "source_code": [
+      0,
+      0,
+      6,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3
+    ],
+    "incoming_maximum": 3,
+    "path": [
+      [
+        2,
+        1
+      ],
+      [
+        35,
+        1
+      ],
+      [
+        32,
+        1
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        26,
+        1
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 13,
+    "waste": 0,
+    "case": "perfect_packet",
+    "normal_maximum": null,
+    "scope": "every minimum compatible source with maximum incoming <=4"
+  },
+  {
+    "source": [
+      12,
+      -1,
+      1,
+      5,
+      2,
+      3,
+      8,
+      4,
+      6,
+      11,
+      7,
+      9,
+      15,
+      10,
+      13,
+      18,
+      14,
+      16,
+      21,
+      17,
+      19,
+      24,
+      20,
+      22,
+      27,
+      23,
+      25,
+      30,
+      26,
+      28,
+      33,
+      29,
+      31,
+      36,
+      32,
+      34
+    ],
+    "source_code": [
+      12,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "incoming_maximum": 3,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        30,
+        1
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 15,
+    "waste": 0,
+    "case": "perfect_packet",
+    "normal_maximum": null,
+    "scope": "every minimum compatible source with maximum incoming <=4"
+  }
+]

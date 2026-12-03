@@ -1,0 +1,7 @@
+# Budget, statistic, inclusive bound, and replay counts. The maximum travel is 210.
+# Travel columns give starting masks, visits, priced prefixes, and physical terminal tests.
+# Deficit columns give signed terminals and physical terminal tests.
+37 travel 123 12500 17487900147 7496098568 15092483
+38 travel 134 23218 1596985214 410863307 326115
+37 deficit 26 578563418 542062571
+38 deficit 30 19687064 3815978

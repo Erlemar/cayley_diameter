@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "checked_words": 60,
+  "literal_moves": 3987,
+  "wrapped_moves": 484,
+  "maximum_local_height": 30,
+  "maximum_period": 60,
+  "verification": "literal periodic inversion counts and exact both-direction target replay",
+  "scope": "all-height run-five motif; no universal compatible or diameter claim",
+  "digest": "eae076cb3aa11507eb1ff184511fdb2888c9b858cf514326e97454d3c5fa8e18",
+  "constructor_sha256": "d8e0cc97362c37e759d1217f39c7c09fa70ad2f769c1fc15abf156b02905efdc"
+}

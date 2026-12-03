@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "checked_mixed_cyclic_normal_forms": 3033,
+  "periods": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "minimum_observed_incoming": 5,
+  "tight_five_witness": {
+    "n": 6,
+    "code": [
+      0,
+      0,
+      6,
+      0,
+      3,
+      6
+    ],
+    "lift": [
+      -5,
+      -3,
+      8,
+      -2,
+      6,
+      11
+    ],
+    "incoming": [
+      5,
+      4,
+      0,
+      5,
+      1,
+      0
+    ]
+  },
+  "scope": "independent finite guard of the analytic M6 lower-code exclusion; not a universal completion"
+}

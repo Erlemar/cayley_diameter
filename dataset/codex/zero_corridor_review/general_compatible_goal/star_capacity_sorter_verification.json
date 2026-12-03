@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "verified_minimum_words": 294,
+  "literal_moves": 139682,
+  "wrapped_moves": 3012,
+  "maximum_codes": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24,
+    30,
+    60,
+    90,
+    120
+  ],
+  "case_counts": {
+    "ordered_pair": 167,
+    "first_r2_core": 117,
+    "last_r2_core": 4,
+    "height_three_base": 6
+  },
+  "skipped_outside_hypotheses": 38,
+  "verification": "literal periodic outgoing code and full both-direction affine replay",
+  "scope": "all-height normalized star-capacity strip; universal compatible source remains open",
+  "digest": "548ccbaa533fe929fa8f89d2e3b2f298cdc7885fe76b2e07c29c71ea759aee85",
+  "constructor_sha256": "a25e3c76a5b0b6c32de25a4569be6475427acad8be9dc66e078f2f5080b29098"
+}

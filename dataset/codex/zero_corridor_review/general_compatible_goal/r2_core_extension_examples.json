@@ -1,0 +1,1188 @@
+[
+  {
+    "source": [
+      3,
+      0,
+      4,
+      1,
+      2,
+      5
+    ],
+    "source_code": [
+      3,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "path": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3
+    ],
+    "moves": 3,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      2,
+      -1,
+      0,
+      3,
+      7,
+      4
+    ],
+    "source_code": [
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "core_start": 4,
+    "path": [
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3
+    ],
+    "moves": 3,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      6,
+      -1,
+      3,
+      1,
+      2,
+      4
+    ],
+    "source_code": [
+      6,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "path": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      1,
+      -1,
+      0,
+      2,
+      10,
+      3
+    ],
+    "source_code": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      0
+    ],
+    "core_start": 4,
+    "path": [
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      12,
+      -2,
+      2,
+      -1,
+      1,
+      3
+    ],
+    "source_code": [
+      12,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "path": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      0,
+      -3,
+      -1,
+      1,
+      16,
+      2
+    ],
+    "source_code": [
+      2,
+      0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "core_start": 4,
+    "path": [
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 4,
+    "normalization_moves": 3,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      3,
+      4,
+      2,
+      0,
+      1,
+      5
+    ],
+    "source_code": [
+      3,
+      3,
+      2,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 4,
+    "events": [
+      {
+        "kind": "close_positive_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      0,
+      -2,
+      -1,
+      3,
+      7,
+      8
+    ],
+    "source_code": [
+      2,
+      0,
+      0,
+      0,
+      3,
+      3
+    ],
+    "core_start": 4,
+    "path": [
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 4,
+    "waste": 4,
+    "normalization_moves": 4,
+    "events": [
+      {
+        "kind": "close_positive_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      15,
+      -1,
+      16,
+      -6,
+      -5,
+      -4
+    ],
+    "source_code": [
+      15,
+      3,
+      14,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "path": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -1,
+      -3
+    ],
+    "moves": 12,
+    "waste": 4,
+    "normalization_moves": 12,
+    "events": [
+      {
+        "kind": "shift_positive_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 3
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 5
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 7
+      },
+      {
+        "kind": "close_zero_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 9
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      14,
+      -8,
+      -7,
+      -6,
+      19,
+      3
+    ],
+    "source_code": [
+      14,
+      0,
+      0,
+      0,
+      15,
+      3
+    ],
+    "core_start": 4,
+    "path": [
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -1,
+      -3
+    ],
+    "moves": 12,
+    "waste": 4,
+    "normalization_moves": 12,
+    "events": [
+      {
+        "kind": "shift_positive_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 3
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 5
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 7
+      },
+      {
+        "kind": "close_zero_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 9
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      18,
+      -2,
+      15,
+      -7,
+      -5,
+      -4
+    ],
+    "source_code": [
+      18,
+      3,
+      14,
+      0,
+      0,
+      0
+    ],
+    "core_start": 0,
+    "path": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 13,
+    "waste": 4,
+    "normalization_moves": 12,
+    "events": [
+      {
+        "kind": "shift_positive_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 3
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 5
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 7
+      },
+      {
+        "kind": "close_zero_middle",
+        "core": 0,
+        "examined": 0,
+        "word_offset": 9
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      13,
+      -9,
+      -7,
+      -6,
+      22,
+      2
+    ],
+    "source_code": [
+      14,
+      0,
+      0,
+      0,
+      18,
+      3
+    ],
+    "core_start": 4,
+    "path": [
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "changes": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 13,
+    "waste": 4,
+    "normalization_moves": 12,
+    "events": [
+      {
+        "kind": "shift_positive_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 0
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 3
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 5
+      },
+      {
+        "kind": "shift_zero_middle",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 7
+      },
+      {
+        "kind": "close_zero_middle",
+        "core": 4,
+        "examined": 0,
+        "word_offset": 9
+      }
+    ],
+    "scope": "one extended r2 core; physical use requires its actual length budget"
+  },
+  {
+    "source": [
+      3,
+      -2,
+      -1,
+      6,
+      7,
+      2
+    ],
+    "source_code": [
+      3,
+      0,
+      0,
+      3,
+      3,
+      0
+    ],
+    "start": 0,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -1,
+      -3
+    ],
+    "moves": 5,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 5,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  },
+  {
+    "source": [
+      -3,
+      4,
+      5,
+      0,
+      7,
+      2
+    ],
+    "source_code": [
+      0,
+      3,
+      3,
+      0,
+      3,
+      0
+    ],
+    "start": 4,
+    "path": [
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -1,
+      -3
+    ],
+    "moves": 5,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 5,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  },
+  {
+    "source": [
+      2,
+      -2,
+      -1,
+      9,
+      6,
+      1
+    ],
+    "source_code": [
+      3,
+      0,
+      0,
+      6,
+      3,
+      0
+    ],
+    "start": 0,
+    "path": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 3,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 5,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  },
+  {
+    "source": [
+      -3,
+      7,
+      4,
+      -1,
+      6,
+      2
+    ],
+    "source_code": [
+      0,
+      6,
+      3,
+      0,
+      3,
+      0
+    ],
+    "start": 4,
+    "path": [
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "changes": [
+      -1,
+      -3,
+      -1,
+      -1,
+      -3,
+      -3
+    ],
+    "moves": 6,
+    "waste": 6,
+    "events": [
+      {
+        "kind": "close_zero_middle",
+        "core": 1,
+        "examined": 0,
+        "word_offset": 0
+      }
+    ],
+    "normalization_moves": 5,
+    "scope": "all-height compatible motif; not arbitrary compatible-source coverage"
+  }
+]

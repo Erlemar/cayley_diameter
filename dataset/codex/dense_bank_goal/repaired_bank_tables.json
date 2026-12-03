@@ -1,0 +1,16 @@
+{
+  "added_rows": 204,
+  "local_required_columns": 216,
+  "local_columns_complete": false,
+  "maximum_minimum_bulk": 12,
+  "maximum_support": 23,
+  "source_catalogue": "repair6_bucket_catalogue.json",
+  "source_catalogue_sha256": "f64f95d38f227b99daad087f2efe8080505b87eab4a57cc42c1caf0d7c7819f3",
+  "direct_table_sha256": "adeeff480cfb0b7a1c4a67870c4eb9ea5377c2c0b7c19db51f4ab2ad17e1b53c",
+  "reflected_table_sha256": "17a74c83ae8f0c1cad69b777a10d0bde95cdf13f9422421b967fa23cd61fa868",
+  "original_atlas_sha256": "212740c90ae811b34ced9f92e6036a4d762ef0ea9996e8369e43b71c830289aa",
+  "original_table_sha256": "48d09c252fd3e3ce90d587809db8f1273c77153e66ed9bf953d56008b1d89559",
+  "reflected_acceptance": "T_ref(w)=transpose(T(reverse_with_A_B_swapped(w))); separate picture only",
+  "source_quota": "Each selected direct or reflected schedule independently telescopes R to h",
+  "scope": "available-kernel language snapshot; no universal closure claim"
+}

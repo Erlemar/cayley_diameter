@@ -1,0 +1,57 @@
+--- agy_branch/certify_two_guard_full_mask.cpp
++++ certify_fixed_run.cpp
+@@ -980,7 +980,7 @@
+ }
+ 
+ void prove_3phase_PDN(const Claims4Table& ts, int scale, int wP, int wNplus, int wD, int wNminus,
+-                      int expected_ic, unsigned nthreads) {
++                      int expected_ic, unsigned nthreads, bool fixed_run = false) {
+     auto t0 = std::chrono::steady_clock::now();
+     constexpr int NUM_R = 2187;
+     constexpr int NUM_SUB = 32 * 4;
+@@ -1051,6 +1051,9 @@
+                                 if (s > 2 && lbit != prev_bit_req) continue;
+                                 if (s == 2 && (last_kind != 0 || prev_bit_req != 0)) continue;
+                                 if ((last_kind == 2 && kind == 3) || (last_kind == 3 && kind == 2)) continue;
++                                // A marked ascent immediately before a residue-minus-one ordinary descent.
++                                const int run_bonus = fixed_run && s >= 3 && last_kind == 2 &&
++                                                      kind == 0 && nr == (prev_r + 2) % 3;
+                                 int cl = (s == 2) ? (kind >= 2 ? 1 : 0) : (2 * (last_kind >= 2) + (kind >= 2));
+                                 for (int top_b = 0; top_b < 2; ++top_b) {
+                                     int b_old5 = (top_b << 4) | b_low4;
+@@ -1066,7 +1069,7 @@
+                                             std::copy_n(old.begin() + start + 1, W - 1, h.begin() + start);
+                                             h[start + W - 1] = best;
+                                         }
+-                                        for (int j = 0; j < W; ++j) h[j] += reward;
++                                        for (int j = 0; j < W; ++j) h[j] += reward + run_bonus;
+                                         retain3(dvec, h);
+                                     }
+                                 }
+@@ -1122,6 +1125,12 @@
+                 double el = std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count();
+                 if (max_ic != expected_ic)
+                     throw std::runtime_error("unexpected 3-phase intercept: got " + std::to_string(max_ic));
++                if (fixed_run) {
++                    if (s != 48 || tot_ear != 19959168) throw std::runtime_error("unexpected fixed-run closure");
++                    std::printf("2*sum(C) + 2P + N_+ + 3D + N_- + R <= 6s + %d"
++                                " (length %d, %zu histories)\n", max_ic, s, tot_ear);
++                    return;
++                }
+                 std::printf("  [PASS 3-PHASE] %d*(C0+C1+C2) + %d*P + %d*N_+ + %d*D + %d*N_- <= %d*s + %d\n"
+                             "                 (closed at s=%d, %zu normalized histories, %.1fs).\n",
+                             scale, wP, wNplus, wD, wNminus, 3 * scale, max_ic, s, tot_ear, el);
+@@ -1237,6 +1246,13 @@
+             run_verify_table(argv[2], argv[3]);
+             return 0;
+         }
++        if (mode == "verify-fixed-run") {
++            if (argc != 3) { usage(argv[0]); return 1; }
++            Claims4Table ts(argv[2]);
++            unsigned workers = std::min(10u, std::max(1u, std::thread::hardware_concurrency()));
++            prove_3phase_PDN(ts, 2, 2, 1, 3, 1, 40, workers, true);
++            return 0;
++        }
+         if (mode == "verify-rates") {
+             if (argc != 3) { usage(argv[0]); return 1; }
+             run_verify_rates(argv[2]);

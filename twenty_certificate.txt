@@ -1,0 +1,319 @@
+Wrapped consecutive four-cycles on twenty fixed, labeled sites
+
+Proved exact value: D_4(20) = 34. Every odd input sorts within 33 and the
+half-turn has distance 34. The cap-34 certificate is at the end of this file. See wrapped4_upper_bound.tex for the lemmas.
+
+Build certify_packet.cpp and certify_twenty.cpp with -O3 -std=c++17 and thread
+support. DIR is an existing directory. Use the same byte order for all commands.
+The seven child tables can be reused from the earlier finite certificates.
+
+for b in 0 1 2 3 4 5 6; do
+  ./certify_packet build DIR "$b"
+  ./certify_twenty build DIR "$b" 8
+  ./certify_twenty tape DIR "$b"
+  ./certify_twenty audit DIR "$b"
+  ./certify_twenty ordered DIR "$b" 8
+  ./certify_twenty ordered-audit DIR "$b" 6
+done
+./certify_twenty raw DIR 0
+./certify_twenty language DIR 38 8 5
+./certify_twenty refine DIR 38 3 8 language inverse
+./certify_twenty classes DIR 38 1055 8 inverse small
+./certify_twenty refine DIR 38 3 8 small smallcore
+./certify_twenty cover DIR 38 8 -1 smallcore
+./certify_twenty csp DIR 38 8 2 smallcore
+./certify_twenty replay DIR 10000
+./certify_twenty word DIR 38
+
+Input on the last command is a row of twenty zero-based labels. A positive
+letter rotates its four-window left. Every returned word is replayed on the
+full labeled input. Only the public word command uses the final parity step.
+
+Built 317444400 quotient paths at offset 0
+Audited 317444400 quotient paths at offset 0
+Built 317444400 quotient paths at offset 1
+Audited 317444400 quotient paths at offset 1
+Built 317444400 quotient paths at offset 2
+Audited 317444400 quotient paths at offset 2
+Built 317444400 quotient paths at offset 3
+Audited 317444400 quotient paths at offset 3
+Built 317444400 quotient paths at offset 4
+Audited 317444400 quotient paths at offset 4
+Built 317444400 quotient paths at offset 5
+Audited 317444400 quotient paths at offset 5
+Built 317444400 quotient paths at offset 6
+Audited 317444400 quotient paths at offset 6
+
+Ordered paths at offset 0 checked 5079110400 invalid 0
+Ordered paths at offset 1 checked 5079110400 invalid 0
+Ordered paths at offset 2 checked 5079110400 invalid 0
+Ordered paths at offset 3 checked 5079110400 invalid 0
+Ordered paths at offset 4 checked 5079110400 invalid 0
+Ordered paths at offset 5 checked 5079110400 invalid 0
+Ordered paths at offset 6 checked 5079110400 invalid 0
+
+Guaranteed 23 ordered windows 1
+Guaranteed 24 ordered windows 90
+Guaranteed 25 ordered windows 2511
+Guaranteed 26 ordered windows 39155
+Guaranteed 27 ordered windows 400028
+Guaranteed 28 ordered windows 2853598
+Guaranteed 29 ordered windows 14610982
+Guaranteed 30 ordered windows 55208180
+Guaranteed 31 ordered windows 158653682
+Guaranteed 32 ordered windows 355587659
+Guaranteed 33 ordered windows 632370922
+Guaranteed 34 ordered windows 899356274
+Guaranteed 35 ordered windows 1019901330
+Guaranteed 36 ordered windows 908571114
+Guaranteed 37 ordered windows 616485086
+Guaranteed 38 ordered windows 300707051
+Guaranteed 39 ordered windows 95586831
+Guaranteed 40 ordered windows 17271532
+Guaranteed 41 ordered windows 1469380
+Guaranteed 42 ordered windows 34882
+Guaranteed 43 ordered windows 112
+
+Initial ordered windows 114362737
+Removed 19296887 windows
+Removed 25198036 windows
+Removed 10061555 windows
+Removed 3795453 windows
+Removed 1060160 windows
+Remaining 54950646
+
+Absent inverse signatures 4507281 dead ends or reflections 260339
+Absent inverse signatures 274048 dead ends or reflections 234914
+Absent inverse signatures 30425 dead ends or reflections 101185
+Remaining 49542454
+
+Tail budget 1055 attempted 18999826 passed 18999826 trie nodes 60734753 full leaves 1069235 physical tests 22816
+Remaining 11985516
+
+Absent inverse signatures 3092821 dead ends or reflections 1952361
+Absent inverse signatures 1417031 dead ends or reflections 1356262
+Absent inverse signatures 403623 dead ends or reflections 447936
+Remaining 3315482
+
+Prefix masks 77520 nodes 1400825477 orbits 156235547 orbit sum 12475028876 unresolved 0
+
+Constraint search nodes 498428432 orbits 156235547 orbit sum 12475028876 unresolved 0
+
+Physically replayed 20000 projected words, maximum length 43
+
+
+Certificate at cap 36, from the same seven pairs of projection tables
+./certify_twenty language DIR 36 6 2
+./certify_twenty classes DIR 36 1055 6 language first
+./certify_twenty refine DIR 36 3 6 first firstcore
+./certify_twenty classes DIR 36 12951 8 firstcore second
+./certify_twenty refine DIR 36 3 8 second secondcore
+./certify_twenty classes DIR 36 61818 8 secondcore third
+./certify_twenty refine DIR 36 3 8 third thirdcore
+./certify_twenty classes DIR 36 222502 8 thirdcore fourth
+./certify_twenty refine DIR 36 3 8 fourth fourthcore
+./certify_twenty classes DIR 36 1974833 8 fourthcore fifth
+./certify_twenty refine DIR 36 4 8 fifth fifthcore
+./certify_twenty cover DIR 36 8 -1 fifthcore
+./certify_twenty csp DIR 36 6 2 fifthcore
+
+Initial ordered windows 1031554874
+Removed 41273348 windows
+Removed 51197674 windows
+Remaining 939083852
+Tail budget 1055 attempted 310168961 passed 310168961 trie nodes 2552082350 full leaves 925450903 physical tests 44877606
+Remaining 329116724
+Absent inverse signatures 23243665 dead ends or reflections 26037562
+Absent inverse signatures 7315876 dead ends or reflections 28421951
+Absent inverse signatures 1277065 dead ends or reflections 9274689
+Remaining 233545916
+Tail budget 12951 attempted 41077340 passed 41077340 trie nodes 3598283201 full leaves 2520700516 physical tests 54465395
+Remaining 152550162
+Absent inverse signatures 3955319 dead ends or reflections 11872194
+Absent inverse signatures 1338954 dead ends or reflections 12689247
+Absent inverse signatures 482574 dead ends or reflections 4618182
+Remaining 117593692
+Tail budget 61818 attempted 20484627 passed 20484627 trie nodes 6460696471 full leaves 5805915764 physical tests 232260071
+Remaining 77283837
+Absent inverse signatures 4141211 dead ends or reflections 6999844
+Absent inverse signatures 2082950 dead ends or reflections 7986438
+Absent inverse signatures 829907 dead ends or reflections 3335754
+Remaining 51907733
+Tail budget 222502 attempted 13269107 passed 13269107 trie nodes 4076876315 full leaves 2896472556 physical tests 40453779
+Remaining 26084595
+Absent inverse signatures 3065502 dead ends or reflections 3402672
+Absent inverse signatures 1551775 dead ends or reflections 3185038
+Absent inverse signatures 569478 dead ends or reflections 1235879
+Remaining 13074251
+Tail budget 1974833 attempted 4798873 passed 4798873 trie nodes 4454986155 full leaves 3078420905 physical tests 83878248
+Remaining 3885187
+Absent inverse signatures 1302202 dead ends or reflections 607912
+Absent inverse signatures 451600 dead ends or reflections 387303
+Absent inverse signatures 157377 dead ends or reflections 132886
+Absent inverse signatures 57657 dead ends or reflections 64428
+Remaining 723822
+Prefix masks 77520 nodes 196830222 orbits 22557513 orbit sum 1795152667 unresolved 0
+Constraint search nodes 74180007 orbits 22557513 orbit sum 1795152667 unresolved 0
+
+
+Half-turn input on twenty sites
+10 11 12 13 14 15 16 17 18 19 0 1 2 3 4 5 6 7 8 9
+Sorting length and signed one-based starts
+34 13 17 16 -18 -10 -11 -12 9 8 7 6 5 -13 -14 -15 12 11 10 9 8 1 4 20 -16 19 18 17 -13 16 15 14 -10 13 12
+
+SHA-256 of all proof tables used above
+846153dea0580f0c4f3f011a0d67a366e3a0af015542415fd690d4937f0a9799 w4_packet_radius_0.bin
+1a47a62d27d255e36f41b2aa623f5b9384e234a9ea8548a8a4d0c91c59a6026b w4_packet_radius_1.bin
+705cffc95700e8a59339c49d1e844564f74fbf97debf7f7f200bedecc7ac20dc w4_packet_radius_2.bin
+a263aa99d134fc50bda67090b0492ecf072c14bd601833b7300bed2725db39dc w4_packet_radius_3.bin
+f3b332ce08f918810305441bce35bec016c486165b83f43461846802e6d1c62e w4_packet_radius_4.bin
+edd08b3b1bcf74e7492e2761ce4314f5facab8808c0a59dcbc06315395aa50d6 w4_packet_radius_5.bin
+9c7ccd183df88150c10ca1cab757e074c5f022f99254e6d86081a865aa877a28 w4_packet_radius_6.bin
+9bc553a0b7e6c687e00d4cf8e6231d846696d404cec63a6600fbf8a8cd62e5cf w4_twenty_cost_0.bin
+7d5ea986362075268db7a2e4c19285e5ee004176e7d978d637d7d1f3c12244ae w4_twenty_cost_1.bin
+4287589cb4ed2d2a4cb6cef2ad104f0f71ad6f3387d8899d0457f287b9d7805c w4_twenty_cost_2.bin
+13c37a29a825890cf606ef258f66da51772c9d95115dcbb140b275a26f5926b6 w4_twenty_cost_3.bin
+4f223de0be9ed038f13aa8a5ec9b6d973bbb60d8cba9383665c5affc0fd40aa5 w4_twenty_cost_4.bin
+596b9c1fa3cb0b86272e109ddf4be160e83fa0daaaf2af0ea5ba437429c1950b w4_twenty_cost_5.bin
+3323065007eb434c1044d27f4d853f35ded8b2b6a68805cf10f1cb1abe716f8b w4_twenty_cost_6.bin
+a31daaee41a6404cc5fe35088599d3a06a807338c44e7d855709a8770e996fe6 w4_twenty_back_0.bin
+f3d8cd956ba64c6242011094ce606afad6b44d8a721c9fd0e9eaca9d7bdbd8ce w4_twenty_back_1.bin
+303395754e287f24479d941982c292cddaf0d61a250e9908aec5b98d80c6936d w4_twenty_back_2.bin
+71b07d4a97b9753a5e17d3a04fe8315fab6ade12df66c2f0772c8ec75a582414 w4_twenty_back_3.bin
+673723ea34ea4661c381078432925002ec5dca6ace5bf3c3e4286712dd5d9cd7 w4_twenty_back_4.bin
+954351e122d0f916e46656db4904491fa515084c83ef994233e04429712489bd w4_twenty_back_5.bin
+11cd863cda624aa22b218e07bcb0e62ce9a8d57f440670153cdf0258b56cf285 w4_twenty_back_6.bin
+0e5e2867f34369120b5e596c9b268d930070b95452901730935aa10462fa96aa w4_twenty_tape_0.bin
+69048c6957eadb12615bc81da76bbad9580295d40b06b0feeb12d563c592b800 w4_twenty_tape_1.bin
+30770f0110fbe3012ae7cae33a0bafe04969d893db28e1352880aeccb26b3ae0 w4_twenty_tape_2.bin
+d568a4aa94728a306f5a2453aca173aa1200fe92912b8c1ccb162e4fc70ea2f9 w4_twenty_tape_3.bin
+9739d99f8e73520d07ce84dcb51ea4677f4b27587c8d58a773af2a2bc418590b w4_twenty_tape_4.bin
+62244498a969f7e802e3d7591171e8657de2f48057187940c7d8fae1e6cc2841 w4_twenty_tape_5.bin
+f47e0ff42595b0172ba1f7568f80e9aa2f52acb84154984d5f1c1a8709a6c872 w4_twenty_tape_6.bin
+2bcf50bee1469ac8f7886a89864237c7f7237de8f08bd1ac7198e2da04597886 w4_twenty_ordered_0.bin
+aa975121ee15933c263c0bb8a17e13397d635ae0959690ca530c8f96a7f40da3 w4_twenty_ordered_1.bin
+77c1780378a9f5ecb9a097447d1189eceb40066340197a9a33b02f51907408bc w4_twenty_ordered_2.bin
+1c7ffd5e7237c4f39aded3fbb0915891c3d7b700924824de340258a3af49b67c w4_twenty_ordered_3.bin
+c463afc5e16e29d58476c17e14dabe668e6606ee0ba62f8474d69c781fddf182 w4_twenty_ordered_4.bin
+88ff55b73657aa6261eb40c2e8a00ece25e33a0c5d5053f0bebab5185342e015 w4_twenty_ordered_5.bin
+d834223a49bcc1b3b1b60be2a27486b7d19f61e5e1923e70219f0f86226d3f48 w4_twenty_ordered_6.bin
+f16a9db94a405eb7a0977cd1291cf06ac8d43ccc7d7d040fc72cca123463b487 w4_twenty_raw_0.bin
+a117c1f1d6b24c16cca219e95e986eff85e3ff940b522e2c5a914dad066eda9a w4_twenty_language_38.bin
+339c5fa4820d8c62e173e8341cd495548dee45cbf5b231aa04e7c6f3b6b373a8 w4_twenty_inverse_38.bin
+0d9386e870b96dcd7a55e36a0db9518854823d2df263f37f3d8256a839588d80 w4_twenty_small_38.bin
+317992a3e0947ce49d5aefddd81b18154c168777aa82605f526b9313ab5b9466 w4_twenty_smallcore_38.bin
+
+SHA-256 of cap-36 proof stages
+a27f82f62c0bf5ea334f54bac4c5399c87feb1b9558abff277501907245a75e7 w4_twenty_language_36.bin
+59071844c3b3e2014cb8c4766dadebf9c783a6677d2f4ade43c8d5b36af977a9 w4_twenty_first_36.bin
+1b9a46c2392c8c7132aa55423d7176ca22a7435633c0d8ec121c41c4f104614c w4_twenty_firstcore_36.bin
+0fe60994be38543e2ee9703a23fe627e98643d76bd38b70df2ff464c49b85763 w4_twenty_second_36.bin
+488faa200281d83c1d367f36c43558aba708b434a15692e1947958330946aa5b w4_twenty_secondcore_36.bin
+b8fafa77b6b85fd4969bee9d94b4e558bb0356f0be31926f54e636b0dcf23510 w4_twenty_third_36.bin
+6d74ab2f4244f100b7b7924283e80cbdb3eb1b470b3c293e83c1a2b9ed71ff9d w4_twenty_thirdcore_36.bin
+aff7a51eba641017fd5a51f49089a1b23d0991763ab000fd26de6a9b8cfacfb8 w4_twenty_fourth_36.bin
+ecbee7b49f14a91a34732ddd78d131921d5635a070516cbb6169b3f3948b73aa w4_twenty_fourthcore_36.bin
+e8dceb36e6b4dd682dbb2b3d98873a9340b062b71ac4049bba06e3973e594f7c w4_twenty_fifth_36.bin
+4266215f8915fb766afe99134335f4e34ef57ac492cd443f0b35cb62bb590ce5 w4_twenty_fifthcore_36.bin
+
+Cap 35
+
+The reference run proved the even permutations have words of length at most
+34. One additional turn covers every odd permutation. Both independent walks
+used the same final set of 662111 potentially exceptional ordered windows.
+
+The compressed reference table is twenty_cap35_windows.bin.gz. After building
+the base route tables, expand it in a fresh table directory as follows to
+repeat the final two traversals. The full cold pipeline below also reconstructs
+the intermediate exclusion arguments.
+
+gzip -dc twenty_cap35_windows.bin.gz > DIR/w4_twenty_seventhcore_35.bin
+./certify_twenty cover DIR 35 6 -1 seventhcore
+Prefix masks 77520 nodes 187638056 orbits 21187738 orbit sum 1686057705 unresolved 0
+./certify_twenty csp DIR 35 7 2 seventhcore
+Constraint search nodes 69666114 orbits 21187738 orbit sum 1686057705 unresolved 0
+
+7a0370894528db10d21b96719cf0e6c47385721f7bf1c8601aad562658abe52f w4_twenty_seventhcore_35.bin
+414ce73ad24605b8b0df73be8756cb3b33c2bd1e8135631b60e1dded24d65611 w4_twenty_ninefull2core_34.bin
+
+To regenerate an exhaustive cap-35 proof from the seven base route tables,
+use Python 3.10 or later and the current C++17 executable.
+
+python3 replay_twenty_35.py ./certify_twenty DIR --threads 6
+
+The portable replay serializes the early same-cap and lower-cap filters.
+The reference run interleaved them and intersected separate sound outputs.
+The remaining language of the serialized calculation may therefore be smaller.
+Its two final traversal commands both require zero unresolved representatives.
+The following commands and counts give the final part of the reference run.
+
+./certify_twenty classes DIR 35 1974833 7 four9core fifth dual
+Tail budget 1974833 attempted 26095542 passed 26095542 trie nodes 94576543043 full leaves 90643777084 physical tests 3194531504
+Remaining 30739668
+./certify_twenty nine DIR 35 fifth ninefull2core fifthnine 3 6 square
+Remaining 16171645
+./certify_twenty refine DIR 35 6 6 fifthnine fifthninecore
+Remaining 12362610
+./certify_twenty nine DIR 35 fifthninecore ninefull2core fivesquare2 5 6 square
+Remaining 12040808
+./certify_twenty refine DIR 35 8 6 fivesquare2 fivesquare2core
+Remaining 11896234
+./certify_twenty classes DIR 35 5152167 7 fivesquare2core sixth dual
+Tail budget 5152167 attempted 2218915 passed 2218915 trie nodes 9075531366 full leaves 6702669921 physical tests 120724421
+Remaining 7505860
+./certify_twenty refine DIR 35 6 7 sixth sixthcore
+Remaining 3947712
+./certify_twenty nine DIR 35 sixthcore ninefull2core sixsquare 5 6 square
+Remaining 3559988
+./certify_twenty refine DIR 35 8 6 sixsquare sixsquarecore
+Remaining 3384863
+./certify_twenty classes DIR 35 9916435 7 sixsquarecore seventh dual
+Tail budget 9916435 attempted 698676 passed 698676 trie nodes 2370213459 full leaves 1503486922 physical tests 48373016
+Remaining 2013648
+./certify_twenty refine DIR 35 8 7 seventh seventhcore
+Remaining 662111
+
+Cap 34 and the exact diameter on twenty sites
+
+Every odd permutation has a sorting word of length at most 33. Every even
+permutation is one turn away from an odd one. The half-turn has circular
+adjacent-swap distance 100, so every word for it has at least 34 turns.
+The reference final language contains 91,099 normalized ordered windows.
+
+With the seven sets of base route tables built and audited as above, run
+
+python3 replay_twenty_34.py ./certify_twenty DIR --threads 6
+
+This rebuilds the raw and conditional tables, executes the cap-33 and cap-34
+exclusions, and runs both independent enumerations of the final language.
+Use an adequately sized working disk. Every uncompressed eight-site language
+occupies 1,562,803,200 bytes. A cold replay keeps its intermediate tables.
+The recorded stages were executed over the course of the research. The joined
+route heuristic can choose different pairs on a different C++ implementation.
+The validity test is agreement of both complete traversals with zero unresolved.
+
+For only the final enumerations from the compressed reference table, run
+
+python3 replay_twenty_34.py ./certify_twenty DIR --threads 6 --final-only
+
+37aa7b509153c6e6fde63d438b5db7769de041eaccba6fb0a8560e9febcc42e7 twenty_cap34_windows.bin.gz
+01e22af4de8eaed2bdb3776578b9e3bbe0e62f0e5846c0c0f8c0116889a8a4a9 w4_twenty_earlynineninecore_34.bin
+
+Reference output
+Prefix masks 77520 nodes 16870183 orbits 1873076 orbit sum 146858005 unresolved 0
+Constraint search nodes 6584828 orbits 1873076 orbit sum 146858005 unresolved 0
+
+Both share the exclusions, route tables, and exact physical route test. They
+enumerate the surviving words by different branching and propagation rules.
+Earlier a band-filtered two-ended search independently traversed a wider
+1,800,679-window language, retaining odd inputs only. It visited 1,517,189,672
+nodes and 136,188,052 orbits of total size 10,879,150,950, with zero unresolved.
+The portable proof above uses the smaller language and needs no band tables.
+
+Two additional regeneration checks were completed after packaging. The
+constraint search on the wider 1,800,679-window table used 798,887,001 nodes
+and found 272,394,590 orbits of total size 21,759,612,650, with zero unresolved.
+This count includes both signs. The published program also rebuilt the last
+conditional class at threshold 20,746,989. It visited 1,327,128,049 trie nodes,
+made 77,232,233 physical route tests, and reproduced the original intermediate
+table byte for byte. These checks used the earlier tables as premises.

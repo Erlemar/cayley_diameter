@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "models": 12,
+  "parameters": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    45,
+    60
+  ],
+  "maximum_period": 120,
+  "verified_full_word_moves": 2952,
+  "verified_prefix_moves": 314,
+  "verified_cyclic_adjacent_moves": 8832,
+  "waste_per_word": 2,
+  "source_displacement_range_equals_period": true,
+  "minimum_source_justification": "circular movement plus parity lower bound, matched by an explicit literal adjacent word",
+  "digest": "401e29eb1574c6f2e53b2845595dd5b453bf96370e43b4686b516f75933a73c0",
+  "scope": "infinite low-supply forward-cycle family, not arbitrary inputs",
+  "constructor_sha256": "3280ebe7ccc2a1aafaff29840bf397886ba34ec9c934e5155f0807a5f9524585",
+  "constructor_sha256_before_import_only_change": "1bb77a6f9a999b2ffa79f1fcfbe676f82df04e709d75fa80a788c3320ebfbbec",
+  "import_only_change": "Package-relative gadgets import when __package__ is set; proved construction unchanged",
+  "import_replay_check": {
+    "package_parameters": [
+      6,
+      9
+    ],
+    "direct_script_parameters": [
+      6,
+      9
+    ],
+    "passed": true
+  }
+}

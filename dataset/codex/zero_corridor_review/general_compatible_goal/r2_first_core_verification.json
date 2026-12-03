@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "checked_words": 810,
+  "counts": {
+    "core": 450,
+    "motif": 360
+  },
+  "literal_moves": 28578,
+  "wrapped_moves": 5819,
+  "event_counts": {
+    "convert_to_ordered_pair": 450,
+    "shift_first_r2": 990
+  },
+  "verification": "literal periodic inversion counts and both-direction affine rotations",
+  "scope": "ordered first-r2 core and motif; universal compatible theorem remains open",
+  "digest": "8a2dc455fbd3cde1cb56089e0da4ce35fa9bc30cdc7a85c7b7dd48f6e78df355",
+  "constructor_sha256": "430e9067728192e79b73dc438c737cae6ea9997e4c811681b05412dfee9d0ed2"
+}

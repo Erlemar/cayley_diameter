@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "verified_affine_sources": 1164,
+  "verified_prefix_moves": 6064,
+  "verified_full_word_moves": 14413,
+  "branch_counts": {
+    "adjacent": 412,
+    "gap_one": 388,
+    "gap_two_ordered": 288,
+    "gap_two_reversed": 76
+  },
+  "maximum_gap": 60,
+  "maximum_period": 68,
+  "minimum_range_sources": 398,
+  "wrapped_prefix_sources": 582,
+  "invalid_source_fixtures": 5,
+  "waste_per_word": 2,
+  "source_constructor": "affine_code_three_probe.lift_from_code",
+  "verification": "independent periodic inversion counts and literal label replay",
+  "scope": "uniform corridor gadget; physical equality requires a minimum source",
+  "digest": "08b3536677107b1d338995281d6cf0451e0ed40765665fac1b354749a0f9e7d7",
+  "prefix_sha256": "23da51c000b817c1b60bf6f397b3922df838d9c71c082ff1d5851701cb0031fa"
+}

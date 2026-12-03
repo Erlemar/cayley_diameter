@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "binary_run_two_sources": 576,
+  "minimum_incoming_four_sources": 1077,
+  "literal_moves": 15586,
+  "wrapped_moves": 4626,
+  "binary_case_counts": {
+    "isolated_then_double_zero": 384,
+    "one_run_then_two_run": 144,
+    "alternating": 15,
+    "two_run_then_single_zero": 9,
+    "two_run_then_double_zero": 24
+  },
+  "thin_case_counts": {
+    "perfect_packet": 895,
+    "height_three_isolated_then_double_zero": 101,
+    "height_three_one_run_then_two_run": 20,
+    "height_three_alternating": 5,
+    "height_three_perfect_run": 27,
+    "height_three_two_run_then_double_zero": 5,
+    "height_six_thin_pair": 24
+  },
+  "maximum_initial_code": 90,
+  "verification": "literal periodic inversion counts and both-direction affine replay",
+  "scope": "complete run-two domain and incoming-four theorem; universal compatible bound remains open",
+  "digest": "8dfd03641d8e6c6187db46c90538c0179c795c995aa3c2c08f31a18af94e2c0b",
+  "constructor_sha256": {
+    "binary_run_two_sorter.py": "5224bed4a889fe330696709f5f4445b6b077b02cc309172ddaeca649f097fb40",
+    "thin_incoming_sorter.py": "59274e265688c18267181691909f40b257ec3b0af4121b2a8e15d47d662e7c2a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "checked_words": 522,
+  "counts": {
+    "core": 360,
+    "motif": 96,
+    "star_insertion": 36,
+    "identity_child": 30
+  },
+  "literal_moves": 30074,
+  "wrapped_moves": 4002,
+  "maximum_quotient_stars": 6,
+  "balanced_rotation_identity_cases": 10,
+  "verification": "literal periodic codes, exact minimum quotient interface and full target replay",
+  "scope": "seven-cell motif/four-core and alternating maximum insertion; arbitrary nonalternating rows remain open",
+  "digest": "e3cb2bab210f61ffa2bc9ae4e96d117ec000e470dbd22e235fcd89cae3c5abd0",
+  "constructor_sha256": {
+    "four_carrier_core.py": "c30f25a9d5fb6371de9572c090532d1d59b547f447446de544503e4a1a05a327",
+    "alternating_maximum_stars.py": "5a25472f879255536cdfc2fc3aa686fe6a355e8b90d2d4c99b3c6689db5677bf"
+  }
+}

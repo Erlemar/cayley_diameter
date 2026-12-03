@@ -1,0 +1,23 @@
+0 1 0 actions abcd dacb
+0 1 1 actions abcde edacb
+0 1 2 actions abcdef fdeacb
+0 1 3 actions aebcdfg dcefabg
+0 1 4 actions abfcdegh debfgach
+0 2 1 actions abcdef cfeadb
+0 2 2 actions abdefcg bcgfade
+0 4 1 actions abcdefgh cdehgafb
+1 0 1 actions aebcd dabce
+1 0 2 actions abcdef fdebac
+1 0 4 actions aebcdfgh daefgbch
+1 0 5 words 2 | -5 -5 -3 -3 1
+1 1 0 actions abcde cebad
+1 2 0 actions abcdef cdfbae
+1 4 0 actions abcdefgh cdefhbag
+2 0 1 actions abcdef dfecab
+2 0 2 actions acdebfg bdefcga
+2 1 0 actions abcdef edfcab
+2 2 0 actions adefbcg abfgcde
+3 1 0 actions abdefcg bcfgdae
+4 0 1 actions adefhbcg abcgdefh
+4 1 0 actions abcdefgh cdgfheab
+5 0 1 words -4 -5 -1 -2 | 5 -6 -6 5

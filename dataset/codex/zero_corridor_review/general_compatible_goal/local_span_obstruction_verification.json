@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "local_permutations": 2160,
+  "positive_levels": [
+    6,
+    9,
+    12
+  ],
+  "compatible_internal_packet_goals": 0,
+  "verification": "full literal periodic inversion codes",
+  "scope": "six-cell internal packet obstruction; global W6 bound not refuted"
+}

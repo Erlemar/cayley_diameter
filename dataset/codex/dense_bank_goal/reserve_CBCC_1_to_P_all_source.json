@@ -1,0 +1,3728 @@
+{
+  "types": [
+    5,
+    4,
+    5,
+    5
+  ],
+  "own": 5,
+  "following": 1,
+  "special": 0,
+  "charge_position": 0,
+  "charge_style": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -3
+      ]
+    ],
+    [
+      [
+        1,
+        -2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  ],
+  "cost_potential": [
+    0,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "early": true,
+  "requires_zero_triple": false,
+  "allowed_wrong_carriers": 0,
+  "certificate": null,
+  "attempts": [
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 19,
+      "states": 19
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 148,
+      "states": 148
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 182,
+      "states": 182
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 10,
+      "states": 10
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 872,
+      "states": 872
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 335,
+      "states": 335
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 121,
+      "states": 121
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 24,
+      "states": 24
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 9,
+      "states": 9
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 788,
+      "states": 788
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 194,
+      "states": 194
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 25,
+      "states": 25
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 177,
+      "states": 177
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 187,
+      "states": 187
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1089,
+      "states": 1089
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1280,
+      "states": 1280
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5075
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 772,
+      "states": 772
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 316,
+      "states": 316
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 603,
+      "states": 603
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 419,
+      "states": 419
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 224,
+      "states": 224
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 514,
+      "states": 514
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 16,
+      "states": 16
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 43,
+      "states": 43
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 18,
+      "states": 18
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 16,
+      "states": 16
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5155
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 3240,
+      "states": 3240
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 3887,
+      "states": 3887
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 4119,
+      "states": 4119
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1290,
+      "states": 1290
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 357,
+      "states": 357
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 6715
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 6270
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 150,
+      "states": 150
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 104,
+      "states": 104
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 10,
+      "states": 10
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 32,
+      "states": 32
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 86,
+      "states": 86
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 52,
+      "states": 52
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 34,
+      "states": 34
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 3131,
+      "states": 3131
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1066,
+      "states": 1066
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 970,
+      "states": 970
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 15,
+      "states": 15
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 258,
+      "states": 258
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 378,
+      "states": 378
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 131,
+      "states": 131
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 2623,
+      "states": 2623
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 230,
+      "states": 230
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 34,
+      "states": 34
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 133,
+      "states": 133
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 238,
+      "states": 238
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 32,
+      "states": 32
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 127,
+      "states": 127
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1322,
+      "states": 1322
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1701,
+      "states": 1701
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1144,
+      "states": 1144
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1111,
+      "states": 1111
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5133
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5189
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 157,
+      "states": 157
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 308,
+      "states": 308
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 81,
+      "states": 81
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 32,
+      "states": 32
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 128,
+      "states": 128
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 48,
+      "states": 48
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 146,
+      "states": 146
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 3035,
+      "states": 3035
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1380,
+      "states": 1380
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 854,
+      "states": 854
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1299,
+      "states": 1299
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 4948,
+      "states": 4948
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 486,
+      "states": 486
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1532,
+      "states": 1532
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 2094,
+      "states": 2094
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5155
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5202
+    },
+    {
+      "correction": -4,
+      "budget": 4,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5134
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 781,
+      "states": 781
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 713,
+      "states": 713
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 22,
+      "states": 22
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 106,
+      "states": 106
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 18,
+      "states": 18
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 359,
+      "states": 359
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 335,
+      "states": 335
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 128,
+      "states": 128
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 89,
+      "states": 89
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5068
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5023
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 2420,
+      "states": 2420
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 181,
+      "states": 181
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 53,
+      "states": 53
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1346,
+      "states": 1346
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 446,
+      "states": 446
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 272,
+      "states": 272
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 215,
+      "states": 215
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 188,
+      "states": 188
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 438,
+      "states": 438
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 2927,
+      "states": 2927
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 355,
+      "states": 355
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 902,
+      "states": 902
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 232,
+      "states": 232
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 906,
+      "states": 906
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5052
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5077
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 556,
+      "states": 556
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 339,
+      "states": 339
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 1087,
+      "states": 1087
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 715,
+      "states": 715
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 209,
+      "states": 209
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 246,
+      "states": 246
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 87,
+      "states": 87
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 234,
+      "states": 234
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5074
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 4974,
+      "states": 4974
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 2188,
+      "states": 2188
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 821,
+      "states": 821
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "status": "limited",
+      "nodes": 673,
+      "states": 673
+    },
+    {
+      "correction": -2,
+      "budget": 2,
+      "source_weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "capped",
+      "nodes": 5000,
+      "states": 5272
+    },
+    {
+      "correction": 0,
+      "budget": 0,
+      "source_weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "status": "limited",
+      "nodes": 273,
+      "states": 273
+    }
+  ],
+  "search": {
+    "cap_per_source": 5000,
+    "depth": 80,
+    "minimum_bulk": 9,
+    "correction_only": null
+  },
+  "scope": "local source-valid role; all-word closure is not asserted"
+}

@@ -1,0 +1,18 @@
+{
+  "universal_good_anchor_language": false,
+  "states_checked": 4510,
+  "transitions_checked": 72144,
+  "rejected_word": "IIIIABCCCCCCAI",
+  "scope": "fixed-anchor language obstruction only; the word has a valid other cut or reflected picture",
+  "cyclic_two_picture_acceptance": true,
+  "tables_sha256": "2839fe19724f5e76da7a282aa498f563df159cb77fc6dcd02ea0f2247aafc207",
+  "metadata": {
+    "checked_six_columns": 204,
+    "expected": 216,
+    "minimum_uniform_height": 27,
+    "frozen_sha256": "48d09c252fd3e3ce90d587809db8f1273c77153e66ed9bf953d56008b1d89559",
+    "catalogue_sha256": "f64f95d38f227b99daad087f2efe8080505b87eab4a57cc42c1caf0d7c7819f3",
+    "scope": "exact language projection of checked kernels; physical height and budget gates retained"
+  },
+  "cpp_sha256": "8eeacdca18c04ea2d455ec96d242e4cf459e0c561e1878b633756be6f34a0986"
+}

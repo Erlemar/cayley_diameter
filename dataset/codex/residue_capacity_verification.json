@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "exact_count_comparisons": 6019,
+  "exhaustive_full_packet_comparisons": 5005,
+  "cases_added_by_marked_packets": 12,
+  "verified_words": 831,
+  "verified_moves": 71368,
+  "newly_eligible_count_cases": 283,
+  "cases_needing_nonzero_cycle_phase": 1,
+  "maximum_legacy_support": 24,
+  "maximum_legacy_period": 123,
+  "comparison_digest": "68ef43108f622864006d0220e6200d4bf235503a1c80938efaae2d09027b099a",
+  "scope": "conditional compatible-cycle sorter; arbitrary-input diameter still unproved",
+  "constructor_sha256": "7ad831ee562adb2ec307bbba9eea296a9ae583b36f00442dfd397a40ab623380"
+}

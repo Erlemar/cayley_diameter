@@ -1,0 +1,705 @@
+{
+  "complete": false,
+  "expected": 2,
+  "checked": 2,
+  "found": 0,
+  "kernels": [
+    {
+      "types": [
+        0,
+        4
+      ],
+      "own": 0,
+      "following": 3,
+      "special": 0,
+      "charge_position": 0,
+      "charge_style": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "early": true,
+      "requires_zero_triple": false,
+      "allowed_wrong_carriers": 2,
+      "certificate": null,
+      "attempts": [
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 16
+        },
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 18
+        },
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 10
+        },
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 12
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 7
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 5
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 10
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 11
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 16
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 18
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 10
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 12
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 7
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 5
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 10
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 11
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 16
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 18
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 10
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 12
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 7
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 5
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 10
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 11
+        }
+      ]
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "own": 0,
+      "following": 3,
+      "special": 0,
+      "charge_position": 0,
+      "charge_style": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "early": true,
+      "requires_zero_triple": false,
+      "allowed_wrong_carriers": 2,
+      "certificate": null,
+      "attempts": [
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 29
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 23
+        },
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 20
+        },
+        {
+          "height": 9,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 12
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 9
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 9,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 29
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 23
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 20
+        },
+        {
+          "height": 12,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 12
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 9
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 12,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 29
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 23
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 20
+        },
+        {
+          "height": 15,
+          "correction": -1,
+          "budget": 2,
+          "status": "limited",
+          "nodes": 12
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 9
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 3
+        },
+        {
+          "height": 15,
+          "correction": 1,
+          "budget": 0,
+          "status": "limited",
+          "nodes": 4
+        }
+      ]
+    }
+  ],
+  "scope": "targeted local bank roles; no cyclic language conclusion",
+  "solver_sha256": "6f4b38096f8c8858f71c3cb8d05ac753c6e705c6ae69958be68ed8f31483fa79"
+}

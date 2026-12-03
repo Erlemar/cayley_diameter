@@ -1,0 +1,1349 @@
+Wrapped consecutive four-cycles on twenty-one fixed, labeled sites
+
+The certified unrestricted interval is 38 <= D_4(21) <= 40 by (615). The rotation
+by ten has adjacent distance 110 and four-turn distance 38. Every odd
+input sorts within 39 moves. Every even input sorts within 40 moves. The
+cumulative certificate and full replay instructions are at the end of this file.
+
+Run from this project directory on a POSIX system with a C++17 compiler.
+Choose an existing writable directory for the seven twelve-site tables.
+Their raw size is 3,353,011,200 bytes. The example uses ./tables21.
+
+mkdir -p tables21
+c++ -O3 -std=c++17 -pthread certify_packet.cpp -o tables21/build_child
+c++ -O3 -std=c++17 -pthread verify_shortened_grid_profiles.cpp -o tables21/verify_profiles
+c++ -O3 -std=c++17 -pthread verify_twentyone_inverse.cpp -o tables21/verify_21
+c++ -O3 -std=c++17 -pthread verify_twentyone_even.cpp -o tables21/verify_even
+for b in 0 1 2 3 4 5 6; do
+  ./tables21/build_child build tables21 "$b"
+done
+./tables21/verify_profiles tables21 shortened_grid_profiles.txt
+./tables21/verify_21 shortened_grid_profiles.txt tables21 5
+./tables21/verify_21 shortened_grid_profiles.txt tables21 4 pairs-only
+./tables21/verify_even shortened_grid_profiles.txt tables21 7
+
+Existing twelve-site tables from the twenty-site certificate may be reused.
+The integer after the table directory is the worker count. The searches enumerate every
+remaining cyclic placement after the certificate and symmetry tests.
+The published implementation fails if any consistent closed path survives.
+
+Observed complete searches on 22 November 2026
+
+Test                 Initial masks  Retained masks     Edges       Visits  Closed
+Two and three marks        263656          109320   3332825     60274588       0
+Two marks alone            263656          139341   4876599     76137160       0
+
+The three-mark transport leaves 19,321,116 of 253,955,520 ordered states
+without a cover at 41. A separately implemented three-mark search used
+109,971 masks, 3,368,699 edges, 54,721 roots, and 79,732,573 visits.
+It also found zero closed paths. The mathematical implications of these
+exclusions and the cost of each terminal are in wrapped4_upper_bound.tex,
+in the sections on twenty-one-site arcs and the inverse-window certificate.
+
+Even-input certificate, 23 November 2026
+
+A hypothetical even input beyond 40 has every one-turn neighbor beyond
+39, for turns on the sites and turns on the ranks. The verifier rebuilds
+the surviving odd windows at 39 and applies them to the even search.
+After conditioning on ranks 0, 1 and 9, 49,242,542 three-mark states
+at 40 remain uncovered. The one-turn position test permits 8,205,521
+window edges. Compatibility and reflection reduce these to 7,997,849.
+
+First complete radius-40 search
+
+  Symmetry representatives       91,045
+  Nodes visited           1,022,379,786
+  Closed paths                        0
+
+The separate implementation in verify_twentyone_even.cpp regenerated the
+radius-39 and radius-40 projection graphs from the certified local prices.
+An optional binary comparison found zero missing and zero extra edges
+in each graph. Its completed enumeration had 281,779 initial masks,
+181,990 recurrent-window candidates, 7,997,835 retained edges,
+1,022,379,712 visited nodes, and zero closed paths. No comparison files
+are needed to run the verifier.
+The argument from these graphs to the unrestricted bound is (372) in
+wrapped4_upper_bound.tex. The radius-41 cap for odd inputs also follows
+by taking one turn from any odd input to an even neighbor of radius 40.
+
+Sharp nine-plus-twelve interval bound, 23 November 2026
+
+Let nine consecutive target labels occupy any nine consecutive sites.
+The maximum over these inputs is 38 for even permutations and 37 for
+odd permutations. Both intervals may wrap, and all internal orders are
+allowed. Formula (483) extends the bound by gathering on both sides.
+
+Use the certified local profiles and the seven twelve-site tables above.
+The verifier builds the nine-site tables and all binary path transports
+itself. The last three exceptional words are plain signed generators.
+Each row gives the offset, lexicographic nine-label rank, split-mask
+twelve-label code from two_cut_census.hpp, then 37 one-based turn starts.
+A positive generator rotates the four positions left by one.
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_interval_pairs.cpp -o tables21/verify_interval_pairs
+./tables21/verify_interval_pairs shortened_grid_profiles.txt tables21 twentyone_interval_words.txt
+
+Odd pairs remaining at each stage
+
+  Offset         First cut       Second cut     One-turn test      Word replay
+     5                  8                0                 0                0
+     6                459                0                 0                0
+     7                 36                0                 0                0
+     8             11,316                0                 0                0
+     9          4,839,173              144                 0                0
+    10          5,831,078            2,475                 3                0
+
+Sharp ten-plus-eleven interval bound, 23 November 2026
+
+The maximum is again 38 for even permutations and 37 for odd ones.
+Together the two proofs cover all common interval widths from 9 to 12.
+Run the nine-plus-twelve verifier first. The balanced verifier regenerates
+the ten- and eleven-site tables in memory from the linear generators.
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_balanced_intervals.cpp -o tables21/verify_balanced
+./tables21/verify_balanced shortened_grid_profiles.txt tables21
+
+  Offset     Original cut, even/odd      Alternative cuts, even/odd
+     4                     0 / 8                       0 / 0
+     5                     0 / 281                     0 / 0
+     6                     0 / 241                     0 / 0
+     7                    78 / 135,935                 0 / 0
+     8                   120 / 328,157                 0 / 0
+     9                    12 / 280,307                 0 / 0
+    10               140,619 / 109,443,935             0 / 34
+
+One preliminary turn and the labeled nine-plus-twelve test at budget 36
+give a word for each of these last 34 odd orders. See (484) in the note.
+
+Offset-specific maxima for nine-plus-twelve intervals
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_offset_bounds.cpp -o tables21/verify_offsets
+./tables21/verify_offsets shortened_grid_profiles.txt tables21 twentyone_offset_words.txt
+python3 verify_interval_adjacent_extrema.py
+
+At offsets 0 through 3 the exact (even, odd) maxima are (34, 35).
+At offsets 4 through 6 they are (36, 35), at 7 and 8 they are (36, 37),
+and at 10 they are (38, 37). At offset 9 the odd maximum is 37. The even
+maximum there is either 36 or 38. Inversion covers the remaining offsets.
+The word bank contains the three final 36-turn exceptions. Equations
+(485)–(487) and (490) supply attainable lower bounds and the full counts.
+
+Ten-site offset-specific maxima, 23 November 2026
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_ten_offsets.cpp -o tables21/verify_ten_offsets
+./tables21/verify_ten_offsets shortened_grid_profiles.txt tables21 twentyone_ten_offset_words.txt
+
+This uses the two earlier uniform interval theorems and the nine-site table
+from (490). Equation (504) gives the counts of full labeled pairs. Of the
+1,696 left after alternative gatherings at offset eight, 43 survive one
+preliminary turn and twelve survive two. The twelve words each have length 36.
+The aligned odd ten-plus-eleven lower witness is analytic, by (503).
+
+One or two arbitrarily misplaced pairs at a 21-site interval, 23 November 2026
+
+For an arc A of 9, 10, 11 or 12 sites set r=|x(A) minus A|. At r=1 the even and odd maxima are exactly 34 and 35. At r=2 all even inputs sort within 38 moves and all odd ones within 37.
+
+c++ -O3 -std=c++17 two_cut_census.cpp -o tables21/two_cut_census
+python3 verify_twentyone_single_crossings.py tables21/two_cut_census
+python3 verify_twentyone_two_crossings.py tables21/two_cut_census
+
+The first verifier handles width ten before nine. Their combined-price tests consider 520,892 and 1,805,686 labeled core pairs respectively. At width nine 98 are covered by a previous interval terminal. The second verifier leaves only 3 binary masks at width ten and 2 at width nine, before checking the labeled pair placements. These results are Eq. (515); the unrestricted bounds are still 38 through 41.
+
+Short common intervals, 23 November 2026
+
+On 21 sites an eight-site interval mapping to an interval at any offset
+has even maximum 38 over all offsets. Every odd board in this family
+sorts within 39, and within 37 for unsigned offsets zero through eight.
+The same statements hold for thirteen sites by complementation.
+
+c++ -O3 -std=c++17 verify_short_interval_extensions.cpp -o tables21/verify_short_extensions
+./tables21/verify_short_extensions
+c++ -O3 -std=c++17 -pthread verify_twentyone_eight_intervals.cpp -o tables21/verify_eight_intervals
+./tables21/verify_eight_intervals shortened_grid_profiles.txt tables21
+
+The first command series builds the physical masks in (535) directly
+from (504) and (515), with no external data. The second reconstructs
+the eight-label price vectors from the nine-site local graphs, imports
+the same verified twelve-site tables as the other 21-site certificates,
+and exhausts the four offset and parity cases of (536). It ends after
+testing 9,577, 2,146, and 31,958 actual labeled boards in the three
+nonempty final sets. The fourth case has no board after the pivot tests.
+
+Complete eight-site odd bound and its seven-site consequence, (542)–(543)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_far_eight.cpp -o tables21/verify_far_eight
+./tables21/verify_far_eight shortened_grid_profiles.txt tables21 twentyone_far_eight_words.txt 9 4
+./tables21/verify_far_eight shortened_grid_profiles.txt tables21 twentyone_far_eight_words.txt 10 4
+./tables21/verify_short_extensions sharp-eight
+
+Each far-offset command exhausts 479,001,600 twelve-label orders and the thirteen possible sites of the remaining label. The final argument sets the worker count. Preparatory subset prices come only from the previous theorems, including the partial result (536). After all cuts, 2 and 156 full boards need explicit words, respectively. Each row of the word bank contains the original 21 zero-based ranks, the word length and the signed one-based starts. Every word is replayed on the stated board before accepting its symmetry class. The final command then uses the newly certified even/odd radii of 38/37 across all offsets.
+
+Thirteen free labels with a fixed complement, (549)
+
+c++ -O3 -std=c++17 -pthread verify_thirteen_free.cpp -o tables21/verify_thirteen_free
+gzip -dc thirteen_free_words.txt.gz | ./tables21/verify_thirteen_free tables21/w4_packet_radius_0.bin -
+
+The twelve-site table is the same exact local BFS used above. The verifier exhausts each exceptional sign and layer on the thirteen-site line and replays 8,292 fixed-complement word records on the corresponding wrapped boards.
+
+Three outgoing labels at an aligned cut, (550)
+
+c++ -O3 -std=c++17 -pthread verify_three_crossing_bridges.cpp -o tables21/verify_three_crossings
+./tables21/verify_three_crossings 9 37 3
+./tables21/verify_three_crossings 10 36 3
+
+The cut width, uniform physical turn budget and maximum boundary-word length are the three arguments. Each run builds the complete physical line tables, the ordered triple placements, and every three-turn boundary exchange. The two runs exhaust 12,294,374,400 and 14,113,440,000 pairs of labeled crossing configurations. Tracking the signs on both retained intervals leaves 200 and 476 pairs. Testing the surviving core orders closes all of them. The two parity bounds are (36,37) at width nine and (36,35) at width ten, also valid at the complementary widths twelve and eleven.
+
+Four or five outgoing labels, (551)
+
+./tables21/verify_three_crossings 4 9 38 4
+./tables21/verify_three_crossings 4 10 37 4
+./tables21/verify_three_crossings 5 10 39 5
+
+The four arguments specify the number of outgoing labels, arc width, same-sign target budget and maximum boundary-word length. Each run reconstructs the base masks from (504), (515) and (550). There are respectively 153, 191 and 190 masks left after physical propagation, and 6,785,856, 10,561,536 and 261,288,000 crossing assignments up to inversion. All are covered by the translated parity-layer prices. With four outgoing labels the bounds are (38,39) at widths 9 and 12, and (38,37) at widths 10 and 11. At widths 10 and 11 five outgoing labels give the odd bound 39.
+
+At most three arbitrary outgoing labels at every conjectured size, (558)
+
+A balanced arc has floor(n/2) consecutive sites. Each departing group
+specifies its source subset, its target subset and the full bijection.
+For n=21 use the preceding certificates. The complete groups through
+20 and the large-size estimates (511), (514) deal with the two ends.
+The commands below fill the finite intermediate ranges.
+
+c++ -O3 -std=c++17 -pthread verify_three_crossing_bridges.cpp -o tables21/verify_three_crossings
+c++ -O3 -std=c++17 -pthread verify_balanced_three_placements.cpp -o tables21/verify_balanced_three
+for n in 22 23 24; do
+  ./tables21/verify_three_crossings --balanced 2 "$n" "$(((n*n+15)/12))" 2 layers || exit 1
+done
+for n in $(seq 25 40); do
+  ./tables21/verify_three_crossings --balanced 2 "$n" "$(((n*n+15)/12))" 2 parity || exit 1
+done
+for n in 22 23 24 25 26; do
+  ./tables21/verify_three_crossings --balanced 3 "$n" "$(((n*n+15)/12))" 3 layers || exit 1
+done
+for n in $(seq 27 44); do
+  ./tables21/verify_balanced_three "$n" || exit 1
+done
+
+The target is the integer ceiling of (n*n+4)/12. The line-layer tests
+build their own BFS tables. The other modes need only the ordinary line
+diameters and exact marked-position distances. The last loop counts
+every pair of named crossing triples in its disjoint boxes. Only at
+27, 28 and 31 are individual core signs needed, for 36, 362 and 38
+pairs respectively. Each row prints zero uncovered configurations.
+A direct independent comparison for the exceptional signs is available:
+
+for n in 27 28 31; do
+  ./tables21/verify_three_crossings --balanced 3 "$n" "$(((n*n+15)/12))" 3 parity || exit 1
+done
+
+Two crossing labels on 21 sites, (559)
+
+./tables21/verify_three_crossings 2 10 35 3
+./tables21/verify_three_crossings 2 9 35 4
+./tables21/verify_three_crossings --two-21-words twentyone_two_crossing_words.txt
+
+The first two commands prove the odd limit of 35 at both widths.
+The third proves the even limit of 34 at width ten and independently
+replays every word. The twenty-two remaining even boards after the
+individual line tests are covered by three earlier cuts and nineteen
+members of eighteen word orbits. At width nine an internal four-turn
+takes every even board to an odd board with the same outgoing count,
+giving the even limit of 36 there. Complementation covers 11 and 12.
+
+Four and five crossing labels on 21 sites, (562)
+
+c++ -O3 -std=c++17 -pthread verify_three_crossing_bridges.cpp -o tables21/verify_three_crossings
+./tables21/verify_three_crossings --check-marked-signs
+./tables21/verify_three_crossings --aligned-21 4 10 36 4
+./tables21/verify_three_crossings --aligned-21 4 9 37 4
+./tables21/verify_three_crossings --after-four-21 5 9 39 5
+./tables21/verify_three_crossings --after-four-21 5 10 38 5
+
+The two four-label runs use only prices established before (562).
+They certify 81,425,494,080 and 62,874,835,200 named assignments,
+respectively. Forty width-nine cases need the smaller line layers.
+The two five-label runs add only these four-label prices before
+extending intervals. They close all width-nine masks directly and
+all 1,123,200 assignments from the twelve residual width-ten masks.
+
+Signed counts of translated ten-site intervals, (563)
+
+c++ -O3 -std=c++17 -pthread verify_odd_half_walks.cpp -o tables21/verify_half_walks
+./tables21/verify_half_walks --small
+./tables21/verify_half_walks --21 4
+
+The C++17 program reconstructs the 22,765 masks and 142,332 edges from
+the published prices. Its joined forward and backward walks count each
+whole permutation exactly once. Of the odd permutations, 326,517,714,682,883
+escape all 21 tests. The even count for the same set of masks is
+326,517,714,682,406. This enumeration alone assigns no distances to the
+survivors. The small check enumerates labeled boards directly with
+asymmetric choices of permitted masks through nine sites and checks the
+two unrestricted traces through eleven sites.
+
+Rotationally symmetric boards and an exact three-label cut, (566)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_rotational_symmetry.cpp -o tables21/verify_period_seven
+./tables21/verify_period_seven shortened_grid_profiles.txt tables21 twentyone_period_seven_words.txt
+./tables21/verify_three_crossings --after-four-21 3 9 35 3
+
+The period-seven verifier uses the seven twelve-site tables from the
+start of this certificate. It checks all 11,022,480 group elements and
+requires every terminal word to sort its representative with its cited
+physical budget. The 54 words, all odd, have lengths from 31 to 37.
+Together with the three-period theorem, this settles every nonidentity
+rotational symmetry at 21 sites. The second command gives exact even
+and odd maxima of 36 and 35 at a 9–12 cut with three outgoing labels
+when combined with (550) and the adjacent-metric lower bounds. One
+of the 601,127 individual candidate pairs needs another interval cut.
+
+Arbitrarily scattered fixed labels on 21 sites, (567)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_fixed_sites.cpp -o tables21/verify_fixed_sites
+./tables21/verify_fixed_sites shortened_grid_profiles.txt tables21 39 4 21
+./tables21/verify_fixed_sites shortened_grid_profiles.txt tables21 38 6 21
+./tables21/verify_fixed_sites shortened_grid_profiles.txt tables21 37 7 21
+
+The arguments after the directory give the parity budget and the
+inclusive range of fixed-site counts. A fixed site has its identity
+label. Each command generates its own mask bounds and ten-site graph,
+excludes high fixed counts by the arc average, and enumerates every
+remaining exact fixed set up to simultaneous rotation and reflection.
+The traces count boards for one placement per fixed-set orbit. Each
+of the following counts is the number surviving both source and
+inverse mask tests with the requested parity.
+
+Budget    Fixed count             Surviving boards, in the same order
+39        7, 6, 5, 4              0, 0, 17190, 2820058
+38        8, 7, 6                 0, 146, 335444
+37        9, 8, 7                 0, 1770, 2650741
+
+The physical 9–12 charts use one preliminary turn on 2 boards at
+budget 38 with six fixed sites and 3358 boards at budget 37 with
+seven fixed sites. Direct charts suffice for every other survivor.
+The verifier exits unsuccessfully if any board remains uncovered.
+
+Reflection symmetry on odd cycles and the 21-site specialization, (568)–(569)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_reflections.cpp -o tables21/verify_reflections
+./tables21/verify_reflections --small
+./tables21/verify_reflections shortened_grid_profiles.txt tables21 39 4 -
+./tables21/verify_reflections shortened_grid_profiles.txt tables21 38 4 -
+./tables21/verify_reflections shortened_grid_profiles.txt tables21 37 4 twentyone_reflection_words.txt
+
+Each odd-size reflection fixes one site. Conjugation by rotations
+places that site at zero. For one such axis there are 2^10 * 10!
+= 3,715,891,200 boards on 21 sites. A ten-edge path and its reflected
+image encode every board passing the ten-site tests on this axis.
+At budgets 39, 38 and 37 the counts of paths of the required sign
+are 1,630,419, 17,655,174 and 106,781,389. The verifier compares
+these path counts with its subsequent enumeration. The small check
+independently enumerates the signed permutations through 13 sites.
+The main runs test the nine-site arcs, the inverse board, and the
+physical 9–12 charts before checking the terminal words. The word
+format uses the 21 zero-based labels, length, and signed one-based
+starting sites. Each positive turn shifts the four entries left by
+one. Every stored word must occur in the exhaustive check.
+
+At odd budget 37 there are 38,779,202 inverse-pair representatives
+after the two directions of the arc tests. The direct charts cover
+38,560,075. One preliminary turn followed by a mask covers 1501,
+and one followed by a chart covers 217,022. The remaining 604
+physical words have lengths 31, 33, 35 and 37 with multiplicities
+90, 284, 163 and 67. At even budget 38 all 4,709,205 representatives
+pass a chart or a one-turn test. The maxima over the union with the
+nonidentity rotational symmetries are exactly 38 even and 37 odd.
+
+There are 78,044,712,228 distinct boards in this union. The
+nonidentity rotations cover 11,024,517, including 21 boards
+commuting with both shifts by three and by seven. A given reflection
+axis meets these two shift families in 14 and 1296 boards, with just
+the identity in their intersection. Outside the rotational families
+each board can commute with at most one of the 21 reflections.
+
+The two translated window fields simultaneously, (570)
+
+clang++ -O3 -std=c++17 -pthread verify_neighboring_half_walks.cpp -o /tmp/w4_neighboring_walks
+/tmp/w4_neighboring_walks --small
+/tmp/w4_neighboring_walks --21 6
+
+Two consecutive edges of (563) specify the site of the last target in
+the first ten-site window. Deleting that site tests the nine-site window
+at the same origin. The 142,290 edge states on 22,757 masks have 835,752
+allowed transitions. The two traces count 150,385,730,735,108 even and
+150,385,730,734,274 odd labeled boards under the odd-budget-39 field.
+Only the second count concerns distance 41. The small mode directly
+enumerates every labeled permutation through nine sites and checks
+unrestricted and asymmetric fields.
+
+Total circular travel and the antipodal deficit, (573)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_circular_travel.cpp -o /tmp/w4_travel
+/tmp/w4_travel shortened_grid_profiles.txt tables21 37 110
+/tmp/w4_travel shortened_grid_profiles.txt tables21 38 127
+/tmp/w4_travel shortened_grid_profiles.txt tables21 39 143
+/tmp/w4_travel shortened_grid_profiles.txt tables21 39 30 --deficit
+/tmp/w4_travel shortened_grid_profiles.txt tables21 --blocks 20
+
+Here tables21 contains the seven physical twelve-site distance files
+described above. The first three runs test a ceiling on the sum W
+of the shorter circular distances. The fourth tests 210-W <= 30.
+Their counts (inverse masks, direct charts) are (214558,821),
+(132798,938), (153532,26), and (21068,536). Every case is covered.
+An odd board at distance 41 would have 144 <= W <= 179.
+
+The last command proves the sharp 38/37 parity caps when W >= 190.
+After the clean-cut lemma of (573), 2,847,269 linear representatives
+suffice. Of these, 1,502,653 pass a mask test and 1,344,616 pass a
+direct physical chart. The exceptional clean triple contributes 1, 30
+and 420 representatives at deficits 18, 19 and 20.
+
+Involutions and dihedral conjugacy to the inverse, (574)–(577)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_reversals.cpp -o tables21/verify_reversals
+./tables21/verify_reversals --small
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 39 identity 4
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 39 reflection 4
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 38 identity 4
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 38 reflection 4
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 37 identity 4 twentyone_involution_words.txt
+python3 verify_reversal_counts.py
+
+Each row prints the number of closed walks, the number of the required sign,
+then the numbers discharged by a mask, a direct chart, one preliminary turn,
+two preliminary turns, a final certificate, and the number still open. Every
+open case causes an error. The 29 terminal words sorted their input labels
+with the lengths 33 (17 boards), 35 (8) and 37 (4). Omitting the word file
+checks that the same 29 boards admit a chart after up to three preliminary
+turns. The small check compares the signed walks with direct permutation
+enumeration using asymmetric mask fields on 5, 7 and 9 sites. The Python
+program independently checks both signs in the group count and uses full
+circular adjacent-swap BFS on sizes 4 through 9 for (576)–(577).
+
+Cycle types outside the involution check, (578)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_cycle_types.cpp -o tables21/verify_cycle_types
+./tables21/verify_cycle_types --small
+./tables21/verify_cycle_types --triangles
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 2222222223
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1222222224
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1222222233
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1122222225
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1112223333
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1112222226
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1122222234
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1112222244
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1122222333
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1112222235
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 1112222334
+
+Each digit gives one cycle length, including 1 for a fixed site. Equation
+(578) gives the counts for every command. The small run compares the
+path completion with direct enumeration of every permutation on 5, 7
+and 9 sites for every partition. There are 7, 15 and 30 cycle types
+respectively. Additional budgets and classes use the same executable.
+
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 22222227
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 39 4 12222228
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 38 4 11222222223
+./tables21/verify_cycle_types shortened_grid_profiles.txt tables21 38 4 11122222224
+
+The exact travel maxima (580) are independently checked by python3 verify_reversal_counts.py.
+
+Travel up to 148 and the seven-odd-cycle stratum, (581)
+
+/tmp/w4_travel shortened_grid_profiles.txt tables21 39 146
+/tmp/w4_travel shortened_grid_profiles.txt tables21 39 148
+c++ -O3 -std=c++17 -pthread verify_twentyone_odd_cycle_travel.cpp -o tables21/verify_odd_cycle_travel
+./tables21/verify_odd_cycle_travel shortened_grid_profiles.txt tables21 4 2 0
+./tables21/verify_odd_cycle_travel shortened_grid_profiles.txt tables21 4 3 5
+for d in 9 10
+do
+  ./tables21/verify_odd_cycle_travel shortened_grid_profiles.txt tables21 "$d" 1 0
+  ./tables21/verify_odd_cycle_travel shortened_grid_profiles.txt tables21 "$d" 2 5
+  ./tables21/verify_odd_cycle_travel shortened_grid_profiles.txt tables21 "$d" 3 7
+  ./tables21/verify_odd_cycle_travel shortened_grid_profiles.txt tables21 "$d" 3 55
+done
+python3 verify_odd_cycle_counts.py
+
+The last three C++ arguments give the even case (one four-cycle or a swap of
+length 9 or 10), the fixed-site count, and the odd cycle lengths greater than
+three. The released C++ program covers all labeled completions by physical
+budgets. The Python program independently counts all ten cases and the
+three-swap boundary using signed steps in antipodal coordinates.
+
+Sharp 21-site reflection reversals, (595)
+
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 37 reflection 4 twentyone_reflection_reversal_words.txt
+python3 -B -W error verify_reversal_counts.py --words twentyone_reflection_reversal_words.txt
+
+There are 78,527 canonical roots, 3,158,494,669 closed walks and 1,679,102,915
+odd walks. The category totals are 28,422,188 masks, 1,648,660,483 direct
+charts, 1,958,071 one-turn charts, 62,022 two-turn charts and 151 supplied
+physical words. The independent word auditor applies 12,684 words, counting
+all 21 translations, both directions and both inverse choices. Its length
+counts before translation are 31 (1), 33 (59), 35 (59), and 37 (32).
+
+Rotations of involutions, (596)
+
+./tables21/verify_reversals --small-shifts
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 39 shifts 2
+./tables21/verify_reversals shortened_grid_profiles.txt tables21 38 shifts 2
+python3 -B -W error verify_reversal_counts.py --shift-counts
+
+The shifted runs combine each nine- or ten-site price with the price on the
+same mask rotated by -2a. For a=1,...,10 their joint totals are 1,947,659
+closed walks, 963,273 odd walks, 84,055 terminal masks and 879,218 direct
+charts. All later categories are zero. Use shift=10 in place of shifts to
+test one displacement. The fixed-label cutoff counts physical fixed sites.
+
+At budget 38 the ten signed traversals closed 167,324,770 walks and tested
+84,491,495 even ones. Terminal masks covered 149,376, direct charts covered
+84,341,191, one preliminary turn covered 926 and two turns covered two.
+No even board remained. Including shift zero gives 1,219,554,274,386
+distinct even boards. The rotation by ten attains 38.
+
+Three aligned blocks of seven, (602) and (603)
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_seven_bins.cpp -o tables21/verify_seven_bins
+./tables21/verify_seven_bins shortened_grid_profiles.txt tables21 7 7 35
+./tables21/verify_seven_bins shortened_grid_profiles.txt tables21 7 7 36
+python3 -B -W error verify_interval_target_extrema.py
+./tables21/verify_seven_bins --samples tables21 > tables21/seven-bin-samples.txt
+python3 -B -W error verify_interval_target_extrema.py --words tables21/seven-bin-samples.txt
+
+The first two runs cover the seven-site cyclic exchange at each parity.
+The three blocks have 2,520 internal orders of either sign. For a fixed
+sign pattern, 2,520^3 labeled products are counted. The other cyclic sign
+placements differ by rotating the three blocks. A coarse transposition
+puts exactly two labels outside a suitable aligned nine-site arc, so (559)
+applies. Leaving all three blocks in place costs at most 24. Thus the
+maxima on the subgroup are 34 or 36 for even boards and exactly 35 for
+odd boards. The sample transcript replays 14,112 physical words.
+
+Translated seven-site intervals and three-block partitions
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_seven_interval.cpp -o tables21/verify_seven_interval
+./tables21/verify_seven_interval --small
+./tables21/verify_seven_interval shortened_grid_profiles.txt tables21 37 0 5
+./tables21/verify_seven_interval shortened_grid_profiles.txt tables21 38 0 6
+./tables21/verify_seven_bins shortened_grid_profiles.txt tables21 0 10 38
+./tables21/verify_seven_bins shortened_grid_profiles.txt tables21 0 9 37
+./tables21/verify_seven_bins shortened_grid_profiles.txt tables21 8 8 36
+
+The first two signed runs allow all 14! orders outside a prescribed seven-site
+interval. In the three-block runs each of the three internal orders is free.
+At offset eight the even maximum is 36, since the adjacent maximum is 106.
+The sample mode covers both the 9+12 and 10+11 joins, totaling 511,224 turns.
+
+For the odd price 37 on rotated involutions, (596), use the following.
+
+for a in 1 2 3 4 5 6 7 8 9
+do
+  ./tables21/verify_reversals shortened_grid_profiles.txt tables21 37 "shift=$a" 2
+done
+
+Rechecking labeled completions from an unrestricted walk
+
+c++ -O3 -std=c++17 -pthread verify_twentyone_walk_terminals.cpp -o tables21/verify_walk_terminals
+./tables21/verify_walk_terminals shortened_grid_profiles.txt tables21 39 < terminal-boards.txt
+
+Each input row has an integer root identifier followed by all 21 ranks at
+the physical sites, in order starting at zero. Output columns are interval
+mask, direct chart, one, two and three preliminary turns, and unresolved.
+Compare the sum for each root with its walk's completed candidate count.
+The exit status is zero when every supplied board meets the signed budget.
+
+Reconstruction from half-interval intersection counts, (610)
+
+c++ -O3 -std=c++17 verify_half_interval_intersections.cpp -o tables21/verify_half_intersections
+./tables21/verify_half_intersections
+
+At 21 sites I_t is the arc of length ten starting at 10t modulo 21. Row t
+and column u record how many labels from I_t occur at sites in I_u. For an
+integer table, total 2100 and every cyclic two-by-two sum equal to 19 or 20
+are necessary and sufficient. A sum of 20 at (t,u) places label 10t-1 at
+site 10u-1, all modulo 21. The test also reconstructs the three-by-three
+local tables used to compare a pair of forward and inverse walk steps.
+
+Reproducing the 21-site checkpoint at odd budget 39
+
+On the Mac used for this checkpoint, the following setting selects the SDK
+matching /usr/bin/c++. Other C++17 installations can use their default SDK.
+
+export SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX12.1.sdk
+
+python3 -B -W error verify_twentyone_progress.py --graph tables21/ten-walk.txt
+unzip -p twentyone_root_progress.zip projection-roots.txt > tables21/projection-roots.txt
+c++ -O3 -std=c++17 verify_twentyone_joint_intersections.cpp -o tables21/verify_joint_intersections
+./tables21/verify_joint_intersections tables21/ten-walk.txt --require-excluded < tables21/projection-roots.txt
+
+The ZIP includes the two input mask and endpoint tables, their ordered root
+checkpoint, all twenty terminal words, and the full joint-interval scan.
+The Python verifier regenerates the canonical ordering from the raw tables,
+checks the recorded DFS terminal counts, applies every turn on distinct labels,
+and evaluates the exact circular adjacent-distance lower bound with parity.
+The two input hashes and the hash of the canonical ordering are in the script.
+The recorded 6,234 completed DFS traversals are a progress checkpoint. The
+Python verifier reads their visit counts. The separate C++ verifier recomputes
+all 103 additional exclusions by iterating the joint intersection constraints.
+The two sets are disjoint. Together they cover 6,337 roots and leave 5,063.
+
+To repeat the complete joint-interval pass on all 5,166 roots outside the
+completed traversals, use the following commands. The expected stderr summary
+is "103 excluded of 5166 tested".
+
+unzip -p twentyone_root_progress.zip projection-scan.tsv > tables21/projection-scan.tsv
+cut -f1 tables21/projection-scan.tsv > tables21/projection-all-roots.txt
+./tables21/verify_joint_intersections tables21/ten-walk.txt < tables21/projection-all-roots.txt > tables21/projection-all-results.txt
+tr '\t' ' ' < tables21/projection-scan.tsv | cmp - tables21/projection-all-results.txt
+
+To repeat the alternative terminal-chart check with the larger tables above,
+use the following two commands.
+
+python3 -B -W error verify_twentyone_progress.py --boards > tables21/checkpoint-boards.txt
+./tables21/verify_walk_terminals shortened_grid_profiles.txt tables21 39 < tables21/checkpoint-boards.txt
+
+The complete unrestricted 21-site certificate, (615)
+--------------------------------------------------
+
+Use Python 3.10 or later with assertions enabled. In addition to the initial
+archive, keep twentyone_root_frontier.zip and verify_twentyone_frontier.py in
+the project directory. Together the two checkpoints cover every odd board at
+39 turns. The two archive SHA-256 digests, in chronological order, are
+
+0350d9a50d6749005f45e6a50b3a969de912644098c0e9333a2a6f119e05969d
+8c63ac37cdd04bbcf32d9d6b3ea6554539de7aa111a5903d3f7e8ab6e3fdc074
+
+python3 -B -W error verify_twentyone_frontier.py --graph tables21/ten-walk.txt --pending tables21/remaining.txt
+python3 -B -W error verify_twentyone_frontier.py --boards > tables21/all-odd-terminals.txt
+./tables21/verify_walk_terminals shortened_grid_profiles.txt tables21 39 < tables21/all-odd-terminals.txt
+
+The frontier checker reconstructs the 22,763-mask ordered graph and 11,400
+roots, reads the completed traversal claims, and replays all 35 terminal words.
+There are 11,297 completed traversals with 1,438,682,851 visits, 71 full
+assignments and 35 odd leaves. Eight leaves have exact distance 31 and 27
+have exact distance 33. The 103 independently recomputable joint projections
+cover all other roots. The pending file is empty. For any method, --claims
+METHOD emits the root identifier, visits, leaves, and odd leaves.
+
+For independent branch replay, extract twentyone_two_ended_sources.zip into
+a fresh directory. Extract fourcut-masks-10-1.bin and fourcut-layer-39.bin
+from twentyone_root_progress.zip into the same directory. Its README.txt
+gives the commands to regenerate the physical tables from finite line BFS,
+rebuild the projected graph, and repeat any individual traversal or the
+entire census. With those inputs prepared, run the following from the
+extracted source directory, replacing PROJECT with the absolute project path.
+
+python3 -B -W error replay-frontier.py PROJECT --sample
+python3 -B -W error replay-frontier.py PROJECT --all
+
+For the incremental methods the helper supplies --audit, so a visit limit
+cannot certify an incomplete traversal. Each recorded leaf is compared with
+the full 21-label board in the word archive. Rebuilding the mask priorities
+and checking the words alone takes much less work than repeating the DFS.
+
+The separate sharp searches use 78,521 odd roots at 37 and 35,269 even roots
+at 38. The standalone signed-root-counts and signed-screen commands and
+checkpoint files are described in the same README. A terminal in these
+partial searches is an individual permutation, while a completed exclusion
+certifies the whole starting branch.
+
+The sharper unrestricted checkpoint and the rotated-involution result (620)
+
+In the extracted source directory, verify-sharp.py --project PROJECT --replay
+repeats every completed exclusion at 37 and 38. Set WRAPPED4_TABLES to the
+directory of the twelve-site tables as above. At 37 the completed counts
+are 17,909 structural, 3,444 physical, 1,178 single-turn and 1,142 Hall
+traversals. At 38 they are 6,133, 795, 779 and 755. The remaining root
+counts are 54,848 and 26,807. An interrupted traversal earns no exclusion.
+
+For rotations of involutions the two remaining odd offsets are now closed.
+The maxima are exactly 37 over the odd boards and 38 over the even boards. Rotation by ten and its composition with a neighboring
+transposition attain the even and odd maxima. All 157,042 root and shift
+pairs are listed in shifted/claims.tsv, totaling 52,784,871 visits. The two
+residual word representatives both have exact distance 33. On input the
+word checker recalculates circular adjacent distance and replays all turns.
+The universe consists of 1,219,554,274,386 even and 1,299,451,546,638 odd
+boards. The following commands apply inside the extracted source directory.
+
+python3 -B -W error shifted/verify.py PROJECT
+python3 -B -W error shifted/verify.py PROJECT --replay sample
+python3 -B -W error shifted/verify.py PROJECT --replay controls
+python3 -B -W error shifted/verify.py PROJECT --replay all
+
+The independent reconstruction of the threshold graphs is described in
+README.txt. GRAPH-SHA256SUMS.txt and PHYSICAL-SHA256SUMS.txt check the
+regenerated inputs. Their generators and the physical word checks are
+included alongside every contributing traversal implementation.
+
+Additional unrestricted signed exclusions, 24 November 2026 at 22:05 UTC
+
+The sidecar twentyone_sharp_exclusions.zip has SHA-256
+44e486ee1a14c93e8a7330394bd3ab9f9e04de064dd6ad22cfd17db6552bac8c.
+Expand it over the extracted twentyone_two_ended_sources.zip directory to
+load the two cumulative signed claim tables. Its SHARP-UPDATE.txt gives
+reproduction commands. The 983 added odd branches at budget 37 have
+16,132,552 visits and 90 terminal assignments. All 44 of the requested
+sign have physical sorting certificates. The 513 even branches at budget
+38 have 1,937,123 visits and no terminal assignment. All 1,496 exclusions
+were independently rerun with the published full Hall and terminal code.
+The respective totals are 24,656 and 8,975, leaving 53,865 and 26,294.
+
+Further unrestricted exclusions and the high adjacent-distance layers
+
+The nine-rank window sidecar twentyone_nine_window_sources.zip has SHA-256
+f4ce647b95cede4a73eed3e3d12237732efd463dec9698908a520b03c7f026e5.
+Unpack it after the two source and signed table archives described above.
+Its NINE-WINDOW.txt gives the exact extraction order. With the physical
+tables prepared and WRAPPED4_TABLES set, run from the extracted directory
+
+python3 -B -W error verify-nine.py PROJECT --replay controls
+python3 -B -W error verify-nine.py PROJECT --replay all
+
+The independent physical control checked all sixteen choices of known
+endpoints on 35,840 partial assignments. The fresh traversal reproduced all
+342 disjoint root exclusions, including 74 odd Hall traversals with
+4,077,225 visits. At budgets 37 and 38 the cumulative excluded counts are
+24,997 and 8,976. They leave 53,524 and 26,293 roots respectively.
+
+For the finite layer proof, run the public files in the project directory.
+TABLE_DIRECTORY contains w4_packet_radius_0.bin through
+w4_packet_radius_6.bin, generated by certify_packet.cpp. Both scripts
+regenerate signed graphs from the released baseline archives. The full
+replays can be restricted to a single support size using --moved.
+
+python3 -B -W error verify_twentyone_adjacent_layers.py
+python3 -B -W error verify_twentyone_adjacent_layers.py --replay TABLE_DIRECTORY --sample
+python3 -B -W error verify_twentyone_adjacent_layers.py --replay TABLE_DIRECTORY
+python3 -B -W error verify_twentyone_high_layers.py
+python3 -B -W error verify_twentyone_high_layers.py --replay TABLE_DIRECTORY --adjacent 102
+
+At adjacent distances 104 and 103 the first script reconstructs the frozen
+source checkpoint, enumerates every core and cyclic support at the required
+relative defect, and sends surviving labeled boards to the physical terminal
+checker. At six defects a second literal permutation enumeration reproduced
+all five residual multisets. The counter table twentyone_adjacent_layer_counts.txt
+gives every filter total by support size. The high-layer checker also identifies
+inversion followed by reflection, and counts these support orbits independently
+by Burnside's lemma. At distance 102 the public implementation repeated every
+one of the 2,033,786,940 representative tests, including 12,898,503 terminal
+charts. Each full replay checks that the unresolved count is zero.
+
+A 21-site instance of the fixed-run equality (632)
+--------------------------------------------------
+Reverse sites 0 through 11, fix sites 12 through 20, and add ten to every
+target modulo 21. The resulting board and a sorting word are
+0 20 19 18 17 16 15 14 13 12 11 10 1 2 3 4 5 6 7 8 9
+1 -3 1 -3 1 -10 -11 -12 -13 -7 -8 -9 -10 21 20 19 18 17 3 2 1 21 20 -11 13 -11 13 -11 -4 -5 6 7 6 3 2 -5
+The six disjoint chords have zero crossings. Equation (45) gives adjacent
+distance 10*11−6 = 104, also recovered by direct minimum-lift inversion
+count. Even parity rounds ceil(104/3) up to 36. The 36 signed starts
+replay to identity. Function fixed_run_chart((6,), (), 4, 5) in
+verify_reversed_blocks_fixed_runs.py reconstructs the word.
+
+Complete adjacent-distance layers 100, 101 and 102, 24 November 2026
+------------------------------------------------------------------
+The representative counts are grouped by their first successful certificate.
+
+d2       representatives   signed endpoint    higher odd neighbor   physical chart   open
+102        2,033,786,940      1,974,515,657          46,372,780         12,898,503     0
+101       10,942,738,076      7,244,758,249                   0      3,697,979,827     0
+100       50,081,761,520     47,066,961,749       2,950,739,953         64,059,818     0
+
+The even 100 claim uses odd 101. The complete support and rank-order
+multiplicities are recorded in twentyone_high_layer_counts.txt. Run
+
+python3 -B -W error verify_twentyone_high_layers.py
+python3 -B -W error verify_twentyone_high_layers.py --replay TABLE_DIRECTORY --sample
+python3 -B -W error verify_twentyone_high_layers.py --replay TABLE_DIRECTORY
+
+The default recomputes the Burnside counts, rank-order counts and labeled
+totals. A second build repeated all 2,033,786,940 cases at 102. Across all
+54 rows it also repeated 263,777,344 representative checks, including
+14,864,693 physical terminals, on one of 251 support shards per row.
+The 100, 101 and 102 layers have respectively 4,106,152,608,990,
+902,704,723,632 and 168,495,939,232 physical inputs. Including every
+higher layer gives 5,206,986,182,016 distinct covered boards. A possible
+odd 39 has d2 <= 99. An even 40 has d2 <= 98 and all 42 neighbors at 39.
+
+Sharp agreement neighborhoods and exact highest layers, 25 November 2026
+----------------------------------------------------------------------
+The even 36-turn tests on seven widths and supports 3 through 6 covered
+1,320,389 representatives; the previous interior-width theorem covers
+the four other unsigned widths. The complete fourth-defect test at
+widths 9 and 10 covered 376,236 representatives on supports 7 and 8.
+All 2,104 terminal words were replayed in 75,744 turns. Equations (633)
+and (635) give physical distances 38,37,36,37,36 at circular adjacent
+distances 110,109,108,107,106, for every board in the corresponding layer.
+
+The Hamming neighborhoods of radius nine around the 21 rotations are
+disjoint and contain 892,242,994,062 boards. Every odd member has d4 <= 37
+and every even member d4 <= 38. For 7, 8 and 9 moving sites the full
+traversals tested 57,694,626, 807,656,850 and 10,433,379,880 representatives.
+No physical terminal remained unresolved. Each row and filter appears
+in twentyone_rotation_support_counts.txt, with literal words in
+twentyone_rotation_support_words.txt. A separate rebuild verified all
+28 sparse radius-36 rows, all four defect-four rows, the entire seven-site
+census and a shard of all 8- and 9-site widths. The nine-site shards alone
+comprised 42,585,224 representative tests.
+
+python3 -B -W error verify_twentyone_rotation_support.py
+python3 -B -W error verify_twentyone_rotation_support.py --replay TABLE_DIRECTORY --sample
+python3 -B -W error verify_twentyone_rotation_support.py --replay TABLE_DIRECTORY
+
+The optional --width and --moved choices restrict a replay. --even-36
+selects the sharper sparse or fourth-defect computations. The source
+archives and regenerated signed graphs are those of the high-layer proof.
+
+Unrestricted signed roots, 25 November 2026 at 00:27 UTC
+------------------------------------------------------
+Overlay twentyone_remaining_root_update.zip on the prepared nine-window
+source tree. Its SHA-256 is
+64fb5d4c9436d8fa5f867d13e1341a1569edd6db7d5a3bd39e13b38d9033ea09.
+Use REMAINING-UPDATE.txt inside the ZIP to replay either the merged nine-rank
+ledgers or only the 186 additions. A fresh build repeated all 174 odd Hall
+traversals (5,820,013 visits, 35,684 leaves, 17,775 odd physical terminals)
+and all 12 even window exclusions (108,103 visits). The merged graph audit
+found 25,171 and 8,988 distinct excluded roots, leaving 53,350 at odd
+budget 37 and 26,281 at even budget 38.
+
+Total circular travel and an interior family, (637)--(642)
+--------------------------------------------------------
+Here W is the sum of the shorter physical site-to-home distances. At budget
+37 all odd boards with W <= 123 or W >= 184 are covered. At budget 38 all
+even boards with W <= 134 or W >= 180 are covered. The two low-travel
+walks use the chronological leakage of the 21 translated ten-sets. All
+16 independent starting-mask shards at odd 120 and even 134 reproduced the
+initial counts. At the stronger odd bound 123 the eight starting-mask shards
+closed all 17,487,900,147 visits, with 7,496,098,568 priced prefixes and
+15,092,483 certified physical terminals. Two control shards of width 1/251 also closed
+without using partial-assignment prices. For the high even calculation,
+12,783,612 signed leaves led to 9,705,898 physical chart tests at deficit 28.
+At even deficit 30 the one-turn descent into the odd deficit-26 theorem
+certified 19,687,064 signed leaves and 3,815,978 physical chart tests. A separate
+unpriced odd calculation for W >= 186 passed all 857,816,901 tests.
+At W >= 184 the clean-seam traversal used 33,508,246 prefix certificates
+across eight shards and checked 578,563,418 signed terminals, including
+542,062,571 physical chart tests. The independent full traversal without
+those prefix prices had 697,697,249 signed and 658,253,338 physical tests.
+The full even low-travel run without prefix prices also closed, with
+21,795,329,575 visits and 97,816,454 successful physical chart tests.
+
+python3 -B -W error verify_twentyone_travel_ranges.py --count-source
+python3 -B -W error verify_twentyone_travel_ranges.py --replay TABLE_DIRECTORY
+python3 -B -W error verify_twentyone_travel_ranges.py --replay TABLE_DIRECTORY --cap 38 --mode deficit
+python3 -B -W error verify_twentyone_travel_ranges.py --replay TABLE_DIRECTORY --cap 37 --mode travel --plain
+
+The replay checks all seven packet-table hashes against twenty_certificate.txt
+and rebuilds the signed graphs from the earlier source archives. Priced walks
+also need the local marked-endpoint, prefix and alternating tables at widths
+ten and eleven from the physical archive manifest. The optional --plain runs
+without them. The default count uses the permanent and determinant at an
+exact integer radix. --count-source separately regenerates the ordinary
+travel polynomial by subset recurrence. The two methods agreed on all 211
+coefficients. The four ranges contain 45,578,688,129,672,932,907 boards.
+
+python3 -B -W error verify_fourth_layer_windows.py
+python3 -B -W error verify_antipodal_clean_cuts.py
+c++ -O3 -std=c++17 verify_seven_antipodal_deficit.cpp -o /tmp/w4-seven
+/tmp/w4-seven seven_antipodal_words.txt
+
+The first command replays 48,510 separate 37-turn words on 21 sites at
+adjacent distance 91 and a further 504 examples up to 201 sites. The last
+two commands check the finite part of the sharp travel theorem at every
+odd size. They require only a C++17 compiler and the 47,764-byte word bank
+with SHA-256 20b356c8e5caf8160aee0173f0c2aa6ef07d38c3ec3f79301cde6886536a362c.
+All 1,100 local and four terminal words were replayed, and every one of
+the 15,700,944 cyclic orbits in the finite case analysis was certified.
+
+The exact maxima on the five top adjacent layers at every conjectured size
+are tabulated in (643). Equation (644) gives the two distances 35 and 37 on
+the whole 21-site layer d2 = 105. The exceptional small circle and the
+11-site sharp witness can be reproduced independently of any price tables.
+
+c++ -O3 -std=c++17 verify_top_five_profiles.cpp -o /tmp/w4-layer-profiles
+/tmp/w4-layer-profiles
+python3 -B -W error verify_small_support_geodesics.py
+
+Circular run bounds and two additional signed classes
+----------------------------------------------------
+python3 -B -W error verify_three_run_diameter.py
+python3 -B -W error verify_four_run_diameter.py
+python3 -B -W error verify_twentyone_cycle_and_rotation_classes.py
+python3 -B -W error verify_twentyone_cycle_and_rotation_classes.py --replay TABLE_DIRECTORY --mode cycles
+python3 -B -W error verify_twentyone_cycle_and_rotation_classes.py --replay TABLE_DIRECTORY --mode rotations
+
+The first two commands reproduce (645) and (646), including the seven
+four-run exceptions in four_run_exceptions.txt. The remaining commands
+verify (647) and (648). The cycle calculation fixes one of the 21
+antipodal transpositions, then works on unoriented odd cycles in a fixed
+inventory. The rotation calculation chooses exceptional rows, distributes
+zero and unit arrows on the intervening intervals and permutes the missing
+targets. The full independent counts use odd-cycle tours and fixed-support
+derangements. Both physical replays use the same seven authenticated
+packet tables and the same signed graph archives as the travel verifier.
+
+Exact run maxima and the signed 21-site census, (649) and (650)
+---------------------------------------------------------------
+python3 -B -W error verify_strict_run_profiles.py
+python3 -B -W error verify_twentyone_run_census.py
+python3 -B -W error verify_twentyone_run_census.py --replay TABLE_DIRECTORY
+python3 -B -W error verify_twentyone_run_census.py --even-36 --replay TABLE_DIRECTORY
+
+The first command derives all 103 exceptional seeds, replays 4,243 moves and
+checks the growth cuts for arbitrary repetitions. It also replays 5,503 moves
+on 71 enlarged boards. The other commands count the signed run classes from
+odd-width block inversions and rebuild the signed graphs and physical charts
+from authenticated inputs. At most nine runs suffice for the signed caps
+37 and 38, covering 89,074,658,862 labeled boards. All 44,524,289,901 even
+nonrotations through nine runs meet the stronger cap of 36. The only two
+strict nine-run terminal exceptions have adjacent distance 106. Their literal
+36-move sorting words are replayed by the public verifier. The signed maxima
+are attained at each exact run count from three through nine.
+
+All-size five-run proofs, (651) and (652)
+----------------------------------------
+python3 -B -W error verify_five_run_steps.py
+python3 -B -W error verify_five_run_diameter.py
+
+For every conjectured size the exact maximum on at most five circular runs
+is B. At exactly five runs in steps of two, the exact maximum is B-1 at
+sizes congruent to 3 modulo 6, and B otherwise. The step verifier reconstructs
+229 endpoints from the two rectangle routes. For the other six target orders
+the second command rebuilds verify_five_run_ranges.cpp, matches every one of
+the 15,220 finite exceptions to a recorded word, and checks the admissible
+cuts required for all larger circumferences. All 7,672 enlarged layouts
+and their 1,062,649 individual turns were also replayed.
+
+python3 -B -W error verify_five_run_diameter.py --strict
+
+Equation (653) gives the exact five-run maximum B-1 throughout n=6k+3
+from size fifteen, and B at every other conjectured size. The strict
+run has 833,590 reduced charts, 9,958 exceptional endpoints and 635,677
+seed turns. The 1,847 qualifying ordinary words are reused. The 8,111
+remaining words are in five_run_strict_words.txt.gz. All 6,040 enlarged
+layouts passed 649,711 further physical moves.
+
+Six-run bounds and insertion tests, (654) through (658)
+-------------------------------------------------------
+python3 -B -W error verify_run_reduction.py
+python3 -B -W error verify_alternating_six_runs.py
+python3 -B -W error verify_six_long_runs.py
+python3 -B -W error verify_six_long_runs.py --width-two
+c++ -O3 -std=c++17 verify_top_five_profiles.cpp -o /tmp/w4-layer-profiles
+/tmp/w4-layer-profiles
+
+The alternating six-run class has exact maximum E(T-2) for every n >= 11.
+The last command computes the full nine-site group and finds 60 maximizers at
+eight among 432 distinct boards in that class. Its larger-size construction
+uses alternating_six_run_words.txt.gz. At six runs the area estimate 3d <=
+b(n-b)+1 holds whenever every run has width at least two. The width-two
+verifier reconstructs 66,548 endpoints, checks the prescribed cuts, replays
+1,131,728 seed turns and tests 11,102 additional odd-quota charts. It reads
+six_width_two_words.txt.gz. The width-three verifier uses six_long_run_words.txt.gz.
+
+For the six-run cases still open, the proof gives a sufficient insertion
+test through size 71, or 72 for B-1 on the strict residue. Verification of
+the support bound and of the reduction does not certify the missing words.
+
+Direct odd-root exclusions at 21 sites, (659)
+--------------------------------------------
+python3 -B -W error verify_twentyone_odd_frontier.py
+python3 -B -W error verify_twentyone_odd_frontier.py --replay TABLE_DIRECTORY --workers 4
+
+The first command checks the five source and checkpoint archive digests,
+regenerates the 78,521 canonical masks at budget 37, and verifies the previous
+25,171 exclusions and all 1,869 additional disjoint records. The second
+checks the physical tables and replays the completed Hall traversals from
+freshly compiled source, matching every visit and terminal count per root.
+TABLE_DIRECTORY contains the same packet and marked-window files used by
+the signed search above. There are 14,946,063 visits, 6,722 leaves, 3,352
+odd terminals and zero unresolved odd terminals in these new certificates.
+At radius 37 the odd search now has 27,040 excluded and 51,481 open roots.
+The even search at radius 38 has 8,988 excluded and 26,281 open roots.
+
+SHA-256 of twentyone_odd_frontier.tsv
+e468397183dc39fba57bea478b217d3a654b6dba19e07f09684d893979b76ce4
+
+
+Every order at six runs, (660) through (662)
+-------------------------------------------
+python3 -B -W error verify_six_singleton_diameter.py
+python3 -B -W error verify_six_singleton_diameter.py --strict
+
+Both modes reconstruct the reductions and check the admissible cuts. The
+word files are six_singleton_words.txt.gz and six_singleton_strict_words.txt.gz.
+They contain 420 and 937 words respectively. The same two modes replay 652
+and 874 enlarged boards. The C++ eleven-site radius computation in
+verify_top_five_profiles.cpp finds exactly 198 six-run boards taking eleven.
+
+Ten-run and eleven-run signed caps on the 21-site circle, (663) and (664)
+-----------------------------------------------------------------------
+python3 -B -W error verify_twentyone_ten_runs.py
+python3 -B -W error verify_twentyone_ten_runs.py --replay TABLE_DIRECTORY --workers 4
+python3 -B -W error verify_twentyone_ten_runs.py --eleven-lengths
+python3 -B -W error verify_twentyone_ten_runs.py --eleven-lengths --replay TABLE_DIRECTORY --workers 4
+
+The ten-run traversal closed 25,340,005 final physical tests. At eleven runs,
+the direct calculation for longest widths 2, 6 and 7 closed 417,534,131.
+For longest width at least 8 use the common-interval certificate (542).
+An independent signed inclusion-exclusion counts the eleven-run boards at
+each longest width. It recovers 803,539,269,351 even and 802,937,438,856
+odd boards covered by (664).
+
+Unrestricted odd roots and rank conditioning, (665)
+---------------------------------------------------
+python3 -B -W error verify_twentyone_odd_frontier.py --extension
+python3 -B -W error verify_twentyone_odd_frontier.py --extension --replay TABLE_DIRECTORY --workers 4
+python3 -B -W error verify_twentyone_odd_frontier.py --extension --conditioned --replay TABLE_DIRECTORY --workers 4
+
+The 59 roots are disjoint from the 27,040 in (659). The baseline solver's
+9,707,741 visits, 13,939 leaves and 6,967 odd terminals have zero unresolved
+terminals. The optional rank test is in twentyone_conditional_rank.hpp.
+SHA-256 of twentyone_odd_frontier_extension.tsv
+b66fc41a1a60fd479b4cfeef73c4bdff7c9b4ed83648ad200d6bc458de0074af
+
+
+Short moving runs that overlap their destinations, (666)
+-------------------------------------------------------
+python3 -B -W error verify_wide_moving_runs.py
+
+On nonrotations this analytic bound saves at least two turns from B_n.
+The verifier checks 41,323 quota charts, including 17,396 donor splits, and
+replays 152,351 physical moves on 1,125 boards.
+
+Signed score and degree exclusions, (667)
+-----------------------------------------
+python3 -B -W error verify_twentyone_odd_frontier.py --score-budget 37
+python3 -B -W error verify_twentyone_odd_frontier.py --score-budget 38
+python3 -B -W error verify_twentyone_odd_frontier.py --score-budget 37 --replay TABLE_DIRECTORY --workers 4
+python3 -B -W error verify_twentyone_odd_frontier.py --score-budget 38 --replay TABLE_DIRECTORY --workers 4
+
+The original solver's 113 odd and 511 even exclusions use 4,354,033 and
+6,796,352 visits, respectively. None reaches a complete labeled assignment.
+The smallest remaining canonical scores are 115 and 84. All 926 even
+canonical roots of outgoing degree one through three have completed.
+SHA-256
+dc8720b6446789a6b6f5158f8f621e022cb49a7204d94ed31f937cd7f6268291  twentyone_score_37.tsv
+de5f0a337ec584a193f03bd6689c2a53c05f305bfe14e82b0925e5848673375f  twentyone_score_38.tsv
+
+
+Disjoint short moving runs, (668)
+---------------------------------
+python3 -B -W error verify_wide_moving_runs.py
+
+The same verifier checks the residual inequality on 4,012 mixed layouts,
+with 17,942 quota choices, and replays 383 additional labeled words
+totaling 82,097 four-turns.
+
+
+One seven-site increasing run at any offset, (669)
+---------------------------------------------------
+python3 -B -W error verify_twentyone_agreeing_run.py
+python3 -B -W error verify_twentyone_agreeing_run.py --replay TABLE_DIRECTORY --workers 7
+
+Odd/even physical caps are 37/38. For width seven the other 14 ranks
+are arbitrary. The width-five statement uses the eleven signed offsets
+of magnitude at most five and arbitrary order of the other sixteen ranks.
+Signed census at longest width at least seven, including rotations:
+  even 17,849,727,816,501; odd 17,849,727,816,627.
+At exactly seven: even 16,582,289,916,276; odd 16,582,289,916,423.
+The even seven-site search uses 492,763 visits at unsigned offsets 0..10.
+The odd search uses 1,512,496 visits at 0..9. At 10, all seven shards
+use 22,378,931 visits, with 588 signed terminal boards and zero open.
+This sum counts the shared depth-zero node once per shard. Width five
+examines all 4,368 ten-rank masks at each offset 0..5, for both signs.
+The optional --baseline omits the geometric cuts at the central odd offset.
+This independently gives 24,800,731 visits, 750 odd terminals and zero open.
+
+
+Seven runs of minimum width two, every size, (670)
+-------------------------------------------------
+python3 -B -W error verify_seven_long_runs.py
+The option --fixed 1, 2 or 3 checks one of the three disjoint counts.
+The 387,871 low-defect charts use 8,212,741 physical seed turns.
+Checks include both signs of insertion in every named gap, with
+1,818,325 enlarged turns on 24,243 explicit examples. The 88,418
+middle charts use 2,872,920 physical turns. All words sort.
+SHA-256 of the 34,083 exceptional words:
+79d3bd38cf47db1e0ff4adaea838a722ae19e4d78b1bbfe507104bb8b4e6baec  seven_width_two_words.txt.gz
+
+Shorter prescribed runs at each offset, (671)
+--------------------------------------------
+python3 -B -W error verify_twentyone_anchored_windows.py
+python3 -B -W error verify_twentyone_anchored_windows.py --replay TABLE_DIRECTORY --workers 6
+
+For unsigned displacements 0 through 10 the sufficient widths are
+odd  3 3 3 3 3 4 4 5 6 7 7
+even 3 3 3 3 3 3 4 4 5 6 7.
+Width seven uses (669). All other 19 searches finish, using 73,855,233
+odd and 13,622,231 even visits, with zero physical terminal checks.
+One fixed starting rank and the straight placements cover respectively
+29,544,461,352,806,400 odd and 35,946,747,880,243,200 even boards.
+The even one-turn extension gives 258 prefix-free placements. Across
+all 21 starts the pairwise-overlap lower counts are 576,129,701,061,195,120
+odd and 4,364,044,293,211,218,000 even boards.
+
+Two-turn saving for seven nonsingleton runs, (672)–(673)
+------------------------------------------------------
+python3 -B -W error verify_seven_long_runs.py --save-two
+Add --fixed 1, --fixed 2, or --fixed 3 for disjoint independent replays.
+
+The 1,387,593 initial charts give 1,387,575 direct certified seeds.
+Replace 18 eleven-site charts by 60 charts with a triple retained in
+each deficient gap. All 1,387,635 physical seeds use 36,186,703 moves.
+The 86,786 explicit growth replays use another 6,782,283 moves. All
+231,730 middle-defect physical words use 8,975,900 moves. No cases open.
+SHA-256 of the 101,372 saved words (including all 60 replacements):
+6a0e17c977036ca1d72a96d2f2831c427e7518c48ab09de48fd55e42d076c42e  seven_width_two_saving_words.txt.gz
+
+At q <= 10 the moving-order census is empty for one or two fixed runs.
+For three it gives six compressed orders at q=8 and six at q=10.
+The public script verifies the construction with d₂ = T−8 through 150
+sites. The all-size winding argument and physical equality at n equal
+to 2 or 4 modulo 6 appear in (673).
+
+Seven-run boards with arbitrary fixed singletons, (674)
+------------------------------------------------------
+python3 -B -W error verify_seven_fixed_singletons.py
+The --fixed 2 and --fixed 3 options check complementary parts. Use
+(670) and (672) for the q <= 31 and single-donor cases.
+At fixed count 2 the replay verifies 1,040,020 physical seeds (36,981,294
+turns) and 65,002 enlarged words (7,454,776 turns). At fixed count 3 it
+verifies 87,168 seeds (2,589,530 turns) and 5,448 enlarged words
+(763,304 turns). Every seed has both insertion directions in every gap.
+SHA-256 of the 48,248 saved words:
+e98367ae4174b8d931404a87047790c611aa74bd67d9f5a3fd90abbc29c87c34  seven_fixed_singleton_words.txt.gz
+
+The rectangle bound at any number of runs, (675)
+-----------------------------------------------
+python3 -B -W error verify_wide_moving_runs.py
+The additional singleton test covers 88,529 quota charts and 66,641
+unit-by-unit rectangles. It physically replays 887 words (30,531 turns).
+
+On the verification host the C++17 runs for (669)–(674) used:
+export CXX=/Library/Developer/CommandLineTools/usr/bin/clang++
+export SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+The authenticated 21-site tables used for the --replay commands on this
+host were in /private/tmp/w4-interval-flow/search. The all-size seven-run
+verifiers use their workspace word files and build the census locally.
+
+All seven-run orders at every conjectured size, (676)–(678)
+----------------------------------------------------------
+python3 -B -W error verify_seven_mobile_diameter.py
+python3 -B -W error verify_run_adjacent_max.py
+
+At most seven increasing runs have exact maximum B_n for n=9 or n>=11.
+The three --fixed parts (one, two, three) respectively check 6,278, 6,728,
+and 4,886 physical endpoints, together using 1,123,186 seed turns.
+The additional 13,612 simultaneous enlargements use 1,997,026 turns.
+The normalized comparisons cover 55,786,236 assignments. The independent
+enumeration for a single donor recovers all 282 outstanding orders at q=10.
+The common seven/eight-block price code also reproduces both six-run modes.
+
+SHA-256 of the three seven-run word files
+2d577b716f1cff213d19deebf48be3e2ce58ac6609bd729e36072f094b61ee80  seven_mobile_one_words.txt.gz
+952c77cee0ee2ceba9ae052165c510aeb6a2bb7ef40eb657b6ea925b91338b96  seven_mobile_two_words.txt.gz
+080c78ec48646ae41fa1dd8ccbc6e160a05ad03edae8091577b3819e55c30361  seven_mobile_three_words.txt.gz
+
+The next unrestricted signed score levels, (679)
+------------------------------------------------
+python3 -B -W error verify_twentyone_odd_frontier.py --score-extension 37 --replay TABLE_DIRECTORY --workers 2
+python3 -B -W error verify_twentyone_odd_frontier.py --score-extension 38 --replay TABLE_DIRECTORY --workers 2
+
+Odd: 238 additional canonical roots, 7,695,206 visits, 212 leaves, 101
+target-parity leaves, zero unresolved. Even: 604 additional canonical
+roots, 16,590,134 visits, no complete board. The smallest remaining scores
+are 120 and 108. All 1,261 and 1,733 canonical masks below them are closed.
+6b749d28af0e46d97206c6d7ce498b915c3be6f52edc970e0c2c5008796761d6  twentyone_score_extension_37.tsv
+c529b00fe4db231764f42c480d2d6da6fb9642cdc092d0520bd6a76acfac2d6b  twentyone_score_extension_38.tsv
+
+A one-label transfer at unrestricted 21-site budgets, (680)
+------------------------------------------------------------
+python3 -B -W error verify_single_label_insertion.py
+All 32 rectangle minima have physical witnesses. 2,232 labeled lifted
+words, including the independent signed samples, use 63,103 turns.
+
+The complete eleven-run census and twelve runs of width at most two, (681)–(682)
+-------------------------------------------------------------------------------
+python3 -B -W error verify_twentyone_ten_runs.py --eleven-remaining 3 --replay TABLE_DIRECTORY --workers 3
+python3 -B -W error verify_twentyone_ten_runs.py --eleven-remaining 4 --replay TABLE_DIRECTORY --workers 4
+python3 -B -W error verify_twentyone_ten_runs.py --eleven-remaining 5 --replay TABLE_DIRECTORY --workers 3
+python3 -B -W error verify_twentyone_ten_runs.py --twelve-pairs --replay TABLE_DIRECTORY --workers 2
+
+For eleven runs the three longest lengths 3, 4 and 5 have 1,141, 3,500 and
+2,370 source bracelets and 1,214,673 orders each. Their 7,390,649,931,021
+labeled boards meet the sharp signed bounds. The physical chart counts are
+82,042,182, 392,045,572 and 405,785,771, with zero open. Combining (664)
+gives 4,498,689,057,534 even and 4,498,437,581,694 odd boards. The exact
+odd maximum is 37 in all three of the newly completed length classes.
+
+At twelve runs, longest length two gives 51,969,758,778 even and
+56,934,358,467 odd boards. The twelve bracelets and 13,469,897 orders
+per bracelet leave 16,939,101 physical tests after the earlier bounds.
+Every physical test succeeds, independently of the eleven-run theorem.
+
+Commuting compressed turns around an omitted label, (683)
+--------------------------------------------------------
+python3 -B -W error verify_single_label_insertion.py --commutations
+At absolute winding 0, 1, 2, 3 the 20-site distance thresholds are
+26,25,26,25 at budget 36, 27,26,27,26 at 37 and 28,27,28,27 at 38.
+All six rectangle searches are exhaustive. The independent controls
+enumerate 5,392 reordered compressed words over 120 labeled inputs.
+
+Unrestricted six-site and near-target three-site runs, (684)
+-----------------------------------------------------------
+python3 -B -W error verify_twentyone_agreeing_run.py
+python3 -B -W error verify_twentyone_anchored_windows.py --additional known-runs --replay TABLE_DIRECTORY --workers 2
+python3 -B -W error verify_twentyone_anchored_windows.py --additional inverse-windows --replay TABLE_DIRECTORY --workers 2
+Odd width 3, offset 5 gives 35,136,324 ordinary visits and 31,849,155
+inverse-prefix visits. Even width 6, offset 10 gives 25,702,101 ordinary
+visits and 24,276,114 inverse-prefix visits. No signed terminal survives
+either traversal. Reflection and (671) give the other stated offsets.
+
+Signed middle travel with patterns and overlapping windows, (685)–(686)
+----------------------------------------------------------------------
+python3 -B -W error verify_twentyone_pattern_travel.py
+python3 -B -W error verify_twentyone_window_travel.py
+The triple census gives at least 63,341,987,822,943,102 even and
+39,500,755,889,357,826 odd certified inputs within their middle travel
+bands. The six-window calculation gives at most 2,732,821,528,997,824,794
+odd and 480,735,040,947,989,062 even candidates over the whole group.
+Subtracting both from 21! proves 47,877,385,601,763,626,144 signed
+certificates as a lower bound. The two methods can cover the same board.
+
+Joint endpoint travel and four marked physical sites on six windows, (687)
+-----------------------------------------------------------------------
+python3 -B -W error verify_twentyone_window_travel.py --refine
+python3 -B -W error verify_twentyone_window_travel.py --marked TABLE_DIRECTORY
+The second command authenticates w4marked10ends.txt and w4marked11ends.txt.
+With both ten-rank panels paired at their actual endpoints, the counts are
+2,391,944,392,563,677,441 odd and 380,148,724,231,556,790 even.
+Applying the physical marked prices at all six windows leaves at most
+2,367,951,716,193,026,293 odd and 378,849,881,149,403,045 even. At least
+48,344,140,574,367,010,662 boards therefore meet their conjectured budgets.
+The direct seven- and nine-site enumeration reproduces both signs,
+including asymmetric four-mark tests.
+
+The full directed walk census at all 21 origins, (688)
+-----------------------------------------------------
+python3 -B -W error verify_twentyone_geodesic_trace.py --controls
+python3 -B -W error verify_twentyone_geodesic_trace.py --workers 4
+Budget 37, all roots and both orientations:
+529,856,096,671,264,765 even and 529,856,096,671,263,727 odd.
+Budget 38, all roots and both orientations:
+29,320,339,091,832,121 even and 29,320,339,091,831,793 odd.
+Use the odd count at 37 and even count at 38. The complement is
+50,531,765,735,946,344,152 labeled boards certified at their signed budgets.
+The 76 odd-budget and 33 even-budget ranges partition all 154,404 and
+66,948 active masks. The signed direct controls without a travel filter
+give 15/10, 346/364 and 16,259/16,032 at five, seven and nine sites
+respectively, in even/odd order.
+
+Eight alternating runs at arbitrary circumference, (689)
+-------------------------------------------------------
+python3 -B -W error verify_eight_alternating_runs.py
+For four fixed gaps alternating with four moving intervals, D's proposed
+bound holds at relative defect at least 38, total adjacent deficit at least
+46, or absolute width imbalance at least 12. A single four-cycle on the
+four moving slots is covered for every common moving width except two.
+There are 72 normalized moving-width entries. The literal checks replay
+576 words with 58,597 turns. The remaining 401 comparisons represent
+ordered moving widths and unsigned imbalances, with fixed gaps still free.
+
+Inverse signatures at the middle edge of every rank-window walk, (690)
+--------------------------------------------------------------------
+python3 -B -W error verify_twentyone_geodesic_trace.py --middle --workers 4
+Cap 37 gives 526,768,231,189,127,718 even and 526,768,231,189,126,770 odd.
+Cap 38 gives 28,773,220,307,140,043 even and 28,773,220,307,139,958 odd.
+Subtracting the relevant columns from 21! certifies at least
+50,535,400,720,213,173,187 boards. The nine-site direct controls on
+asymmetric inverse data give 7,168 even and 7,196 odd.
+
+Arbitrary circumference, width-two four-cycle and three short fixed gaps, (691)
+---------------------------------------------------------------------------
+python3 -B -W error verify_eight_four_cycle_growth.py
+The ordinary route supplies 7,830 of 11,178 seeds on 21 through 26 sites.
+The other 3,348 words are in eight_four_cycle_one_gap_words.txt.gz.
+The replay checks each seed and two opposite triple insertions twice,
+including the exact physical board, all required cuts and the length.
+
+Four-cycle with arbitrary moving width and four arbitrary fixed gaps, (692)
+-----------------------------------------------------------------------
+python3 -B -W error verify_eight_four_cycle_growth.py --all-gaps
+The new word bank eight_four_cycle_all_gaps_words.txt.gz contains 2,316
+alternatives. Of 19,479 orbits, (691) covers 3,984. All other seed words
+and mixed enlargements replay, with 845,082 and 3,025,809 turns.
+
+Two disjoint increasing intervals and trace-selected Hall roots, (693)
+-------------------------------------------------------------------
+python3 -B -W error verify_twentyone_two_runs.py --replay TABLE_DIRECTORY
+python3 -B -W error verify_twentyone_odd_frontier.py --trace-extension 37 --replay TABLE_DIRECTORY
+python3 -B -W error verify_twentyone_odd_frontier.py --trace-extension 38 --replay TABLE_DIRECTORY --workers 3
+For two fives the two budgets cover 64 and 34 patterns. All 134 signed
+physical terminals at the odd budget sort. Five and four at the even
+budget cover 71 patterns with zero terminals. The separate Hall search
+fully closes one further odd root and 246 even roots, leaving 51,070 and
+24,920 respectively. All 247 Hall searches received a separate replay.
+
+All eight-run canonical charts with four fixed gaps, at all sizes, (694)
+-----------------------------------------------------------------------
+python3 -B -W error verify_eight_alternating_runs.py
+python3 -B -W error verify_eight_four_cycle_growth.py --all-gaps
+python3 -B -W error verify_eight_transposition_growth.py --workers 4
+The two-transposition verifier rebuilds the 17 remaining moving types,
+96,264 fixed-gap seed orbits and their mixed insertions. It checks
+5,895,248 seed turns and 17,861,602 enlarged turns. One 18-site orbit
+uses a 24-site starting board for all its enlargements. The exact maximum
+is B_n in this alternating eight-run family for n >= 14, n = 2,4 mod 6.
+
+Inverse midpoint and four named sites in successive omissions, (695)
+-----------------------------------------------------------------
+python3 -B -W error verify_twentyone_geodesic_trace.py --middle --four-marks TABLE_DIRECTORY --workers 4
+At cap 37 the count is 521,451,839,948,903,534 even and
+521,451,839,948,900,764 odd. At cap 38 it is 28,233,191,902,323,460
+even and 28,233,191,902,322,824 odd. The restrictive test uses the
+first four edge omissions in each half-walk and the full inverse
+midpoint. Direct enumeration of the asymmetric nine-site control gives
+2,181 even and 2,127 odd. The combined signed coverage is at least
+50,541,257,139,858,215,776 of 21!.
+
+Twelve runs with one triple and every other width at most two, (696)
+------------------------------------------------------------------
+python3 -B -W error verify_twentyone_ten_runs.py --twelve-profile 3 2 --workers 2 --replay TABLE_DIRECTORY
+There are 170 boundary bracelets and 13,469,897 admissible target orders.
+Both native partitions returned zero open phases. All 210,443,257 final
+physical tests succeeded. Counts are 984,281,795,910 even and
+975,992,314,500 odd, with seven pairs and four singletons in each input.
+
+Eight-run canonical relative defect through six at every size, (697)
+-----------------------------------------------------------------
+python3 -B -W error verify_eight_six_defect.py 2 --workers 3
+python3 -B -W error verify_eight_six_defect.py 3 --workers 3
+All 511,399 reduced orbits were independently regenerated. The two-gap
+search checked 73,914 ordinary words, 108,511 stored words and 194
+rectangle cases. The three-gap totals are 163,405, 165,105 and 270.
+The checks replayed 22,870,063 seed turns, 75,634,342 enlarged turns
+and 39,893 additional rectangle turns. The two compressed word banks
+are authenticated by the verifier. This closes every eight-run board
+with d2 >= floor(n^2/4)-6 at n=9 or n>=11.
+
+Adjacent rank-window consistency and the optimal two-mark quotient, (698)
+----------------------------------------------------------------------
+python3 -B -W error verify_twentyone_sliding_windows.py TABLE_DIRECTORY --quotient
+The 38,798,760 states specify ten red positions, the first red and the
+first blue. The remaining counts at 36, 37 and 38 are 23,755,698,
+11,513,398 and 3,833,907. Every labeled completion of a certified state
+of the indicated parity meets its budget. The public regeneration checks
+every fixed-point projection on seven sites, all 840 signed shortest-path
+states in an asymmetric weighted control and 328 independent physical
+two-block price projections at 21 sites.
+
+Two disjoint four-label intervals on even 21-site boards, (699)
+-------------------------------------------------------------
+python3 -B -W error verify_twentyone_two_runs.py --case 4 4 38 --replay TABLE_DIRECTORY
+All 76 relative placements checked. The 31,047 selected masks contributed
+60,819,786 partial assignments and zero physical terminals. The signed
+family has 117,094,217,185,281 even boards. A possible distance-40
+board has at most one run longer than three, and its length is at most five.

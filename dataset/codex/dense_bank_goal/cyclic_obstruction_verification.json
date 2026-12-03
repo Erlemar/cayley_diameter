@@ -1,0 +1,33 @@
+{
+  "complete": true,
+  "table_sha256": "48d09c252fd3e3ce90d587809db8f1273c77153e66ed9bf953d56008b1d89559",
+  "word_sha256": "1095b2f8780ae31d31d6d81b3d726ac11402802f5cccd5f49987bb1a3035120f",
+  "catalogue_sha256": "212740c90ae811b34ced9f92e6036a4d762ef0ea9996e8369e43b71c830289aa",
+  "catalogue_rows": 2334,
+  "source_quota_and_exact_cost_checks": 2334,
+  "maximum_kernel_minimum_height": 12,
+  "maximum_kernel_support": 23,
+  "parity_edge_checks": 2227,
+  "annihilator_product": 0,
+  "trim_checks": 10,
+  "cyclic_cuts": 124,
+  "banks_per_cut": 4,
+  "normal_closed_paths": [],
+  "normal_anchor_paths": [],
+  "special_anchor_paths": [],
+  "six_tiles_present": 0,
+  "scope": "rejected by the frozen four-bank cyclic kernel language; no diameter counterexample",
+  "checker_sha256": "e918458dd6eeeda9aa727d7d7a95984c059966c40d13e5e548e45fbf58185365",
+  "existing_parser_confirmation": {
+    "accepted": false,
+    "existing_parser_brute_consistency": true,
+    "letters": 124,
+    "pairs": 62,
+    "parity": 0,
+    "binary_sha256": "17fd6a719469e51436c3bfbbc4069bc927097463626758287279859f8f14bb80",
+    "frontend_sha256": "50c05cc6fa29f73bf12fa4e1c164a861e7ebd3cfc88ada9a0b40458a2e2ce019",
+    "parser_source_sha256": "7dfc781d7f233a936d304cea637db105835a089a90814bfdf1a4bcfaf22f2720",
+    "table_sha256": "48d09c252fd3e3ce90d587809db8f1273c77153e66ed9bf953d56008b1d89559",
+    "word_sha256": "1095b2f8780ae31d31d6d81b3d726ac11402802f5cccd5f49987bb1a3035120f"
+  }
+}

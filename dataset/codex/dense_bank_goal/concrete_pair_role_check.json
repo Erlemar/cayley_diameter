@@ -1,0 +1,864 @@
+{
+  "complete": true,
+  "height": 12,
+  "checked_sources": 23,
+  "found": 0,
+  "visited_states": 214,
+  "records": [
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        12,
+        0,
+        0,
+        0,
+        0,
+        11,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 16
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        12,
+        0,
+        0,
+        0,
+        11,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 18
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        12,
+        0,
+        0,
+        11,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 10
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        0,
+        12,
+        0,
+        11,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 12
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        0,
+        0,
+        13,
+        12,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 3
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "initial_code": [
+        12,
+        0,
+        0,
+        0,
+        13,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 7
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        12,
+        0,
+        0,
+        13,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 3
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        12,
+        0,
+        13,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 3
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        0,
+        12,
+        13,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 5
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "initial_code": [
+        12,
+        12,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 10
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "initial_code": [
+        12,
+        0,
+        12,
+        0,
+        1,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 3
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "initial_code": [
+        12,
+        0,
+        0,
+        12,
+        1,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 3
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        12,
+        12,
+        0,
+        1,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 4
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        12,
+        0,
+        12,
+        1,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 4
+    },
+    {
+      "types": [
+        0,
+        4
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        12,
+        12,
+        1,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 11
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        0,
+        0,
+        12,
+        11,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 28
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        0,
+        14,
+        0,
+        11,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 3
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        12,
+        0,
+        0,
+        1,
+        0,
+        10,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 23
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        12,
+        0,
+        1,
+        0,
+        10,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 20
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": -1,
+      "budget": 2,
+      "weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        12,
+        1,
+        0,
+        10,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 12
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "initial_code": [
+        12,
+        0,
+        0,
+        1,
+        12,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 9
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        12,
+        0,
+        1,
+        12,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 3
+    },
+    {
+      "types": [
+        0,
+        5
+      ],
+      "height": 12,
+      "correction": 1,
+      "budget": 0,
+      "weights": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "initial_code": [
+        0,
+        0,
+        12,
+        1,
+        12,
+        0,
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "status": "exhausted",
+      "path": null,
+      "new_states": 4
+    }
+  ],
+  "maximum_possible_depth": 12,
+  "restrictions": "nonwrapping window only; no typed, sign, depth, or node cap",
+  "scope": "local pair bank roles at h=12; not a cyclic-language rejection",
+  "checker_sha256": "eefc22344992a0e3ac0c8f7e21b934baf7e34c22523846ba22e3500f08c52f6b"
+}

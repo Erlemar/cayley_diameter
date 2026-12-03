@@ -1,0 +1,31 @@
+{
+  "word": "ABCCBC",
+  "following": 3,
+  "certificate": null,
+  "provenance": {
+    "method": "multi-source/multi-goal uniform affine search",
+    "minimum_bulk": 18,
+    "source_count": 4160,
+    "correction_counts": {
+      "-6": 20,
+      "-4": 210,
+      "-2": 996,
+      "0": 2934
+    },
+    "source_table_sha256": "03e05019d069381f69191671ba8065c4078252e821524cc2315a8872b9a05530",
+    "nodes_cap": 200000,
+    "state_cap": 1000000,
+    "depth": 160,
+    "typed_transport": false,
+    "score_variant": 1,
+    "minimum_sources_only": false,
+    "native_result": {
+      "status": "node_cap",
+      "nodes": 200000,
+      "states": 417002,
+      "stored_nodes": 417002,
+      "depth_truncated": false
+    }
+  },
+  "scope": "missing bank role; node/state caps are inconclusive"
+}

@@ -1,0 +1,1 @@
+{"stat": {"instances": 1188, "ok": 1188, "fail": 0, "taus": 9, "zero_slack": 60, "two_cores": 0, "variant1": 97, "startpk": 289, "rule_ok": 1188, "m": 4, "G0": 8, "mode": "rule", "okind": "bad", "shard": 0, "nshards": 1, "secs": 3.0}, "fails": []}

@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "minimum_compatible_sources": 480,
+  "verified_maximum_layers": 1356,
+  "periods": [
+    6,
+    9,
+    12,
+    15,
+    18,
+    24,
+    30,
+    40
+  ],
+  "maximum_source_code": 12,
+  "quotient_range_strict": true,
+  "verification": "literal periodic codes, degree, and inverse ordinal conjugation",
+  "scope": "structural source reduction; no sorting-word lifting claim",
+  "digest": "24e2bee7e8b6767312155f831327941e6f32352d67296957a262cbc0af0732f5",
+  "constructor_sha256": "1f223b0ab93ac7fb34ffc38ff505bb8aaf8d1db11903f3512908d40d592b77e2"
+}
